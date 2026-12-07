@@ -28,6 +28,28 @@ Use **Code → Download ZIP** for the complete repository, or open a CSV/JSON fi
 
 Follow the [complete import manifest](data/manifest.json). Choose JSON or CSV and load every listed part for each subject. Do not import both formats as separate questions. Original files retain their original counts; additions are in separate dated files. Deduplicate by id.
 
+## Build the SQLite database
+
+From the repository root, run:
+
+```sh
+python3 scripts/build_database.py jamb.sqlite
+```
+
+Use Python 3.10 or newer. The importer reads all JSON parts from the manifest and preserves the full source record in `questions.source_record_json`. Each question keeps its unique `questions.id`. Questions that share a passage, table, diagram, reaction or scenario carry the same `group_id`, which references `question_groups.id`. Questions without an established shared context have a null `group_id`. Legacy PDF location IDs are available in `source_context_id`. Question choices are in `question_options` and join by `question_id`.
+
+Retrieve a passage and its questions in source order:
+
+```sql
+SELECT q.id, q.question, g.context_text, g.context_status, g.source_url
+FROM questions AS q
+JOIN question_groups AS g ON g.id = q.group_id
+WHERE q.group_id = 'ENG-PASSAGE-1998-3'
+ORDER BY q.group_position;
+```
+
+When `context_status` is `source_only`, use the group's source URL and PDF page when available to locate its context. The [non-English group mappings](data/shared_context_groups.json) record the evidence for each group and require source review. Some extracted questions may need shared material whose grouping has yet to be established.
+
 ## Quality status
 
 Answers and explanations are unverified and generally blank. Questions and year labels come from third-party compilations and have not been authenticated against original JAMB papers. Structural and duplicate checks do not prove educational accuracy or semantic uniqueness.
