@@ -1,8 +1,8 @@
 {
-  "updated": "2026-11-24",
+  "updated": "2026-12-08",
   "total_draft_records": 8339,
-  "requested_final_total": 18138,
-  "remaining_additions": 9799,
+  "requested_final_total": 10000,
+  "remaining_additions": 1661,
   "instructions": "Paths are relative to data/. Choose JSON or CSV, load every part for each subject and deduplicate by id. Records require review before use in a bot. Dataset reuse restrictions apply.",
   "subjects": [
     {
