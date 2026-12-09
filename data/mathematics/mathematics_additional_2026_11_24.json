@@ -420,8 +420,8 @@
     "subject": "Mathematics",
     "exam": "JAMB/UTME",
     "year": null,
-    "correct_answer": null,
-    "explanation": null,
+    "correct_answer": "D",
+    "explanation": "The mean is 259/6 = 43.1667. The median is (43 + 44)/2 = 43.5, so the difference is approximately 0.33.",
     "approved_for_bot": false,
     "review_status": "text-screened extraction draft; subject accuracy and source transcription require review",
     "source_name": "LarnEDU",
@@ -429,11 +429,12 @@
     "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
     "fingerprint": "ec56f371bd83cff52a7df8456d0a757d8aba29dcf7a43f3065a85f33ce2b8e19",
     "editorial_changes": [],
-    "answer_status": "No source answer key imported; correct answer and explanation are null.",
+    "answer_status": "independently verified and matched against a secondary answer key",
     "image_url": null,
     "requires_subject_review": true,
     "reuse_note": "Credit LarnEDU. Publisher permits credited sharing and prohibits direct or indirect monetisation. Exam-body rights not independently verified.",
-    "fingerprint_method": "NFKC casefold alphanumeric stem plus sorted options"
+    "fingerprint_method": "NFKC casefold alphanumeric stem plus sorted options",
+    "answer_reference_url": "https://myschool.ng/classroom/mathematics/7840"
   },
   {
     "question": "A container has 30 gold medals, 22 silver medals and 18 bronze medals. If one medal is selected at random from the container, what is the probability that it is not a gold medal?",

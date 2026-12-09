@@ -728,8 +728,8 @@
     "subject": "Government",
     "exam": "JAMB/UTME",
     "year": null,
-    "correct_answer": null,
-    "explanation": null,
+    "correct_answer": "D",
+    "explanation": "The legislature authorises executive spending through appropriations and oversees the use of public funds.",
     "approved_for_bot": false,
     "review_status": "text-screened extraction draft; subject accuracy and source transcription require review",
     "source_name": "LarnEDU",
@@ -737,11 +737,12 @@
     "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
     "fingerprint": "7f06d23785acb7d2d21357e2d3beb78fb144c4340b81c85e603f4d9f3d86e15a",
     "editorial_changes": [],
-    "answer_status": "No source answer key imported; correct answer and explanation are null.",
+    "answer_status": "independently verified and matched against a secondary answer key",
     "image_url": null,
     "requires_subject_review": true,
     "reuse_note": "Credit LarnEDU. Publisher permits credited sharing and prohibits direct or indirect monetisation. Exam-body rights not independently verified.",
-    "fingerprint_method": "NFKC casefold alphanumeric stem plus sorted options"
+    "fingerprint_method": "NFKC casefold alphanumeric stem plus sorted options",
+    "answer_reference_url": "https://myschool.ng/classroom/government/1296"
   },
   {
     "question": "The 1979 Constitution established the",

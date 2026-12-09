@@ -25682,8 +25682,8 @@
     "subject": "Chemistry",
     "exam": "JAMB/UTME",
     "year": null,
-    "correct_answer": null,
-    "explanation": null,
+    "correct_answer": "A",
+    "explanation": "The butanoate side of the ester is C₃H₇COO and the ethyl group is C₂H₅.",
     "review_status": "needs_text_context_formula_and_answer_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Chemistry-Past-Questions-1983-2004.pdf#page=74",
     "fingerprint": "e8a4b3528d690c6445d7d2f0aed78f1822d096c537d1fc2b780db5d42adef617",
@@ -25691,11 +25691,12 @@
     "approved_for_bot": false,
     "requires_formula_and_reaction_review": true,
     "requires_shared_context_review": false,
-    "answer_status": "not_available_not_verified",
+    "answer_status": "independently verified and matched against a secondary answer key",
     "source_name": "LarnEDU",
     "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
     "source_context_id": "CHEM-PAGE-074-COL-2",
-    "additional_context": null
+    "additional_context": null,
+    "answer_reference_url": "https://myschool.ng/classroom/chemistry/2525"
   },
   {
     "question": "The type of reaction that is peculiar to benzene is",
@@ -25713,8 +25714,8 @@
     "subject": "Chemistry",
     "exam": "JAMB/UTME",
     "year": null,
-    "correct_answer": null,
-    "explanation": null,
+    "correct_answer": "D",
+    "explanation": "Benzene typically undergoes electrophilic aromatic substitution, preserving the aromatic ring.",
     "review_status": "needs_text_context_formula_and_answer_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Chemistry-Past-Questions-1983-2004.pdf#page=74",
     "fingerprint": "e90873214982fd85428ebbe677d0db578eebbf64480dfbdbed2e483103a2b04f",
@@ -25722,11 +25723,12 @@
     "approved_for_bot": false,
     "requires_formula_and_reaction_review": true,
     "requires_shared_context_review": false,
-    "answer_status": "not_available_not_verified",
+    "answer_status": "independently verified and matched against a secondary answer key",
     "source_name": "LarnEDU",
     "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
     "source_context_id": "CHEM-PAGE-074-COL-2",
-    "additional_context": null
+    "additional_context": null,
+    "answer_reference_url": "https://myschool.ng/classroom/chemistry/2526"
   },
   {
     "question": "Ethanol reacts with excess acidified K2Cr2O7",
@@ -26054,8 +26056,8 @@
     "subject": "Chemistry",
     "exam": "JAMB/UTME",
     "year": null,
-    "correct_answer": null,
-    "explanation": null,
+    "correct_answer": "C",
+    "explanation": "Removing one hydrogen from an alkane, CₙH₂ₙ₊₂, gives an alkyl group, CₙH₂ₙ₊₁.",
     "review_status": "needs_text_context_formula_and_answer_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Chemistry-Past-Questions-1983-2004.pdf#page=75",
     "fingerprint": "36c2f601f2ae975f181720c0ccc6a417a37dc80f2b6515d5776466f185729117",
@@ -26063,11 +26065,12 @@
     "approved_for_bot": false,
     "requires_formula_and_reaction_review": true,
     "requires_shared_context_review": false,
-    "answer_status": "not_available_not_verified",
+    "answer_status": "independently verified and matched against a secondary answer key",
     "source_name": "LarnEDU",
     "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
     "source_context_id": "CHEM-PAGE-075-COL-2",
-    "additional_context": null
+    "additional_context": null,
+    "answer_reference_url": "https://myschool.ng/classroom/chemistry/2944"
   },
   {
     "question": "C2H5OH(aq) Conc. H2SO4 Y 180oC In the reaction above, Y represent lume of",
