@@ -1,0 +1,128 @@
+[
+  {
+    "id": "JAMB-PHY-2018-OZA-001",
+    "subject": "Physics",
+    "exam": "JAMB/UTME",
+    "year": 2018,
+    "source_question_number_as_extracted": 1,
+    "question": "A man walks 1 km due east and then 1km due north. His displacement is",
+    "options": {
+      "A": "√2𝑘𝑚 N 45° E",
+      "B": "1km N 30°E",
+      "C": "1km N 15° E",
+      "D": "√2 km N 60° E"
+    },
+    "correct_answer": "A",
+    "explanation": "The two legs are perpendicular and equal, so the displacement is √2 km at 45° east of north.",
+    "answer_status": "independently verified against the extracted question and options",
+    "review_status": "draft; year and question number as labelled by third-party compilation",
+    "approved_for_bot": false,
+    "source_name": "Ozaveshe-Abdul/jamb-past-questions",
+    "source_url": "https://github.com/Ozaveshe-Abdul/jamb-past-questions/blob/7b3321b9caa5f2e684d3f3c777931b75fb6f5f85/Categorized-Questions/Physics/Motion/questions.md#question-35-2018-q1"
+  },
+  {
+    "id": "JAMB-PHY-2018-OZA-004",
+    "subject": "Physics",
+    "exam": "JAMB/UTME",
+    "year": 2018,
+    "source_question_number_as_extracted": 4,
+    "question": "Natural radioactivity consists of the emission of --.",
+    "options": {
+      "A": "∝-particles and β-rays",
+      "B": "∝-particles and X-rays",
+      "C": "∝-particles, β-rays and g-rays",
+      "D": "γ-rays and X-rays"
+    },
+    "correct_answer": "C",
+    "explanation": "The three standard types of radiation from natural radioactive decay are alpha, beta and gamma.",
+    "answer_status": "independently verified against the extracted question and options",
+    "review_status": "draft; year and question number as labelled by third-party compilation",
+    "approved_for_bot": false,
+    "source_name": "Ozaveshe-Abdul/jamb-past-questions",
+    "source_url": "https://github.com/Ozaveshe-Abdul/jamb-past-questions/blob/7b3321b9caa5f2e684d3f3c777931b75fb6f5f85/Categorized-Questions/Physics/Conduction-of-Electricity-Through-Liquids/questions.md#question-7-2018-q4"
+  },
+  {
+    "id": "JAMB-PHY-2018-OZA-011",
+    "subject": "Physics",
+    "exam": "JAMB/UTME",
+    "year": 2018,
+    "source_question_number_as_extracted": 11,
+    "question": "What type of reaction is represented by the following scheme? 2 1X + 2 1𝑌 → 3 2𝑍 + 1 0n + energy",
+    "options": {
+      "A": "Fusion reaction",
+      "B": "Fission reaction",
+      "C": "Chain reaction",
+      "D": "Radioactive decay"
+    },
+    "correct_answer": "A",
+    "explanation": "Two light nuclei combine into a heavier nucleus, releasing a neutron and energy. This is fusion.",
+    "answer_status": "independently verified against the extracted question and options",
+    "review_status": "draft; year and question number as labelled by third-party compilation",
+    "approved_for_bot": false,
+    "source_name": "Ozaveshe-Abdul/jamb-past-questions",
+    "source_url": "https://github.com/Ozaveshe-Abdul/jamb-past-questions/blob/7b3321b9caa5f2e684d3f3c777931b75fb6f5f85/Categorized-Questions/Physics/Gravitational-Field/questions.md#question-138-2018-q11"
+  },
+  {
+    "id": "JAMB-PHY-2018-OZA-031",
+    "subject": "Physics",
+    "exam": "JAMB/UTME",
+    "year": 2018,
+    "source_question_number_as_extracted": 31,
+    "question": "The process whereby a liquid turns spontaneously into vapour is called",
+    "options": {
+      "A": "regelation",
+      "B": "evaporation.",
+      "C": "boiling.",
+      "D": "sublimation."
+    },
+    "correct_answer": "B",
+    "explanation": "Evaporation is the spontaneous escape of molecules from a liquid’s surface into the vapour phase.",
+    "answer_status": "independently verified against the extracted question and options",
+    "review_status": "draft; year and question number as labelled by third-party compilation",
+    "approved_for_bot": false,
+    "source_name": "Ozaveshe-Abdul/jamb-past-questions",
+    "source_url": "https://github.com/Ozaveshe-Abdul/jamb-past-questions/blob/7b3321b9caa5f2e684d3f3c777931b75fb6f5f85/Categorized-Questions/Physics/Liquids-At-Rest/questions.md#question-8-2018-q31"
+  },
+  {
+    "id": "JAMB-PHY-2018-OZA-035",
+    "subject": "Physics",
+    "exam": "JAMB/UTME",
+    "year": 2018,
+    "source_question_number_as_extracted": 35,
+    "question": "Musical instruments playing the same note can be distinguished from one another owing to the differences in their",
+    "options": {
+      "A": "quality.",
+      "B": "pitch.",
+      "C": "intensity",
+      "D": "loudness"
+    },
+    "correct_answer": "A",
+    "explanation": "Timbre, also called quality, distinguishes instruments even when they play the same pitch.",
+    "answer_status": "independently verified against the extracted question and options",
+    "review_status": "draft; year and question number as labelled by third-party compilation",
+    "approved_for_bot": false,
+    "source_name": "Ozaveshe-Abdul/jamb-past-questions",
+    "source_url": "https://github.com/Ozaveshe-Abdul/jamb-past-questions/blob/7b3321b9caa5f2e684d3f3c777931b75fb6f5f85/Categorized-Questions/Physics/Gravitational-Field/questions.md#question-148-2018-q35"
+  },
+  {
+    "id": "JAMB-PHY-2018-OZA-038",
+    "subject": "Physics",
+    "exam": "JAMB/UTME",
+    "year": 2018,
+    "source_question_number_as_extracted": 38,
+    "question": "An object moves in a circular path of radius 0.5m with a speed of 1m𝑠−1 . What is its angular velocity?",
+    "options": {
+      "A": "8𝑟𝑎𝑑𝑠−1",
+      "B": "4𝑟𝑎𝑑𝑠−1",
+      "C": "1𝑟𝑎𝑑𝑠−1",
+      "D": "2𝑟𝑎𝑑𝑠−1"
+    },
+    "correct_answer": "D",
+    "explanation": "Angular velocity equals linear speed divided by radius, 1/0.5 = 2 rad/s.",
+    "answer_status": "independently verified against the extracted question and options",
+    "review_status": "draft; year and question number as labelled by third-party compilation",
+    "approved_for_bot": false,
+    "source_name": "Ozaveshe-Abdul/jamb-past-questions",
+    "source_url": "https://github.com/Ozaveshe-Abdul/jamb-past-questions/blob/7b3321b9caa5f2e684d3f3c777931b75fb6f5f85/Categorized-Questions/Physics/Motion/questions.md#question-36-2018-q38"
+  }
+]

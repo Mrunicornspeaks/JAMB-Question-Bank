@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-08",
-  "total_draft_records": 8339,
+  "updated": "2026-12-09",
+  "total_draft_records": 8345,
   "requested_final_total": 10000,
-  "remaining_additions": 1661,
+  "remaining_additions": 1655,
   "instructions": "Paths are relative to data/. Choose JSON or CSV, load every part for each subject and deduplicate by id. Records require review before use in a bot. Dataset reuse restrictions apply.",
   "subjects": [
     {
@@ -74,7 +74,7 @@
     {
       "subject": "Physics",
       "slug": "physics",
-      "total_draft_records": 847,
+      "total_draft_records": 853,
       "json_parts": [
         {
           "path": "physics/physics_candidates.json",
@@ -87,6 +87,10 @@
         {
           "path": "physics/physics_manual_2026_11_24.json",
           "records": 3
+        },
+        {
+          "path": "physics/physics_supplement_2018_2026_12_09.json",
+          "records": 6
         }
       ],
       "csv_parts": [
@@ -101,6 +105,10 @@
         {
           "path": "physics/physics_manual_2026_11_24.csv",
           "records": 3
+        },
+        {
+          "path": "physics/physics_supplement_2018_2026_12_09.csv",
+          "records": 6
         }
       ]
     },
