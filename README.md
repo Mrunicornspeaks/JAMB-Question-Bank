@@ -54,7 +54,7 @@ When `context_status` is `source_only`, use the group's source URL and PDF page 
 
 ## Quality status
 
-24 records have independently checked answer letters and explanations. This includes six new Physics records and 18 records from the November manual recovery batch. The other 8,321 records have blank answers. These checks solve the extracted questions and do not establish an official JAMB key. Questions and year labels come from third-party compilations and have not been authenticated against original JAMB papers. Structural and duplicate checks do not prove educational accuracy or semantic uniqueness.
+80 records have independently checked answer letters and explanations. This includes 56 Use of English questions, six Physics records from the December supplement, and 18 records from the November manual recovery batch. The other 8,265 records have blank answers. These checks solve the extracted questions and do not establish an official JAMB key. Questions and year labels come from third-party compilations and have not been authenticated against original JAMB papers. Structural and duplicate checks do not prove educational accuracy or semantic uniqueness.
 
 The latest 25 records were manually recovered from source PDF page images and checked against both original and previously added subject records. One repaired Economics candidate was excluded as a near duplicate. The batch adds 9 Mathematics, 6 Biology, 5 Economics, 3 Physics and 2 Chemistry records. Source-page links and transcription changes are recorded. These remain drafts: source wording errors are documented, subject review is still required, seven of the 25 answers remain blank, and approved_for_bot is false. Earlier batches still require visual and subject review.
 
