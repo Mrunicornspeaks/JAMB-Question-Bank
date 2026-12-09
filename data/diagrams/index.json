@@ -35,8 +35,10 @@
       "subject": "Mathematics",
       "source_page": 7,
       "source_page_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=7",
-      "image_path": null,
-      "status": "source_page_identified"
+      "image_path": "data/diagrams/jamb-math-draft-0057.png",
+      "status": "diagram_verified",
+      "image_source_page": 8,
+      "image_source_page_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=8"
     },
     "JAMB-MATH-DRAFT-0059": {
       "subject": "Mathematics",
@@ -182,8 +184,10 @@
       "subject": "Mathematics",
       "source_page": 27,
       "source_page_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=27",
-      "image_path": null,
-      "status": "source_page_identified"
+      "image_path": "data/diagrams/jamb-math-draft-0224.png",
+      "status": "diagram_verified",
+      "image_source_page": 27,
+      "image_source_page_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=27"
     },
     "JAMB-MATH-DRAFT-0231": {
       "subject": "Mathematics",
@@ -968,8 +972,10 @@
       "subject": "Biology",
       "source_page": 24,
       "source_page_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=24",
-      "image_path": null,
-      "status": "source_page_identified"
+      "image_path": "data/diagrams/jamb-bio-draft-0419.png",
+      "status": "diagram_verified",
+      "image_source_page": 25,
+      "image_source_page_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=25"
     },
     "JAMB-BIO-DRAFT-0422": {
       "subject": "Biology",
@@ -1031,8 +1037,10 @@
       "subject": "Biology",
       "source_page": 27,
       "source_page_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=27",
-      "image_path": null,
-      "status": "source_page_identified"
+      "image_path": "data/diagrams/jamb-bio-draft-0458.png",
+      "status": "diagram_verified",
+      "image_source_page": 27,
+      "image_source_page_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=27"
     },
     "JAMB-BIO-DRAFT-0463": {
       "subject": "Biology",
@@ -1136,8 +1144,10 @@
       "subject": "Biology",
       "source_page": 31,
       "source_page_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=31",
-      "image_path": null,
-      "status": "source_page_identified"
+      "image_path": "data/diagrams/jamb-bio-draft-0513.png",
+      "status": "diagram_verified",
+      "image_source_page": 31,
+      "image_source_page_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=31"
     },
     "JAMB-BIO-DRAFT-0514": {
       "subject": "Biology",
@@ -1213,8 +1223,10 @@
       "subject": "Biology",
       "source_page": 34,
       "source_page_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=34",
-      "image_path": null,
-      "status": "source_page_identified"
+      "image_path": "data/diagrams/jamb-bio-draft-0563.png",
+      "status": "diagram_verified",
+      "image_source_page": 34,
+      "image_source_page_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=34"
     },
     "JAMB-BIO-DRAFT-0564": {
       "subject": "Biology",
@@ -1292,8 +1304,10 @@
       "subject": "Biology",
       "source_page": 38,
       "source_page_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=38",
-      "image_path": null,
-      "status": "source_page_identified"
+      "image_path": "data/diagrams/jamb-bio-draft-0638.png",
+      "status": "diagram_verified",
+      "image_source_page": 38,
+      "image_source_page_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=38"
     },
     "JAMB-BIO-DRAFT-0639": {
       "subject": "Biology",
@@ -1613,8 +1627,10 @@
       "subject": "Biology",
       "source_page": 50,
       "source_page_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=50",
-      "image_path": null,
-      "status": "source_page_identified"
+      "image_path": "data/diagrams/jamb-bio-draft-0836.png",
+      "status": "diagram_verified",
+      "image_source_page": 50,
+      "image_source_page_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=50"
     },
     "JAMB-BIO-DRAFT-0837": {
       "subject": "Biology",
@@ -1642,7 +1658,8 @@
       "source_page": 51,
       "source_page_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=51",
       "image_path": null,
-      "status": "source_page_identified"
+      "status": "diagram_not_required",
+      "verification_note": "The source asks for the umbrella-shaped fruiting body of a fully developed mushroom. The frog illustration on the page belongs to the following questions."
     },
     "JAMB-BIO-DRAFT-0844": {
       "subject": "Biology",
@@ -1711,8 +1728,10 @@
       "subject": "Biology",
       "source_page": 54,
       "source_page_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=54",
-      "image_path": null,
-      "status": "source_page_identified"
+      "image_path": "data/diagrams/jamb-bio-draft-0890.png",
+      "status": "diagram_verified",
+      "image_source_page": 54,
+      "image_source_page_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=54"
     },
     "JAMB-BIO-DRAFT-0891": {
       "subject": "Biology",
@@ -1788,6 +1807,7 @@
   "image_status_notes": {
     "diagram_verified": "Cropped diagram visually matched to the question ID.",
     "source_page_image_matched": "Original PDF page rendered as an image. Extracted question text was matched on this page. The diagram area has not been individually confirmed or cropped.",
-    "source_page_identified": "Repository source-page reference. No image has been attached."
+    "source_page_identified": "Repository source-page reference. No image has been attached.",
+    "diagram_not_required": "The original question was checked and can be answered without a diagram."
   }
 }

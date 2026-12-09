@@ -22873,7 +22873,7 @@
     "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
   },
   {
-    "question": "mushroom is the",
+    "question": "The umbrella-shaped fruiting body of a fully developed mushroom is the",
     "options": {
       "A": "mycelium",
       "B": "basidium",
@@ -22888,14 +22888,14 @@
     "subject": "Biology",
     "exam": "JAMB/UTME",
     "year": null,
-    "correct_answer": null,
+    "correct_answer": "C",
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "answer_verified_from_text",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=51",
     "fingerprint": "98f0e0a3659be02243bf7b2f28aab56bca273585cbbc3edb2572dba4c5b1e2c3",
     "image_url": null,
     "approved_for_bot": false,
-    "answer_status": "not_available_not_verified",
+    "answer_status": "verified_from_question_text",
     "source_name": "LarnEDU",
     "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
   },
