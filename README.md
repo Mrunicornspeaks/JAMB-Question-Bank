@@ -2,31 +2,55 @@
 
 Extracted past-question candidates for 10 subjects. These are unverified drafts, not a validated teaching-bot database.
 
-## Expansion status — 24 November 2026
+## Expansion status — 8 December 2026
 
-The request is **1,000 additional questions per existing subject**, or 10,000 additions. **201 draft records have been added: 79 English records, 97 records in the first recovery batch, and 25 records in the latest manual recovery batch. 9,799 additions remain.** Commerce has no additions.
+The current target is **10,000 questions total** across the 10 existing subjects. The bank has **8,339 draft records** and needs **1,661 more**. Prioritize recent UTME papers with explicit year and subject labels. Keep source references and shared passages or diagrams with the questions that use them.
 
-| Subject | Current drafts | Cumulative additions | Requested final total |
-| --- | ---: | ---: | ---: |
-| [Mathematics](data/mathematics/) | 761 | 24 | 1737 |
-| [Biology](data/biology/) | 955 | 32 | 1923 |
-| [Physics](data/physics/) | 847 | 5 | 1842 |
-| [Chemistry](data/chemistry/) | 872 | 7 | 1865 |
-| [Government](data/government/) | 990 | 27 | 1963 |
-| [Economics](data/economics/) | 928 | 24 | 1904 |
-| [Commerce](data/commerce/) | 476 | 0 | 1476 |
-| [Principles of Accounts](data/accounts/) | 460 | 2 | 1458 |
-| [Christian Religious Studies](data/crs/) | 971 | 1 | 1970 |
-| [Use of English](data/english/) | 1079 | 79 | 2000 |
-| **Total** | **8,339** | **201** | **18,138** |
+| Subject | Current drafts |
+| --- | ---: |
+| [Mathematics](data/mathematics/) | 761 |
+| [Biology](data/biology/) | 955 |
+| [Physics](data/physics/) | 847 |
+| [Chemistry](data/chemistry/) | 872 |
+| [Government](data/government/) | 990 |
+| [Economics](data/economics/) | 928 |
+| [Commerce](data/commerce/) | 476 |
+| [Principles of Accounts](data/accounts/) | 460 |
+| [Christian Religious Studies](data/crs/) | 971 |
+| [Use of English](data/english/) | 1,079 |
+| **Total** | **8,339** |
 
-[Expansion progress, checks and exclusions](research/expansion_progress_2026_11_24.json)
+No records were added in the December source review. The English CSV titled “1978–2023” has question and option columns but no per-question year. The Physics compilation inspected covers 2010–2018 and documents mixed PDF columns and duplicated entries. See the [English CSV](https://github.com/official-tisao/utme-past-questions/blob/master/Jamb%20PQ%20(1978-2023).csv) and [Physics source notes](https://github.com/Ozaveshe-Abdul/jamb-past-questions/blob/main/plan.md).
+
+[November expansion history and checks](research/expansion_progress_2026_11_24.json)
 
 ## Download and import
 
 Use **Code → Download ZIP** for the complete repository, or open a CSV/JSON file and select **Download raw file**.
 
 Follow the [complete import manifest](data/manifest.json). Choose JSON or CSV and load every listed part for each subject. Do not import both formats as separate questions. Original files retain their original counts; additions are in separate dated files. Deduplicate by id.
+
+## Build the SQLite database
+
+From the repository root, run:
+
+```sh
+python3 scripts/build_database.py jamb.sqlite
+```
+
+Use Python 3.10 or newer. The importer reads all JSON parts from the manifest and preserves the full source record in `questions.source_record_json`. Each question keeps its unique `questions.id`. Questions that share a passage, table, diagram, reaction or scenario carry the same `group_id`, which references `question_groups.id`. Questions without an established shared context have a null `group_id`. Legacy PDF location IDs are available in `source_context_id`. Question choices are in `question_options` and join by `question_id`.
+
+Retrieve a passage and its questions in source order:
+
+```sql
+SELECT q.id, q.question, g.context_text, g.context_status, g.source_url
+FROM questions AS q
+JOIN question_groups AS g ON g.id = q.group_id
+WHERE q.group_id = 'ENG-PASSAGE-1998-3'
+ORDER BY q.group_position;
+```
+
+When `context_status` is `source_only`, use the group's source URL and PDF page when available to locate its context. The [non-English group mappings](data/shared_context_groups.json) record the evidence for each group and require source review. Some extracted questions may need shared material whose grouping has yet to be established.
 
 ## Quality status
 

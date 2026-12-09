@@ -1,0 +1,26 @@
+[
+  {
+    "id": "CHEM-REACTION-0007",
+    "kind": "reaction",
+    "question_ids": ["JAMB-CHEM-DRAFT-0007", "JAMB-CHEM-DRAFT-0008", "JAMB-CHEM-DRAFT-0009"],
+    "note": "Consecutive source questions 8–10 refer to labelled compounds in a common reaction setup. Check PDF page 2 for the missing setup."
+  },
+  {
+    "id": "ECON-TABLE-0084",
+    "kind": "table",
+    "question_ids": ["JAMB-ECON-DRAFT-0084", "JAMB-ECON-DRAFT-0085"],
+    "note": "Consecutive source questions 39–40 use the Austria/Nigeria cocoa-and-lace table on PDF page 8."
+  },
+  {
+    "id": "ECON-DIAGRAM-0680",
+    "kind": "diagram",
+    "question_ids": ["JAMB-ECON-DRAFT-0680", "JAMB-ECON-DRAFT-0681"],
+    "note": "Consecutive source questions 9–10 refer to the labelled supply curves on PDF page 58."
+  },
+  {
+    "id": "ACC-SCENARIO-0065",
+    "kind": "scenario",
+    "question_ids": ["JAMB-ACC-DRAFT-0065", "JAMB-ACC-DRAFT-0066"],
+    "note": "Consecutive source questions 16–17 ask for accumulated depreciation and book value of the same asset on PDF page 7."
+  }
+]
