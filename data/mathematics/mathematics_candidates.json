@@ -192,7 +192,7 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "extraction_candidate_not_ready_for_bot",
+    "status": "correct_answer_not_in_options",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=2",
     "fingerprint": "e0459dd93935c204455dfd02195718c89c4aef7c94faee4b73024dabc9d6f95c"
@@ -610,7 +610,7 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "extraction_candidate_not_ready_for_bot",
+    "status": "correct_answer_not_in_options",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=4",
     "fingerprint": "9e7d842b77caa0df6ef943c71b5baac8a1f7156d90a7a421a5c13b8783891fe3"
@@ -873,7 +873,7 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "extraction_candidate_not_ready_for_bot",
+    "status": "correct_answer_not_in_options",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=5",
     "fingerprint": "ef4c3332f11b2cb2aa91429a06893ddbad36795f04cb7c5fd86243cf8004b3f0"
@@ -983,7 +983,7 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "extraction_candidate_not_ready_for_bot",
+    "status": "correct_answer_not_in_options",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=6",
     "fingerprint": "c23db5eca939328da7d1a156164160a2b0a63483afd9cbed3d9700c833434727"
@@ -2436,7 +2436,7 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "extraction_candidate_not_ready_for_bot",
+    "status": "correct_answer_not_in_options",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=15",
     "fingerprint": "c60c7415ea86b6708abd75dfa531f56891f3277f34613b668f624e95e92a7868"
@@ -2730,7 +2730,7 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "extraction_candidate_not_ready_for_bot",
+    "status": "correct_answer_not_in_options",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=17",
     "fingerprint": "1f593c167c5c45bc206f0ccb4730ce714c576fda17087964d2c7f2bddaed1098"
@@ -3003,7 +3003,7 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "extraction_candidate_not_ready_for_bot",
+    "status": "correct_answer_not_in_options",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=18",
     "fingerprint": "d6835dd8f007d1f21930c2077cafcf70f9fac1664a45b6bdd342dcffd754c4ed"
@@ -4263,7 +4263,7 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "extraction_candidate_not_ready_for_bot",
+    "status": "correct_answer_not_in_options",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=25",
     "fingerprint": "e0917070c53edd656fd5ac4c86fc6256a6870e92f0d29fdd1e4d8ff0ff87703c"
@@ -4387,7 +4387,7 @@
       "C": "3:4",
       "D": "2:5"
     },
-    "correct_answer": null,
+    "correct_answer": "D",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -4557,7 +4557,7 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "extraction_candidate_not_ready_for_bot",
+    "status": "correct_answer_not_in_options",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=25",
     "fingerprint": "3040d4a722dc7dbb8ce60ce1df8919a6b7b2f621b4939dd26e4ea3d3cdffe87f"
@@ -4851,7 +4851,7 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "extraction_candidate_not_ready_for_bot",
+    "status": "correct_answer_not_in_options",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=27",
     "fingerprint": "90f2037e5418cfbc65593c6387a1da42f5531389742c159b815583794e3763fa"
@@ -5355,7 +5355,7 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "extraction_candidate_not_ready_for_bot",
+    "status": "correct_answer_not_in_options",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=29",
     "fingerprint": "29efd29fff8c89386b6835d5fd8c07c823378ed3236d48a4f8325da39329f7cd"
@@ -6111,7 +6111,7 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "extraction_candidate_not_ready_for_bot",
+    "status": "correct_answer_not_in_options",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=32",
     "fingerprint": "706ea49f51fd39e7a80742aa4b321468e6c1753098f1d6bac1806915b4526921"
@@ -6279,7 +6279,7 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "extraction_candidate_not_ready_for_bot",
+    "status": "correct_answer_not_in_options",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=33",
     "fingerprint": "757146366ecfac485f52473801d6bf0c0c545a3ac23c579e88b39cd4d96c4f4e"
@@ -6804,7 +6804,7 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "extraction_candidate_not_ready_for_bot",
+    "status": "correct_answer_not_in_options",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=35",
     "fingerprint": "2ebcafc691ccaa3040e05c4597bf2a86fd82c5c5363bca6f59bf982d39c74555"
@@ -6909,7 +6909,7 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "extraction_candidate_not_ready_for_bot",
+    "status": "correct_answer_not_in_options",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=35",
     "fingerprint": "f248561e2c3e449efdb323566f4ea65a8c69447b8de2a12aae32cf40527a4a71"
@@ -9364,7 +9364,7 @@
       "C": "a*b = a2 + b",
       "D": "a*b = a(b + 1)/2"
     },
-    "correct_answer": null,
+    "correct_answer": "B",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -9385,7 +9385,7 @@
       "C": "6",
       "D": "2"
     },
-    "correct_answer": null,
+    "correct_answer": "C",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -9406,7 +9406,7 @@
       "C": "10/9",
       "D": "10"
     },
-    "correct_answer": null,
+    "correct_answer": "D",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -9511,7 +9511,7 @@
       "C": "680",
       "D": "780"
     },
-    "correct_answer": null,
+    "correct_answer": "C",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -9553,7 +9553,7 @@
       "C": "500",
       "D": "400 117O"
     },
-    "correct_answer": null,
+    "correct_answer": "B",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -9597,7 +9597,7 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "extraction_candidate_not_ready_for_bot",
+    "status": "correct_answer_not_in_options",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=47",
     "fingerprint": "3591b6b00c8771efa53c3b43ca47d206cec32163a774a84615949b7b40302bc2"
@@ -9616,7 +9616,7 @@
       "C": "6√2m",
       "D": "3√2m"
     },
-    "correct_answer": null,
+    "correct_answer": "C",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -9637,7 +9637,7 @@
       "C": "tan x sec x",
       "D": "–cot x sec x"
     },
-    "correct_answer": null,
+    "correct_answer": "B",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -9658,7 +9658,7 @@
       "C": "1",
       "D": "0"
     },
-    "correct_answer": null,
+    "correct_answer": "B",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -9679,7 +9679,7 @@
       "C": "2x2 – 3x",
       "D": "4"
     },
-    "correct_answer": null,
+    "correct_answer": "B",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -9723,7 +9723,7 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "extraction_candidate_not_ready_for_bot",
+    "status": "correct_answer_not_in_options",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=48",
     "fingerprint": "f4232c4cdf3135ffec618b7b00aa9bc7818c2d20eb155f32be452a80a731d361"
@@ -9742,7 +9742,7 @@
       "C": "2",
       "D": "3"
     },
-    "correct_answer": null,
+    "correct_answer": "D",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -9826,7 +9826,7 @@
       "C": "log23 – 3",
       "D": "9"
     },
-    "correct_answer": null,
+    "correct_answer": "B",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -9847,7 +9847,7 @@
       "C": "4/5",
       "D": "5/4"
     },
-    "correct_answer": null,
+    "correct_answer": "D",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -9868,7 +9868,7 @@
       "C": "x = -1/2, y = -3/2",
       "D": "x = ½, y = - 3/2"
     },
-    "correct_answer": null,
+    "correct_answer": "B",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -9889,7 +9889,7 @@
       "C": "¼",
       "D": "½"
     },
-    "correct_answer": null,
+    "correct_answer": "A",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -9931,7 +9931,7 @@
       "C": "81y2",
       "D": "81y2/4"
     },
-    "correct_answer": null,
+    "correct_answer": "D",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -9952,7 +9952,7 @@
       "C": "1",
       "D": "-1"
     },
-    "correct_answer": null,
+    "correct_answer": "A",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -9973,7 +9973,7 @@
       "C": "x > - 3/4",
       "D": "x > - 12"
     },
-    "correct_answer": null,
+    "correct_answer": "C",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -9994,7 +9994,7 @@
       "C": "-1/3 < x<1/4",
       "D": "-1/4 < x <-1/3"
     },
-    "correct_answer": null,
+    "correct_answer": "A",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -10078,7 +10078,7 @@
       "C": "640",
       "D": "580"
     },
-    "correct_answer": null,
+    "correct_answer": "A",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -10122,7 +10122,7 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "extraction_candidate_not_ready_for_bot",
+    "status": "correct_answer_not_in_options",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=50",
     "fingerprint": "d8c3ad96898b13c537bdbca48aa0c04b995d5fdf5884101a2767687db3373f12"
@@ -10141,7 +10141,7 @@
       "C": "110 cm",
       "D": "220 cm [ = 22/π7]"
     },
-    "correct_answer": null,
+    "correct_answer": "A",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -10162,7 +10162,7 @@
       "C": "66 cm2",
       "D": "88 cm2"
     },
-    "correct_answer": null,
+    "correct_answer": "A",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -10204,7 +10204,7 @@
       "C": "r/4cm",
       "D": "r/2cm"
     },
-    "correct_answer": null,
+    "correct_answer": "B",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -10290,7 +10290,7 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "extraction_candidate_not_ready_for_bot",
+    "status": "correct_answer_not_in_options",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=50",
     "fingerprint": "eb874ca0fa0274d8e914cb491cc90bfc8d8cf30557b2905f5c2a37c86214d61a"
@@ -10393,7 +10393,7 @@
       "C": "24",
       "D": "25"
     },
-    "correct_answer": null,
+    "correct_answer": "B",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -10414,7 +10414,7 @@
       "C": "0.94",
       "D": "0.75"
     },
-    "correct_answer": null,
+    "correct_answer": "B",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -10498,7 +10498,7 @@
       "C": "#31.00",
       "D": "#25.00"
     },
-    "correct_answer": null,
+    "correct_answer": "D",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -10519,7 +10519,7 @@
       "C": "q(35r + r)",
       "D": "r(35r - q)"
     },
-    "correct_answer": null,
+    "correct_answer": "A",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -10540,7 +10540,7 @@
       "C": "{1,2,3,5,6}",
       "D": "{1,2,3,4,5,6}"
     },
-    "correct_answer": null,
+    "correct_answer": "D",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -10582,7 +10582,7 @@
       "C": "(r - q)(r – 2p)",
       "D": "(2r - q)(r + p)"
     },
-    "correct_answer": null,
+    "correct_answer": "C",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -10624,7 +10624,7 @@
       "C": "-3<m<9",
       "D": "-4<m<8"
     },
-    "correct_answer": null,
+    "correct_answer": "B",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -10645,7 +10645,7 @@
       "C": "1-m/1 + m",
       "D": "m + 1/m – 1"
     },
-    "correct_answer": null,
+    "correct_answer": "A",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -10666,7 +10666,7 @@
       "C": "0<x<4",
       "D": "0<x<1/6"
     },
-    "correct_answer": null,
+    "correct_answer": "B",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -10708,7 +10708,7 @@
       "C": "–11/4, 2",
       "D": "5, -3"
     },
-    "correct_answer": null,
+    "correct_answer": "C",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -10729,7 +10729,7 @@
       "C": "1 /3\" 3",
       "D": "1 /3\" 2"
     },
-    "correct_answer": null,
+    "correct_answer": "D",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -10771,7 +10771,7 @@
       "C": "1",
       "D": "5"
     },
-    "correct_answer": null,
+    "correct_answer": "C",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -10792,7 +10792,7 @@
       "C": "3x2 + 17",
       "D": "3x2 – 9x + 5"
     },
-    "correct_answer": null,
+    "correct_answer": "B",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -10813,7 +10813,7 @@
       "C": "(–5/6,1)",
       "D": "(5/2, 2/3)"
     },
-    "correct_answer": null,
+    "correct_answer": "A",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -10918,7 +10918,7 @@
       "C": "√3 cm",
       "D": "3 cm"
     },
-    "correct_answer": null,
+    "correct_answer": "D",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -10939,7 +10939,7 @@
       "C": "45.0",
       "D": "50.0"
     },
-    "correct_answer": null,
+    "correct_answer": "D",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -10960,7 +10960,7 @@
       "C": "32cm2",
       "D": "64 cm2"
     },
-    "correct_answer": null,
+    "correct_answer": "B",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -10981,7 +10981,7 @@
       "C": "0, π/3",
       "D": "0, π"
     },
-    "correct_answer": null,
+    "correct_answer": "D",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -11044,7 +11044,7 @@
       "C": "150√3m",
       "D": "50/√3m"
     },
-    "correct_answer": null,
+    "correct_answer": "B",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -11065,7 +11065,7 @@
       "C": "9/8",
       "D": "–8/9"
     },
-    "correct_answer": null,
+    "correct_answer": "A",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -11086,7 +11086,7 @@
       "C": "cos x + x tan x",
       "D": "sec x + x sec x tan x π"
     },
-    "correct_answer": null,
+    "correct_answer": "D",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -11128,7 +11128,7 @@
       "C": "3x2 – 5x – 5",
       "D": "3x2 – 5x + 3"
     },
-    "correct_answer": null,
+    "correct_answer": "D",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -11149,7 +11149,7 @@
       "C": "13",
       "D": "12 Average hourly"
     },
-    "correct_answer": null,
+    "correct_answer": "A",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -11170,7 +11170,7 @@
       "C": "12.9",
       "D": "13.4"
     },
-    "correct_answer": null,
+    "correct_answer": "C",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -11191,7 +11191,7 @@
       "C": "3 - 2√2",
       "D": "4 + 2√2"
     },
-    "correct_answer": null,
+    "correct_answer": "A",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -11212,7 +11212,7 @@
       "C": "30% loss",
       "D": "25% loss"
     },
-    "correct_answer": null,
+    "correct_answer": "B",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -11254,7 +11254,7 @@
       "C": "526",
       "D": "556"
     },
-    "correct_answer": null,
+    "correct_answer": "B",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -11317,7 +11317,7 @@
       "C": "x – 1/3",
       "D": "x – 1/2"
     },
-    "correct_answer": null,
+    "correct_answer": "C",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -11401,7 +11401,7 @@
       "C": "72/25",
       "D": "56/9"
     },
-    "correct_answer": null,
+    "correct_answer": "C",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -11443,7 +11443,7 @@
       "C": "7/12",
       "D": "25/12"
     },
-    "correct_answer": null,
+    "correct_answer": "C",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -11464,7 +11464,7 @@
       "C": "(-1, -1)",
       "D": "(-1, -1) (01, -1) (0, 1)"
     },
-    "correct_answer": null,
+    "correct_answer": "B",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -11485,7 +11485,7 @@
       "C": "2x2 + x + 1",
       "D": "2x2 + x - 1"
     },
-    "correct_answer": null,
+    "correct_answer": "D",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -11506,7 +11506,7 @@
       "C": "6",
       "D": "7 sell ze, 2 y ems. 45 O x -1 0 1"
     },
-    "correct_answer": null,
+    "correct_answer": "D",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -11548,7 +11548,7 @@
       "C": "5p/2",
       "D": "3p"
     },
-    "correct_answer": null,
+    "correct_answer": "B",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -11590,7 +11590,7 @@
       "C": "2x + y = 9",
       "D": "x + 2y = 8"
     },
-    "correct_answer": null,
+    "correct_answer": "D",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -11611,7 +11611,7 @@
       "C": "3",
       "D": "4"
     },
-    "correct_answer": null,
+    "correct_answer": "C",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -11632,7 +11632,7 @@
       "C": "(1.7 + 25√3m)/3",
       "D": "(1.7 + 25√2m)/2 the 9 two P x"
     },
-    "correct_answer": null,
+    "correct_answer": "B",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -11674,7 +11674,7 @@
       "C": "7/4",
       "D": "PV = 7/2"
     },
-    "correct_answer": null,
+    "correct_answer": "C",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -11695,7 +11695,7 @@
       "C": "150m",
       "D": "160m T Q P x S 110O"
     },
-    "correct_answer": null,
+    "correct_answer": "C",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -11758,7 +11758,7 @@
       "C": "11",
       "D": "10"
     },
-    "correct_answer": null,
+    "correct_answer": "B",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -11802,7 +11802,7 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "extraction_candidate_not_ready_for_bot",
+    "status": "correct_answer_not_in_options",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=57",
     "fingerprint": "f55ce1d6a45d040e4e0a97992a26232b9ff54e313760439db952045499b59c81"
@@ -11821,7 +11821,7 @@
       "C": "(15x4 + 6x)/6x2(x3+1)1/2",
       "D": "12x(x3+1) + 9x4/2(x3+1)1/2"
     },
-    "correct_answer": null,
+    "correct_answer": "D",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -11842,7 +11842,7 @@
       "C": "18π cubic units",
       "D": "9π cubic units"
     },
-    "correct_answer": null,
+    "correct_answer": "B",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -11863,7 +11863,7 @@
       "C": "2t sin (3t - 5) + 3t2 cos (3t - 5)",
       "D": "2t sin (3t - 5) + t2 cos 3t"
     },
-    "correct_answer": null,
+    "correct_answer": "C",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -11884,7 +11884,7 @@
       "C": "√3/3",
       "D": "√3"
     },
-    "correct_answer": null,
+    "correct_answer": "C",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -11905,7 +11905,7 @@
       "C": "11/24",
       "D": "23/24"
     },
-    "correct_answer": null,
+    "correct_answer": "C",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -11926,7 +11926,7 @@
       "C": "2/7",
       "D": "5/21"
     },
-    "correct_answer": null,
+    "correct_answer": "B",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -11947,7 +11947,7 @@
       "C": "5",
       "D": "6"
     },
-    "correct_answer": null,
+    "correct_answer": "B",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -11991,7 +11991,7 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "extraction_candidate_not_ready_for_bot",
+    "status": "correct_answer_not_in_options",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=57",
     "fingerprint": "d7f270628914a45367b456df47fc4b799d38383f7c427544e2dab629740d479d"
@@ -12010,7 +12010,7 @@
       "C": "49.4",
       "D": "65.8"
     },
-    "correct_answer": null,
+    "correct_answer": "C",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -12031,7 +12031,7 @@
       "C": "500",
       "D": "900"
     },
-    "correct_answer": null,
+    "correct_answer": "D",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -12052,7 +12052,7 @@
       "C": "249 600",
       "D": "244 800"
     },
-    "correct_answer": null,
+    "correct_answer": "B",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -12073,7 +12073,7 @@
       "C": "–2/5, 1",
       "D": "2, 3/5"
     },
-    "correct_answer": null,
+    "correct_answer": "B",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -12094,7 +12094,7 @@
       "C": "62",
       "D": "86"
     },
-    "correct_answer": null,
+    "correct_answer": "C",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -12115,7 +12115,7 @@
       "C": "0.054",
       "D": "0.54"
     },
-    "correct_answer": null,
+    "correct_answer": "B",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -12136,7 +12136,7 @@
       "C": "#85,714.28",
       "D": "#76,800.00"
     },
-    "correct_answer": null,
+    "correct_answer": "D",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -12178,7 +12178,7 @@
       "C": "40",
       "D": "20"
     },
-    "correct_answer": null,
+    "correct_answer": "B",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -12220,7 +12220,7 @@
       "C": "4",
       "D": "5"
     },
-    "correct_answer": null,
+    "correct_answer": "D",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -12243,7 +12243,7 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "extraction_candidate_not_ready_for_bot",
+    "status": "correct_answer_not_in_options",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=58",
     "fingerprint": "6d2cc2fbc01fd23129bb9be10d22c936bbb218795e392895f905e7e95a00c76c"
@@ -12283,7 +12283,7 @@
       "C": "p/p – 1",
       "D": "p/p+1 (a, b)"
     },
-    "correct_answer": null,
+    "correct_answer": "C",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -12327,7 +12327,7 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "extraction_candidate_not_ready_for_bot",
+    "status": "requires_missing_diagram",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=58",
     "fingerprint": "21e4cbde71296a3769008c6328514dd869478fffc131dbcd6b00a364f71d7a04"
@@ -12367,7 +12367,7 @@
       "C": "½, 1, -1/2",
       "D": "½, -1, ½"
     },
-    "correct_answer": null,
+    "correct_answer": "A",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -12388,7 +12388,7 @@
       "C": "6",
       "D": "7"
     },
-    "correct_answer": null,
+    "correct_answer": "B",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -12409,7 +12409,7 @@
       "C": "–1 < x> 2",
       "D": "–2 < x < 1"
     },
-    "correct_answer": null,
+    "correct_answer": "D",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -12430,7 +12430,7 @@
       "C": "½",
       "D": "5/2"
     },
-    "correct_answer": null,
+    "correct_answer": "D",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -12451,7 +12451,7 @@
       "C": "1",
       "D": "2"
     },
-    "correct_answer": null,
+    "correct_answer": "A",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -12472,7 +12472,7 @@
       "C": "9.0m",
       "D": "10.0m"
     },
-    "correct_answer": null,
+    "correct_answer": "D",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -12493,7 +12493,7 @@
       "C": "800",
       "D": "500"
     },
-    "correct_answer": null,
+    "correct_answer": "B",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -12514,7 +12514,7 @@
       "C": "1cm",
       "D": "3cm STIONS (1983-2004) BY LARNEDU.COM"
     },
-    "correct_answer": null,
+    "correct_answer": "C",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -12535,7 +12535,7 @@
       "C": "the bisector ∠ PXQ",
       "D": "the perpendicular bisector of PQ"
     },
-    "correct_answer": null,
+    "correct_answer": "D",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -12556,7 +12556,7 @@
       "C": "4",
       "D": "3"
     },
-    "correct_answer": null,
+    "correct_answer": "B",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -12619,7 +12619,7 @@
       "C": "8 π cubic units",
       "D": "17 π/2 cubic units."
     },
-    "correct_answer": null,
+    "correct_answer": "B",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -12642,7 +12642,7 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "extraction_candidate_not_ready_for_bot",
+    "status": "correct_answer_not_in_options",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=60",
     "fingerprint": "f18497bdbf91e0791992b14b86c7993e514209034c89515834d530651a1df900"
@@ -12661,7 +12661,7 @@
       "C": "y = 3 x2 + x/2",
       "D": "y = 3 x2 + 2x"
     },
-    "correct_answer": null,
+    "correct_answer": "A",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -12682,7 +12682,7 @@
       "C": "2, 1, 1",
       "D": "1, 1, 3"
     },
-    "correct_answer": null,
+    "correct_answer": "D",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -12724,7 +12724,7 @@
       "C": "3",
       "D": "4"
     },
-    "correct_answer": null,
+    "correct_answer": "C",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -12745,7 +12745,7 @@
       "C": "11!/2! 2! 2!",
       "D": "11!/2! 2!"
     },
-    "correct_answer": null,
+    "correct_answer": "C",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -12789,7 +12789,7 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "extraction_candidate_not_ready_for_bot",
+    "status": "correct_answer_not_in_options",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=61",
     "fingerprint": "981a48faecc2325e7a8adf66539ac1b8479b3ad171fd27dfaddcaa2e1a2949c4"
@@ -12808,7 +12808,7 @@
       "C": "32%",
       "D": "60%"
     },
-    "correct_answer": null,
+    "correct_answer": "B",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -12829,7 +12829,7 @@
       "C": "20.980",
       "D": "20.981"
     },
-    "correct_answer": null,
+    "correct_answer": "B",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -12850,7 +12850,7 @@
       "C": "0.308",
       "D": "0.358"
     },
-    "correct_answer": null,
+    "correct_answer": "B",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -12894,7 +12894,7 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "extraction_candidate_not_ready_for_bot",
+    "status": "correct_answer_not_in_options",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=61",
     "fingerprint": "60fd4d515cff5844df02c77b68c1b0aefd90cd1d60b15b94a8063515e84417e6"
@@ -12934,7 +12934,7 @@
       "C": "(2, 3) and (3, 5)",
       "D": "(2, 5) and (5, 2)"
     },
-    "correct_answer": null,
+    "correct_answer": "D",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -12955,7 +12955,7 @@
       "C": "ax – 2",
       "D": "ax + 2"
     },
-    "correct_answer": null,
+    "correct_answer": "C",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -12978,7 +12978,7 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "extraction_candidate_not_ready_for_bot",
+    "status": "correct_answer_not_in_options",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=62",
     "fingerprint": "cbe2612bd2779eb8b1acbcc3d6bf99d3e552e853ae251f71c5d97b48d9b0cf6f"
@@ -12997,7 +12997,7 @@
       "C": "(7, 2)",
       "D": "(6, 3) (12, 21) (13, 20)"
     },
-    "correct_answer": null,
+    "correct_answer": "B",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -13018,7 +13018,7 @@
       "C": "–4",
       "D": "–12"
     },
-    "correct_answer": null,
+    "correct_answer": "B",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -13039,7 +13039,7 @@
       "C": "23m",
       "D": "25m"
     },
-    "correct_answer": null,
+    "correct_answer": "A",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -13060,7 +13060,7 @@
       "C": "8cm",
       "D": "9cm"
     },
-    "correct_answer": null,
+    "correct_answer": "A",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -13081,7 +13081,7 @@
       "C": "πr/6",
       "D": "πr/12"
     },
-    "correct_answer": null,
+    "correct_answer": "B",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -13102,7 +13102,7 @@
       "C": "8cm",
       "D": "8√3cm"
     },
-    "correct_answer": null,
+    "correct_answer": "D",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -13123,7 +13123,7 @@
       "C": "y = k ± 4",
       "D": "y = 4 ± k"
     },
-    "correct_answer": null,
+    "correct_answer": "D",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -13144,7 +13144,7 @@
       "C": "7.0 units",
       "D": "13.0 units"
     },
-    "correct_answer": null,
+    "correct_answer": "B",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -13167,7 +13167,7 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "extraction_candidate_not_ready_for_bot",
+    "status": "correct_answer_not_in_options",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=63",
     "fingerprint": "1e6960528af3b7b3215a2daf503a530ca515c5aa46bd60cef6fad4e0434606e7"
@@ -13186,7 +13186,7 @@
       "C": "0700",
       "D": "0400 0 t t"
     },
-    "correct_answer": null,
+    "correct_answer": "C",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -13228,7 +13228,7 @@
       "C": "4(2x + 5)(x - 4)",
       "D": "4(2x + 5)(4x - 3)"
     },
-    "correct_answer": null,
+    "correct_answer": "A",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -13270,7 +13270,7 @@
       "C": "Square of sides p",
       "D": "Square of sides 2p"
     },
-    "correct_answer": null,
+    "correct_answer": "A",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -13312,7 +13312,7 @@
       "C": "495",
       "D": "490"
     },
-    "correct_answer": null,
+    "correct_answer": "C",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -13333,7 +13333,7 @@
       "C": "33",
       "D": "35"
     },
-    "correct_answer": null,
+    "correct_answer": "B",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -13354,7 +13354,7 @@
       "C": "50",
       "D": "60"
     },
-    "correct_answer": null,
+    "correct_answer": "D",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -13375,7 +13375,7 @@
       "C": "84.7",
       "D": "70.7"
     },
-    "correct_answer": null,
+    "correct_answer": "C",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -13396,7 +13396,7 @@
       "C": "0.01286",
       "D": "0.01285"
     },
-    "correct_answer": null,
+    "correct_answer": "A",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -13417,7 +13417,7 @@
       "C": "95",
       "D": "80"
     },
-    "correct_answer": null,
+    "correct_answer": "B",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -13438,7 +13438,7 @@
       "C": "41.5",
       "D": "41.4"
     },
-    "correct_answer": null,
+    "correct_answer": "C",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -13461,7 +13461,7 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "extraction_candidate_not_ready_for_bot",
+    "status": "correct_answer_not_in_options",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=64",
     "fingerprint": "898c731ef25595d36c599c50c32ad656a7df196add7b17466172ed686e4f466f"
@@ -13501,7 +13501,7 @@
       "C": "4",
       "D": "8"
     },
-    "correct_answer": null,
+    "correct_answer": "D",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -13543,7 +13543,7 @@
       "C": "(2, 0)",
       "D": "(1, -2)"
     },
-    "correct_answer": null,
+    "correct_answer": "D",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -13564,7 +13564,7 @@
       "C": "8πcm2",
       "D": "4πcm2"
     },
-    "correct_answer": null,
+    "correct_answer": "C",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -13606,7 +13606,7 @@
       "C": "the angle bisector of PS and ST",
       "D": "the perpendicular bisector ST"
     },
-    "correct_answer": null,
+    "correct_answer": "D",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -13627,7 +13627,7 @@
       "C": "20",
       "D": "40"
     },
-    "correct_answer": null,
+    "correct_answer": "B",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -13648,7 +13648,7 @@
       "C": "x = 3",
       "D": "x = 4 3 cm 23 cm"
     },
-    "correct_answer": null,
+    "correct_answer": "D",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -13690,7 +13690,7 @@
       "C": "10.4m",
       "D": "12.0m"
     },
-    "correct_answer": null,
+    "correct_answer": "D",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -13711,7 +13711,7 @@
       "C": "100",
       "D": "95"
     },
-    "correct_answer": null,
+    "correct_answer": "A",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -13732,7 +13732,7 @@
       "C": "10",
       "D": "11"
     },
-    "correct_answer": null,
+    "correct_answer": "D",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -13795,7 +13795,7 @@
       "C": "3",
       "D": "4"
     },
-    "correct_answer": null,
+    "correct_answer": "B",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -13816,7 +13816,7 @@
       "C": "4/9",
       "D": "2/3"
     },
-    "correct_answer": null,
+    "correct_answer": "A",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -13837,7 +13837,7 @@
       "C": "60",
       "D": "120"
     },
-    "correct_answer": null,
+    "correct_answer": "C",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -13858,7 +13858,7 @@
       "C": "1080",
       "D": "1800"
     },
-    "correct_answer": null,
+    "correct_answer": "A",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -13879,7 +13879,7 @@
       "C": "21/6",
       "D": "11/6"
     },
-    "correct_answer": null,
+    "correct_answer": "B",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -13900,7 +13900,7 @@
       "C": "5/4",
       "D": "¾"
     },
-    "correct_answer": null,
+    "correct_answer": "B",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -13921,7 +13921,7 @@
       "C": "12 days",
       "D": "15 days"
     },
-    "correct_answer": null,
+    "correct_answer": "B",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -13942,7 +13942,7 @@
       "C": "59",
       "D": "67"
     },
-    "correct_answer": null,
+    "correct_answer": "C",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -13963,7 +13963,7 @@
       "C": "3",
       "D": "4"
     },
-    "correct_answer": null,
+    "correct_answer": "B",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -13984,7 +13984,7 @@
       "C": "23",
       "D": "17"
     },
-    "correct_answer": null,
+    "correct_answer": "D",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -14026,7 +14026,7 @@
       "C": "1/5(x - 5)",
       "D": "1/3(x - 4)"
     },
-    "correct_answer": null,
+    "correct_answer": "D",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -14047,7 +14047,7 @@
       "C": "1, 1 or –5",
       "D": "1, -1 or 5"
     },
-    "correct_answer": null,
+    "correct_answer": "D",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -14068,7 +14068,7 @@
       "C": "(-3, 0)",
       "D": "(9, 4) (0 -3) (12, 1)"
     },
-    "correct_answer": null,
+    "correct_answer": "B",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -14089,7 +14089,7 @@
       "C": "x > -6",
       "D": "x < 8"
     },
-    "correct_answer": null,
+    "correct_answer": "C",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -14112,7 +14112,7 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "extraction_candidate_not_ready_for_bot",
+    "status": "correct_answer_not_in_options",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=66",
     "fingerprint": "b0028f9c5ba5ee68f83069aea686b6e6afdf28b67b006cb3379c5a6a2b7c1686"
@@ -14131,7 +14131,7 @@
       "C": "10/3",
       "D": "11/3"
     },
-    "correct_answer": null,
+    "correct_answer": "A",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -14154,7 +14154,7 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "extraction_candidate_not_ready_for_bot",
+    "status": "correct_answer_not_in_options",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=67",
     "fingerprint": "1b683aefa325548049c03aa91b135716ea2233a476c8352337411300fa9c32da"
@@ -14173,7 +14173,7 @@
       "C": "1/3 cos 3x + c",
       "D": "2/3 cos 3x + c Mathe 20"
     },
-    "correct_answer": null,
+    "correct_answer": "B",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -14194,7 +14194,7 @@
       "C": "2p",
       "D": "p"
     },
-    "correct_answer": null,
+    "correct_answer": "C",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -14215,7 +14215,7 @@
       "C": "2x2 – 3x",
       "D": "x2 – 3x – 3"
     },
-    "correct_answer": null,
+    "correct_answer": "B",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -14236,7 +14236,7 @@
       "C": "10 sin 5x cos 5x",
       "D": "15 sin 5x cos 5x"
     },
-    "correct_answer": null,
+    "correct_answer": "C",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -14257,7 +14257,7 @@
       "C": "141",
       "D": "114"
     },
-    "correct_answer": null,
+    "correct_answer": "C",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -14278,7 +14278,7 @@
       "C": "–5.5",
       "D": "2.5"
     },
-    "correct_answer": null,
+    "correct_answer": "A",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -14299,7 +14299,7 @@
       "C": "{2, 10, 14, 22, 26}",
       "D": "{0, 10, 14, 22, 26}"
     },
-    "correct_answer": null,
+    "correct_answer": "C",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -14320,7 +14320,7 @@
       "C": "20",
       "D": "8"
     },
-    "correct_answer": null,
+    "correct_answer": "C",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -14341,7 +14341,7 @@
       "C": "1.53",
       "D": "1.43"
     },
-    "correct_answer": null,
+    "correct_answer": "D",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -14362,7 +14362,7 @@
       "C": "5",
       "D": "3"
     },
-    "correct_answer": null,
+    "correct_answer": "C",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -14658,7 +14658,7 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "extraction_candidate_not_ready_for_bot",
+    "status": "correct_answer_not_in_options",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=69",
     "fingerprint": "62e8b3de0686a7c440e4c0ff47bdd48a5652b425b9efe98fb23c36e725a2c4ce"
@@ -14679,7 +14679,7 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "extraction_candidate_not_ready_for_bot",
+    "status": "correct_answer_not_in_options",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=70",
     "fingerprint": "5105098a52c3b274927ce5cff82bb1f1b342add7af2817766b61dd3aa9f477ec"
@@ -14698,7 +14698,7 @@
       "C": "2",
       "D": "4"
     },
-    "correct_answer": null,
+    "correct_answer": "A",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
@@ -15370,7 +15370,7 @@
       "C": "-2/3",
       "D": "-62/3 h 60O 150O"
     },
-    "correct_answer": null,
+    "correct_answer": "A",
     "explanation": null,
     "status": "extraction_candidate_not_ready_for_bot",
     "requires_visual_review": true,
