@@ -1802,6 +1802,96 @@
       "source_page_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=56",
       "image_path": "data/diagrams/source-pages/biology-56.png",
       "status": "source_page_image_matched"
+    },
+    "JAMB-PHY-DRAFT-0016": {
+      "subject": "Physics",
+      "source_page": 3,
+      "source_page_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Physics-Past-Questions-1983-2004-By-Larnedu.pdf#page=3",
+      "image_path": "data/diagrams/jamb-phy-draft-0016.png",
+      "status": "diagram_verified",
+      "image_source_page": 3,
+      "image_source_page_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Physics-Past-Questions-1983-2004-By-Larnedu.pdf#page=3"
+    },
+    "JAMB-PHY-DRAFT-0020": {
+      "subject": "Physics",
+      "source_page": 4,
+      "source_page_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Physics-Past-Questions-1983-2004-By-Larnedu.pdf#page=4",
+      "image_path": "data/diagrams/jamb-phy-draft-0020.png",
+      "status": "diagram_verified",
+      "image_source_page": 4,
+      "image_source_page_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Physics-Past-Questions-1983-2004-By-Larnedu.pdf#page=4"
+    },
+    "JAMB-PHY-DRAFT-0021": {
+      "subject": "Physics",
+      "source_page": 4,
+      "source_page_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Physics-Past-Questions-1983-2004-By-Larnedu.pdf#page=4",
+      "image_path": "data/diagrams/jamb-phy-draft-0021.png",
+      "status": "diagram_verified",
+      "image_source_page": 4,
+      "image_source_page_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Physics-Past-Questions-1983-2004-By-Larnedu.pdf#page=4"
+    },
+    "JAMB-PHY-DRAFT-0028": {
+      "subject": "Physics",
+      "source_page": 5,
+      "source_page_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Physics-Past-Questions-1983-2004-By-Larnedu.pdf#page=5",
+      "image_path": "data/diagrams/jamb-phy-draft-0028.png",
+      "status": "diagram_verified",
+      "image_source_page": 5,
+      "image_source_page_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Physics-Past-Questions-1983-2004-By-Larnedu.pdf#page=5"
+    },
+    "JAMB-PHY-DRAFT-0036": {
+      "subject": "Physics",
+      "source_page": 6,
+      "source_page_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Physics-Past-Questions-1983-2004-By-Larnedu.pdf#page=6",
+      "image_path": "data/diagrams/jamb-phy-draft-0036.png",
+      "status": "diagram_verified",
+      "image_source_page": 7,
+      "image_source_page_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Physics-Past-Questions-1983-2004-By-Larnedu.pdf#page=7"
+    },
+    "JAMB-PHY-DRAFT-0037": {
+      "subject": "Physics",
+      "source_page": 7,
+      "source_page_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Physics-Past-Questions-1983-2004-By-Larnedu.pdf#page=7",
+      "image_path": "data/diagrams/jamb-phy-draft-0036.png",
+      "status": "diagram_verified",
+      "image_source_page": 7,
+      "image_source_page_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Physics-Past-Questions-1983-2004-By-Larnedu.pdf#page=7"
+    },
+    "JAMB-PHY-DRAFT-0040": {
+      "subject": "Physics",
+      "source_page": 7,
+      "source_page_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Physics-Past-Questions-1983-2004-By-Larnedu.pdf#page=7",
+      "image_path": "data/diagrams/jamb-phy-draft-0040.png",
+      "status": "diagram_verified",
+      "image_source_page": 7,
+      "image_source_page_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Physics-Past-Questions-1983-2004-By-Larnedu.pdf#page=7"
+    },
+    "JAMB-PHY-DRAFT-0046": {
+      "subject": "Physics",
+      "source_page": 8,
+      "source_page_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Physics-Past-Questions-1983-2004-By-Larnedu.pdf#page=8",
+      "image_path": "data/diagrams/jamb-phy-draft-0046.png",
+      "status": "diagram_verified",
+      "image_source_page": 8,
+      "image_source_page_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Physics-Past-Questions-1983-2004-By-Larnedu.pdf#page=8"
+    },
+    "JAMB-PHY-DRAFT-0047": {
+      "subject": "Physics",
+      "source_page": 8,
+      "source_page_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Physics-Past-Questions-1983-2004-By-Larnedu.pdf#page=8",
+      "image_path": "data/diagrams/jamb-phy-draft-0047.png",
+      "status": "diagram_verified",
+      "image_source_page": 8,
+      "image_source_page_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Physics-Past-Questions-1983-2004-By-Larnedu.pdf#page=8"
+    },
+    "JAMB-PHY-DRAFT-0048": {
+      "subject": "Physics",
+      "source_page": 8,
+      "source_page_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Physics-Past-Questions-1983-2004-By-Larnedu.pdf#page=8",
+      "image_path": "data/diagrams/jamb-phy-draft-0048.png",
+      "status": "diagram_verified",
+      "image_source_page": 9,
+      "image_source_page_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Physics-Past-Questions-1983-2004-By-Larnedu.pdf#page=9"
     }
   },
   "image_status_notes": {

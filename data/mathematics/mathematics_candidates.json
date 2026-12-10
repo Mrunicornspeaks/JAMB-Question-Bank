@@ -300,9 +300,9 @@
       "D": "y = 1 – 2x – 3x2",
       "E": "y = 3x2 + 2x - 1 H"
     },
-    "correct_answer": null,
+    "correct_answer": "D",
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "answer_verified_from_diagram",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=3",
     "fingerprint": "922d778a7f22188ac4b6b6a0ace86ed1e26cdef9c5581e4add4b60461eb0cf81"
@@ -432,9 +432,9 @@
       "D": "65",
       "E": "130"
     },
-    "correct_answer": null,
+    "correct_answer": "C",
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "answer_verified_from_diagram",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=3",
     "fingerprint": "ecb383b11813eee8784014634306436e9709010411e92053c53e8f4a4e724d0d"
@@ -761,9 +761,9 @@
       "D": "1050",
       "E": "650"
     },
-    "correct_answer": null,
+    "correct_answer": "B",
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "answer_verified_from_diagram",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=4",
     "fingerprint": "15c41b6623ef9a7dc8890fbe250da02d7b56da3bfe006870c5df2d5ad8f6b64e"
@@ -1245,9 +1245,9 @@
       "D": "300",
       "E": "800"
     },
-    "correct_answer": null,
+    "correct_answer": "A",
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "answer_verified_from_diagram",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=7",
     "fingerprint": "0e29d8bb69d500a8cec32f5aa076188b3249bd280bf6e1f5dbb6fe9de37ddfa1"
