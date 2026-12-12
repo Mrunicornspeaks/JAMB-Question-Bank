@@ -2893,6 +2893,51 @@
       "source_page_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Physics-Past-Questions-1983-2004-By-Larnedu.pdf#page=102",
       "image_path": "data/diagrams/source-pages/physics-102.png",
       "status": "source_page_image_matched"
+    },
+    "JAMB-CHEM-DRAFT-0087": {
+      "subject": "Chemistry",
+      "source_page": 11,
+      "source_page_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Chemistry-Past-Questions-1983-2004.pdf#page=11",
+      "image_path": "data/diagrams/jamb-chem-solubility-0087-0089.png",
+      "status": "diagram_verified",
+      "image_source_page": 11,
+      "image_source_page_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Chemistry-Past-Questions-1983-2004.pdf#page=11"
+    },
+    "JAMB-CHEM-DRAFT-0088": {
+      "subject": "Chemistry",
+      "source_page": 11,
+      "source_page_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Chemistry-Past-Questions-1983-2004.pdf#page=11",
+      "image_path": "data/diagrams/jamb-chem-solubility-0087-0089.png",
+      "status": "diagram_verified",
+      "image_source_page": 11,
+      "image_source_page_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Chemistry-Past-Questions-1983-2004.pdf#page=11"
+    },
+    "JAMB-CHEM-DRAFT-0089": {
+      "subject": "Chemistry",
+      "source_page": 11,
+      "source_page_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Chemistry-Past-Questions-1983-2004.pdf#page=11",
+      "image_path": "data/diagrams/jamb-chem-solubility-0087-0089.png",
+      "status": "diagram_verified",
+      "image_source_page": 11,
+      "image_source_page_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Chemistry-Past-Questions-1983-2004.pdf#page=11"
+    },
+    "JAMB-ECON-DRAFT-0004": {
+      "subject": "Economics",
+      "source_page": 1,
+      "source_page_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Economics-Past-Questions-1983-2004.pdf#page=1",
+      "image_path": "data/diagrams/jamb-econ-draft-0004.png",
+      "status": "diagram_verified",
+      "image_source_page": 1,
+      "image_source_page_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Economics-Past-Questions-1983-2004.pdf#page=1"
+    },
+    "JAMB-ECON-DRAFT-0055": {
+      "subject": "Economics",
+      "source_page": 6,
+      "source_page_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Economics-Past-Questions-1983-2004.pdf#page=6",
+      "image_path": "data/diagrams/jamb-econ-draft-0055.png",
+      "status": "diagram_verified",
+      "image_source_page": 6,
+      "image_source_page_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Economics-Past-Questions-1983-2004.pdf#page=6"
     }
   },
   "image_status_notes": {
