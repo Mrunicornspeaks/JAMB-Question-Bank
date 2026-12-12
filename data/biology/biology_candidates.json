@@ -49,7 +49,7 @@
     "review_status": "requires_missing_diagram",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=1",
     "fingerprint": "b62e3c6ffd87f50876e2359c4388cd08ad42dac19741d164efbafbf14cb1efbf",
-    "image_url": null,
+    "image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/biology-fig-1.jpg",
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
@@ -77,7 +77,7 @@
     "review_status": "requires_missing_diagram",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=1",
     "fingerprint": "e16faf970b6f50fcf1df573b22ae486b78a0feb2f055a2eed048f3408655ad2e",
-    "image_url": null,
+    "image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/biology-fig-1.jpg",
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
@@ -105,7 +105,7 @@
     "review_status": "requires_missing_diagram",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=1",
     "fingerprint": "b7ddaf8ed43ba67138de54896773d68af5044e3ae3170757f11bd40b3d44e9d3",
-    "image_url": null,
+    "image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/biology-fig-1.jpg",
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
@@ -494,14 +494,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=2",
     "fingerprint": "eb3c12fa80e56b2944808065e0f0efded865dc018696698a33b317614c3b2bec",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-02.png"
   },
   {
     "question": "Which of the following diseases is NOT caused by a virus?",
@@ -690,14 +691,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=3",
     "fingerprint": "fb333247ba835c4d06ed6c10f4227a1b9171b9bad5668aeb17f392597b48516f",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-03.png"
   },
   {
     "question": "The dental formular i 3/3: c 1/1: pm4/4: m2/3 = 42 represents that of a",
@@ -858,14 +860,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=3",
     "fingerprint": "abfb5542a5fa89dc1003bd755d158ceb66e76df611c229892a5b3d2311081fa9",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-03.png"
   },
   {
     "question": "Which of the following will NOT allow osmosis to take place?",
@@ -1082,14 +1085,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=3",
     "fingerprint": "0443a98e0c2d3039383ee0e337479ed9ebd68048995d9f06205b79de6798abd1",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-03.png"
   },
   {
     "question": "In Rhizopus, carbonhydrate is stored in the form of",
@@ -1502,14 +1506,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=4",
     "fingerprint": "60627686ac0bbec00accd1639e70008e495ca2af3267ab57c52c8cfac131364c",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-04.png"
   },
   {
     "question": "Osmosis can be defined as the movement of",
@@ -1893,14 +1898,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=5",
     "fingerprint": "97487a4635b16a4503d08f88483b3bed9469151aa9801c82dd4605dab85fa759",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-05.png"
   },
   {
     "question": "Which parts provide food for the developing chick?",
@@ -1921,14 +1927,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=5",
     "fingerprint": "52af611d6237c5499620e76a0579f2847312904369c9986dcaf19be837f1c431",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-05.png"
   },
   {
     "question": "Which of the following types of vertebrate occur in equal numbers in the rabbit, rat and man?",
@@ -2033,14 +2040,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=5",
     "fingerprint": "21d54b4b12faf851b3dbd721970dcceda3d61b916a0909358c1a8dc8001388bb",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-05.png"
   },
   {
     "question": "Which of the following is NOT a waste product of plants?",
@@ -2313,14 +2321,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=6",
     "fingerprint": "a1940126d17e7ab86e394ae74ead6855aebefa56fe5af74ae3811e7906bd55f3",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-06.png"
   },
   {
     "question": "Green plants are important in the ecosystem because Biolog they are",
@@ -2817,14 +2826,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=7",
     "fingerprint": "cacb0aedb3d94bd31969522ede8b1561806659c2b10c8542328cdc17b67263ec",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-07.png"
   },
   {
     "question": "In lower plants like mosses, the structure which performs the functions of roots of higher plants is called",
@@ -2957,14 +2967,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=7",
     "fingerprint": "a3211977a0b0ef14c1b405a98faec826afd82e60bcea2ce496d6ce299f2b825e",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-07.png"
   },
   {
     "question": "Which of the following represents the sequence of protein hydrolysis? 1.Polypeptides 2.Amino acids 3. Proteins 4. Peptones",
@@ -2985,14 +2996,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=7",
     "fingerprint": "17ee6660ad914479b8fa9e2fae7a5cf70780852d889107a7ce83c25d8841b437",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-07.png"
   },
   {
     "question": "A food substance which produces red colouration with Sudan III contains",
@@ -3265,14 +3277,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=8",
     "fingerprint": "e410a01ba31dea0a610cc79569807a3b4f781685397b721cfea9e287e0162a36",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-08.png"
   },
   {
     "question": "Re-absorption of useful materials takes place in the parts labeled.",
@@ -3293,14 +3306,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=8",
     "fingerprint": "bcceb55be486c63c4802abae0a3d6de96e120b627fff06d947e2c35765f3dd00",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-08.png"
   },
   {
     "question": "Movements and positions of the head in man are detected by the",
@@ -3545,14 +3559,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=8",
     "fingerprint": "9ab3fe12539518169c88025ca34d40b7d27b4a036e99aefb58f20c2196b8e11f",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-08.png"
   },
   {
     "question": "The mammalian endocrine system is responsible for",
@@ -4503,14 +4518,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=10",
     "fingerprint": "991087fd5f98eeba139b9e5a7c8b544a568f29a7946a7a7772d997c1f7474d70",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-10.png"
   },
   {
     "question": "The aperture between the left auricle and the left ventricle is guarded by the",
@@ -4773,14 +4789,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=10",
     "fingerprint": "453fe1bdd8a6b4d66c01781914259c6600de3c10d5d1aa0dca8c6f9c80a84212",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-10.png"
   },
   {
     "question": "The structure labelled 1 is the",
@@ -4800,14 +4817,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=10",
     "fingerprint": "b1586d5971c4ba0b2800010f23e880e4f8ad2d87b0f140b69a00623ebfbd17cc",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-10.png"
   },
   {
     "question": "The main function of the structure labelled 2 is to",
@@ -4827,14 +4845,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=10",
     "fingerprint": "33701a50305fc1ede4e448732d0ba91e7bfc4b5eb0b3d81ad640dd33967327b7",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-10.png"
   },
   {
     "question": "Gestation in mammals is the period",
@@ -4962,14 +4981,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=11",
     "fingerprint": "1ef5ee8b296430739bcd98f8137ef806388c6caa77c7c4f99c4636a329a2f379",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-11.png"
   },
   {
     "question": "If a woman who is a carrier of sickle cell trait (AS) married a man who is a sickler (SS) and they had four children how many of them would be normal",
@@ -5853,14 +5873,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=13",
     "fingerprint": "d42f56a8928847ac73e1cb060b7738c8b9c4e9b76aa38290dc6b45a89b3f03e4",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-13.png"
   },
   {
     "question": "A flower showing radial symmetry is said to be",
@@ -6501,14 +6522,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=14",
     "fingerprint": "3ebeb12333b2ad071ee86fcbebabd12bd5689af5f9fd803560bf43fc424be435",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-14.png"
   },
   {
     "question": "Spirogyra, Euglena and Chlamydomonas share many characteristics EXCEPT",
@@ -6636,14 +6658,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=14",
     "fingerprint": "d36e402420c726e4f3a47b746a668e8e77e03a14a7cc6b91541085f0def774ac",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-14.png"
   },
   {
     "question": "Which stage is found in the muscle of an infected pig?",
@@ -6663,14 +6686,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=14",
     "fingerprint": "3f93bca6d6e8a92d0251a8fb87bee7b1743ba91f9c4c9ff0639f9922bbfab316",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-14.png"
   },
   {
     "question": "The long and coiled intestine of a young tadpole is an adaptation to its",
@@ -7257,14 +7281,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=15",
     "fingerprint": "cbf14380f397f3c309bffe15c3056cbbf62c6391bd3ac463db7e79ebf0710e57",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-15.png"
   },
   {
     "question": "A red - coloured flower when crossed with a whitecoloured one produced pink flowers. This is an example of",
@@ -7473,14 +7498,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=16",
     "fingerprint": "d733bce8426c0d435e29bae4a58efdbe0df256b14b0ffe21eab19cc69a6f852b",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-16.png"
   },
   {
     "question": "Which structure is known as the power house of the cell?",
@@ -7500,14 +7526,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=16",
     "fingerprint": "146ecc3ff0bd806cb38fb7fb1a80055bb6afaa968f281e4fa7ab9ca35600e51a",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-16.png"
   },
   {
     "question": "When a virus is placed in a non-living medium it",
@@ -7878,14 +7905,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=16",
     "fingerprint": "a6b313977c6e6c2e5b004e004188fa7552d801a03673b4c332293706f4dcc144",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-16.png"
   },
   {
     "question": "The structure labelled 2 is the",
@@ -7905,14 +7933,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=17",
     "fingerprint": "59a2c27c477d1d43e91bf1ee4583f3965c513da29cdb26c78c7c6becd0ff4dfb",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-17.png"
   },
   {
     "question": "In a dicotyledonous stem, each companiosn cells is found beside the",
@@ -7959,14 +7988,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=17",
     "fingerprint": "5d6c3e335439fc527b73b415524a1568a5b62d24a601c39224e53fd2072feeb1",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-17.png"
   },
   {
     "question": "What is the function of 3?",
@@ -7986,14 +8016,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=17",
     "fingerprint": "b24337696f62fc80dfc393a8dd01f8638d5d26f85964ed19c1747c724314f391",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-17.png"
   },
   {
     "question": "If a healthy potted plant is continuously kept in dim of light",
@@ -8148,14 +8179,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=17",
     "fingerprint": "f22f81a1a2e65f0d9f7cf947d551ba0e4995c835c0cb77d5bce5582eb3645cbe",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-17.png"
   },
   {
     "question": "Which of the labelled bones is the ulna?",
@@ -8175,14 +8207,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=17",
     "fingerprint": "634d68c3dc35c7e09d889077c307e65a99f87feb37fbf9afa80e3423359bbeaa",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-17.png"
   },
   {
     "question": "The lumbar vertebra when compared with a thoracic vertebra has a",
@@ -8742,14 +8775,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=18",
     "fingerprint": "94858fa119fd50bfa82168546aab87a898bb015355aa4791a8b883c93537e130",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-18.png"
   },
   {
     "question": "Which of the following characteristics is common to Amoeba and Paramecium?",
@@ -8931,14 +8965,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=19",
     "fingerprint": "42859dad47ce84595475ebabc5e867a24683e5df9470c0222a4c582884cd467d",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-19.png"
   },
   {
     "question": "Which part of the twig produces auxins?",
@@ -8958,14 +8993,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=19",
     "fingerprint": "a8fcd42721df16ad7debe138bd986ddfa9b151dc9b8437ffba378aeafcfbf176",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-19.png"
   },
   {
     "question": "Which of the following animals has homodont dentition?",
@@ -9444,14 +9480,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=20",
     "fingerprint": "b6a57e11fabf7a2a5b9d827cff68563ab850802bca64c5112df17a68a0bb7707",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-20.png"
   },
   {
     "question": "If the blood is too concentrated, more water is absorbed from",
@@ -9471,14 +9508,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=20",
     "fingerprint": "fe71cac1188284384684fddb045f9b0f76837fd1024e7984d94be5430c3147f0",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-20.png"
   },
   {
     "question": "During mammalian embryo development, large amount of oestrogen and progesterone are produced in the",
@@ -9525,14 +9563,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=20",
     "fingerprint": "b9d1d7cf8c9a6a3b802f900a9ce252dbbb15e4badc21892658d0674a458ef1dd",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-20.png"
   },
   {
     "question": "Fruits which develop without fertilization are described as",
@@ -9606,14 +9645,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=20",
     "fingerprint": "e722142d3fa56f0a2893fec26e0ccc7b1f3b2f3753237d4631f85bc3ad6923f4",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-20.png"
   },
   {
     "question": "In a reflex action, impulse flows from",
@@ -9633,14 +9673,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=20",
     "fingerprint": "a3a63864ee5a0e517d710d949ec7b331e8f83791b797bc3f17e3c48cffc74411",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-20.png"
   },
   {
     "question": "The part of the ear that is concerned with balance is the",
@@ -9687,14 +9728,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=20",
     "fingerprint": "0574a813c723212fd591519d58739ab7c7417850919360e7e354eacaaa78d9cb",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-20.png"
   },
   {
     "question": "What would be the result of the first filial generation (F1) and the second filial generation (F2) of a monohydrid cross between pure line normal-winged Disophila? flies and pure line short- winged flies of the gene for the normal wing is dominant?",
@@ -9741,14 +9783,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=20",
     "fingerprint": "b518549c5664fa0146bfa5cfa494e3dd722b54f35fe1c672a625c041b6dfb2a9",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-20.png"
   },
   {
     "question": "An individual in the AB blood group is a universal recipient for blood conation because",
@@ -9822,14 +9865,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=21",
     "fingerprint": "e07ba0e284bbe828b5e37b2cbea18e30b9b235bc248fc23cb70a7f0247a441d7",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-21.png"
   },
   {
     "question": "In a savanna ecosystem, the abiotic factors include",
@@ -9930,14 +9974,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=21",
     "fingerprint": "892356906f44fed2c5dacbeec7189c149a28ea6f821c475f4bce4c0467f97577",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-21.png"
   },
   {
     "question": "The salinity of a brackish environment.",
@@ -10119,14 +10164,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=22",
     "fingerprint": "511519d08473b6e756a901f7769c70433522f637d58e6827aff4b3ca1421b15c",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-22.png"
   },
   {
     "question": "As the tadpoles develops, the structure labelled 5",
@@ -10146,14 +10192,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=22",
     "fingerprint": "c883f6b19b1e874217659f23bd9f66b94d78a3548c8d7cc27c53b36c9663a662",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-22.png"
   },
   {
     "question": "The gill rakers of fishes take part in",
@@ -10254,14 +10301,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=22",
     "fingerprint": "4dc0823b8c1649ad999dbb6097dcc20e86d2d2cf3965829602caa3b3b34ffc12",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-22.png"
   },
   {
     "question": "The gland which produces trypsin, amylase and lipase is labelLed",
@@ -10281,14 +10329,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=22",
     "fingerprint": "01009182b02b930ecfa6b5dc27619d045b6d40551d78158bbfa7a20b0b944eae",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-22.png"
   },
   {
     "question": "One of the accessory organs of the digestive system is the",
@@ -10443,14 +10492,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=22",
     "fingerprint": "680a0c7dcc533f90f553b1dcc5fa7181a04b2e7fe2aadda81702a32e618f6720",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-22.png"
   },
   {
     "question": "The process by which water moves from X to Y through the semi-permeable membrane is called",
@@ -10470,14 +10520,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=22",
     "fingerprint": "3a8cc35d544ecbf5ae3001c6a6eb8579300180ce4db58c5172b02ea0d8bf66d6",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-23.png"
   },
   {
     "question": "Fibriongen and prothrombin play important roles in the",
@@ -10902,14 +10953,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=23",
     "fingerprint": "bb872f2c6ee3fb79564abb901dcc151fc652cdecb9830beb39653f18678cbb46",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-23.png"
   },
   {
     "question": "Which of these is NOT an adaptive feature for arboreal life?",
@@ -11091,14 +11143,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=24",
     "fingerprint": "6f82677066a9422548563f0b5b9bf4b8180def267e03ed37012342e2dce8cedf",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-24.png"
   },
   {
     "question": "The structure labelled Y is the",
@@ -11118,14 +11171,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=24",
     "fingerprint": "58848196eb5b58cc94afade008c2c2305df7fb4f766a1d821c6ad0a08ca61f11",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-24.png"
   },
   {
     "question": "Sources of air pollutants are",
@@ -11445,7 +11499,7 @@
     "review_status": "requires_missing_diagram",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=24",
     "fingerprint": "3658aa58016f27a530568f342eb8cc73b82342c38ecf9aec21ad941848b30394",
-    "image_url": null,
+    "image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/jamb-bio-draft-0419.png",
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
@@ -11523,14 +11577,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=25",
     "fingerprint": "61a7d173d4510184ddb97b6e3e2f6c95bcf310b636c42cea214e1e7790c224aa",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-25.png"
   },
   {
     "question": "The function of the part labeled 1 is to",
@@ -11550,14 +11605,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=25",
     "fingerprint": "e57161423651b458885dcba73eb3edc6a0249944e99f15b51996ea3e7c88c5b8",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-25.png"
   },
   {
     "question": "Double fertilization in higher plant is significant because it ensures the",
@@ -11685,14 +11741,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=25",
     "fingerprint": "6fc946b040a21b3cd4f702d2a0466932a2ac686d164339d0cbb614cad582bc39",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-25.png"
   },
   {
     "question": "The grand period of growth is represented by",
@@ -11712,14 +11769,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=25",
     "fingerprint": "8c2d6ac883ddb80e90972ad160ddc12b52d5a660999a40275d0c14b76602cb00",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-25.png"
   },
   {
     "question": "Neurons that receive stimuli from the body or internal organs are called",
@@ -11820,14 +11878,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=25",
     "fingerprint": "9092384f28cf57e8ee3fa63d2067babc17066943251c0c3bb1eeb9e48513d2f3",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-25.png"
   },
   {
     "question": "Which level of the pyramid has the least total stored energy?",
@@ -11847,14 +11906,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=26",
     "fingerprint": "ee0ab28fb5290287a9912b4216f9c6c0465d1870eb377aa20ba929dd4081242c",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-26.png"
   },
   {
     "question": "Which organism in the pyramid functions as a tertiary consumer?",
@@ -11874,14 +11934,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=26",
     "fingerprint": "58346dc86fde06b8d6d75543858221cad10aa08ab8bcd1f90b8c8dcbd397da57",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-26.png"
   },
   {
     "question": "Mangrove swamp can be found",
@@ -12468,14 +12529,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=27",
     "fingerprint": "d7ffe619da881644399bd11b4f98e4ad5d91abe0cd67fb7c5d117278652115d2",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-27.png"
   },
   {
     "question": "Stage 3 breathes",
@@ -12498,7 +12560,7 @@
     "review_status": "answer_verified_from_diagram",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=27",
     "fingerprint": "0a9db41688df2ddd07f6929b4ac50f9600ded7c23d9761bab678b9a7de27377f",
-    "image_url": null,
+    "image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/jamb-bio-draft-0458.png",
     "approved_for_bot": false,
     "answer_status": "verified_from_source_diagram",
     "source_name": "LarnEDU",
@@ -12630,14 +12692,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=27",
     "fingerprint": "534da2f193972d4b887f6c2bcb063bcb554e526240c8c35ef16df55dc246cd11",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-27.png"
   },
   {
     "question": "The lower jaw is typical of a",
@@ -12657,14 +12720,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=27",
     "fingerprint": "e81880bd550af2d3075ecde301ebba2ee97d65714570172b836b217bf5ff7327",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-27.png"
   },
   {
     "question": "The end products of the digestion of fats and oils in mammals are",
@@ -12711,14 +12775,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=27",
     "fingerprint": "548640eddecdd3f34da8e96cfb9258a787255f6135c82b63073252c64ee7a5fb",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-27.png"
   },
   {
     "question": "The main function of blood in mammals is to transport",
@@ -12792,14 +12857,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=27",
     "fingerprint": "17cca670dcacc4e9e303051a93211f0c25bf76a83c0e99512b5ab342d1f268b0",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-27.png"
   },
   {
     "question": "Which of the following is the correct order of the vertebrae along the spinal column? 4",
@@ -12954,14 +13020,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=28",
     "fingerprint": "40649d8fac155106fcb4a0ea42018951fe09148f1ebb6b1a6821b1fe7c244b64",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-28.png"
   },
   {
     "question": "The function of the structure labelled G is to",
@@ -12981,14 +13048,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=28",
     "fingerprint": "4c8281e030a69db1e3f78a043be7bd35291d96fa07f3e2166c2e4e3081dd025f",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-28.png"
   },
   {
     "question": "When it is cold, the blood vessels of the skin",
@@ -13170,14 +13238,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=28",
     "fingerprint": "af2004a4be1edb0408f37e93486f971d4dbdbc9ed1e3ef24405eb86ed7de274e",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-28.png"
   },
   {
     "question": "At which trophic level would the highest accumulation of a non-biodegrable substance occur?",
@@ -13548,14 +13617,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=30",
     "fingerprint": "88c6cef74cdcea2b1f8ca71d7bf5f9648a6612e52930c33f80a87300d593a33b",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-30.png"
   },
   {
     "question": "The mouth part of the insect is adapted for",
@@ -13575,14 +13645,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=30",
     "fingerprint": "2267b6aca7ecacf3ffac048a2a93c734012f3a7b21fccd19d7f2dcad62be11f5",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-30.png"
   },
   {
     "question": "Which of the following combinations differentiates a bony fish from a cartilaginous fish? I Presence of gills. II Absence of gill slits III Possession of bony skeleton IV Possession of laterally compressed body V Possession of dorso ventrally compressed body",
@@ -13602,14 +13673,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=30",
     "fingerprint": "61b26807bf32e8e686c3c49f4d9287942e31db9ebbc7aec75588134a289ef81e",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-30.png"
   },
   {
     "question": "Which is the most important adaptation of a bony fish to life in water?",
@@ -13656,14 +13728,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=30",
     "fingerprint": "ad02c78ea1ffe180a5f924115f9f7eab274184e08e3e8d2bd673b67c5c0320c4",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-30.png"
   },
   {
     "question": "Starch is usually stored in the part labelled",
@@ -13683,14 +13756,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=30",
     "fingerprint": "1385c5460552872b57a1733f2ba5c36d6378865c8cce44a1ab9b4fc730ea31d0",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-30.png"
   },
   {
     "question": "The failure of transport and respiratory systems in plants as well as the presence of reddish colour in stems and leaves result from the deficiency of",
@@ -13872,14 +13946,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=30",
     "fingerprint": "e3349f41e4d1528e584452af1937d98ac76c0c47197bfe740deb09181c9b0b42",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-30.png"
   },
   {
     "question": "The part labeled J is called",
@@ -13899,14 +13974,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=30",
     "fingerprint": "6cdff1c2e6449a4063a77d12a6dea5d9d3df3fc6b7d938d96148cfa9f68982c3",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-30.png"
   },
   {
     "question": "A circulatory system that does not allow mixing of oxygenated and de-oxygenated blood in mammalian heart is referred to as",
@@ -13983,7 +14059,7 @@
     "review_status": "answer_verified_from_diagram",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=31",
     "fingerprint": "2296866152a95daa8b3ec19ba6f6a1513fd71e53bac36f6b9de59109921dcae0",
-    "image_url": null,
+    "image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/jamb-bio-draft-0513.png",
     "approved_for_bot": false,
     "answer_status": "verified_from_source_diagram",
     "source_name": "LarnEDU",
@@ -14007,14 +14083,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=31",
     "fingerprint": "0b8426a2a9c93a998538f90848e9ea0dc241b84acb97e44eb83c206691251109",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-31.png"
   },
   {
     "question": "In animals, meiosis comes",
@@ -14115,14 +14192,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=31",
     "fingerprint": "73cef58bba28cb5e84306f370c9830103416bf4b594c8bcd1a9b2e28965a0f28",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-31.png"
   },
   {
     "question": "Temperature 6. Beans 7. Rock 8. Water. 3 0. Items 1-4 can be regarded as",
@@ -14196,14 +14274,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=31",
     "fingerprint": "54bcc84046852bc6cccb0001270cd8ea392763637cb481796e215266ae2708a0",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-31.png"
   },
   {
     "question": "Which of the following sets is made up of decomposers?",
@@ -14250,14 +14329,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=31",
     "fingerprint": "0a7a10bb27f672ade43a62098396a533fb16361dd36aaafaa9257f018a57797b",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-31.png"
   },
   {
     "question": "A biom where small mammals undergo aestivation for long periods is",
@@ -14277,14 +14357,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=31",
     "fingerprint": "50921021279235bf1df813b626f352851520f370ff79dd9a8a53f74c703de852",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-31.png"
   },
   {
     "question": "Ecological sucession ends with the formation of a stable",
@@ -14547,14 +14628,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=32",
     "fingerprint": "41d2d232a7db98b9154cf0da256c038116c5f6db1ed3d68a867bd5f738e22c48",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-32.png"
   },
   {
     "question": "The sexual reproductive functions is performed by the part labelled",
@@ -14574,14 +14656,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=32",
     "fingerprint": "b781bbd34c5f76c9bfb5a0002c3049ddb9c450d2db459ecf06147844184cd8e7",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-32.png"
   },
   {
     "question": "Which of the following is transmitted through mosquito bite?",
@@ -14898,14 +14981,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=33",
     "fingerprint": "74f8eaf5afa4e5bafed9832e6de993fa07887bfe6907b2083800d9eafce2b2cc",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-33.png"
   },
   {
     "question": "In an experiment to investigate the effect of nitrogen on the growth of plants, the substrate should be a medium of",
@@ -15141,14 +15225,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=33",
     "fingerprint": "9fae6fda1948c285eac8790b3e905c302460b0534eb0888eca140a9071027306",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-33.png"
   },
   {
     "question": "21. The type of placentation shown is",
@@ -15168,14 +15253,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=33",
     "fingerprint": "80c3e7f3bf6e2ddac21cc12d8ac31d392459710a0088e88b469fe59ec1d13832",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-33.png"
   },
   {
     "question": "The term caryopsis is used to describe a fruit in which the",
@@ -15333,7 +15419,7 @@
     "review_status": "answer_verified_from_diagram",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=34",
     "fingerprint": "5b4b400ada88be75631cb3b1e6b2238bf3fc3a133d3aa7667b39752a04482a78",
-    "image_url": null,
+    "image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/jamb-bio-draft-0563.png",
     "approved_for_bot": false,
     "answer_status": "verified_from_source_diagram",
     "source_name": "LarnEDU",
@@ -15357,14 +15443,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=34",
     "fingerprint": "efad7c556ce36f600c79250224fbada125e99246474f103de96022bc4cfe472f",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-34.png"
   },
   {
     "question": "The depth of illumination in a water body can be measured with a",
@@ -15411,14 +15498,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=34",
     "fingerprint": "58208c3b6a96507f96cbaf7820fefe8c700987ce5472ecbd240b90b8f93f28af",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-34.png"
   },
   {
     "question": "In spite of the removal of carbondioxide from the atmosphere, its amount remains more or less constant because",
@@ -15979,14 +16067,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=35",
     "fingerprint": "dc2e44023d8a8af06ec4d6beac041044553ce079dd2b8a5c97e3486477b3b30d",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-35.png"
   },
   {
     "question": "The parts labelled I and II constitute the",
@@ -16006,14 +16095,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=35",
     "fingerprint": "72228f66ca8b3e03d47590b8c1c4f9b587cd034c33003e49eb6f4efb4d18daf4",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-35.png"
   },
   {
     "question": "A food substance was treated with a few drops of Sudan III solution and a red coloration was obtained. The food contained",
@@ -16249,14 +16339,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=36",
     "fingerprint": "0bd466b7133b556d771b316a874e3d6fa3dc7375d95540d93f5bdccfbd5dbfe9",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-36.png"
   },
   {
     "question": "The female gamete is represented by",
@@ -16276,14 +16367,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=36",
     "fingerprint": "7afa3af34bff954d1345fee0258f2ec9970572903eb8ee9bd00b8125f0af5c13",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-36.png"
   },
   {
     "question": "The type of vegetable reproduction illustrated in the diagram above is",
@@ -16303,14 +16395,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=36",
     "fingerprint": "f0d69726fee56d11aa7b38f292c0cd3dd95ea901a0c1d6d9ae9cd386d3fe6e18",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-36.png"
   },
   {
     "question": "Coconut and oil palm fruits can be grouped as",
@@ -16465,14 +16558,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=36",
     "fingerprint": "cc204d74abd698ac4ddf78ed24a8c13b6d968198164249abdf2e1cbb00923d61",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-36.png"
   },
   {
     "question": "Toads and lizards in an ecosystem depend on a limited quantity of food. This is an example of",
@@ -16870,14 +16964,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=37",
     "fingerprint": "fe8b2b4db05d2d9501598f9a5c528d66b9d21f1fac248f97e66f8aa7027f633e",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-38.png"
   },
   {
     "question": "Water loss is regulated in plants and animals by both the",
@@ -16978,14 +17073,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=38",
     "fingerprint": "721402c567da6009ddab8083dd71cce878bb356b06f52ee067429df7bb7e5cf0",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-38.png"
   },
   {
     "question": "The ability of the cockroach to live in cracks and crevices is enhanced by the possession of",
@@ -17359,7 +17455,7 @@
     "review_status": "requires_missing_diagram",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=38",
     "fingerprint": "896a9233f96d0fb9cd20cd77721a5f07d218c6d35f059b3000cf0ba543096341",
-    "image_url": null,
+    "image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/jamb-bio-draft-0638.png",
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
@@ -17383,14 +17479,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=38",
     "fingerprint": "88cd1b2e233c289cc8baa6424cd247e9aaf7e85d193f39c028a0fbee9b6a6262",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-38.png"
   },
   {
     "question": "The most reliable estimate of growth is by measuring changes in",
@@ -17653,14 +17750,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=39",
     "fingerprint": "f217a719dc41d8af177560a03da99338ee5383fc4600e71236b1c38b58207445",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-39.png"
   },
   {
     "question": "One of the ways in which body cells differ from gamete cells is in the",
@@ -17734,14 +17832,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=39",
     "fingerprint": "b10c992e7f51b0a1bc836e3672176d22dfec2cebf7ed96e58dd3230bfafd3a3d",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-39.png"
   },
   {
     "question": "The line that represents efficient recycling combined with stringent conservation is",
@@ -17761,14 +17860,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=39",
     "fingerprint": "4909cb5f7ff9c99fb82c8f95e7ed3864807e52432e07559d1d16200e4c4750ca",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-39.png"
   },
   {
     "question": "After one week of life, the weights of five chicks of the same sex hatched simultaneously from the eggs the same hen and fed on the same diet were 45g, 40g 35g, 33, and 30g. This is an example of",
@@ -17923,14 +18023,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=39",
     "fingerprint": "2acec753c885eeb14144bfd07c7cf6eeea2d710900fd0db21b3f8e6029c4302f",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-40.png"
   },
   {
     "question": "The habitat of the cysticercus of Taenia solium is",
@@ -18058,14 +18159,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=40",
     "fingerprint": "c89398e17b77539f5abe36eee729c1ae40163ddebe9c0879babeabae7fdc851f",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-40.png"
   },
   {
     "question": "The structure labelled III represents the",
@@ -18085,14 +18187,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=40",
     "fingerprint": "4fb96d6f8a62618b5db842b70bb021c8dcbab78e289150d1f1a4ee71fe2cda2c",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-40.png"
   },
   {
     "question": "The bird’s bill adapted for fishing is labeled",
@@ -18112,14 +18215,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=40",
     "fingerprint": "b8e19676138c12aa6168f3a372e1f7176f0d67fc109755d0b5c2b57584ab1a2b",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-40.png"
   },
   {
     "question": "Toes of the feet ending in a sharp, curved hook suitable for holding and tearing are most likely to belong to the bird with the bill in",
@@ -18139,14 +18243,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=40",
     "fingerprint": "f66e9a12138e32d0a9ee7531e2b30adb38228589404e33df817f70dc59d3b7f3",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-40.png"
   },
   {
     "question": "In which of the following organisms does each cell combine the function of nutrition, reproduction and growth?",
@@ -18652,14 +18757,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=41",
     "fingerprint": "541101e23035c464f76ca6d498c9fbcc6d8d0d6b217d307d1960ab2fd05aed08",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-41.png"
   },
   {
     "question": "The structure labelled II is known as",
@@ -18679,14 +18785,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=41",
     "fingerprint": "f1ddd3f4cfb0d780e7b63a72ed977a5461bd75040860e3d26bcdec32d692ce2b",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-41.png"
   },
   {
     "question": "In mammals, the organ which performs digestive and endocrine functions is the",
@@ -18760,14 +18867,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=42",
     "fingerprint": "2fa6df29960d92d635ecf7e1cc193c7b50dc7d98dd271a256b91151621fdcfb8",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-42.png"
   },
   {
     "question": "Which of the bones is the radius?",
@@ -18787,14 +18895,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=42",
     "fingerprint": "5444f8ed92e621437bdaf90bcf066ecc0255ee0c11896db814d61ec4a63936d7",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-42.png"
   },
   {
     "question": "The construction of dams may lead to an increase in the prevalence of",
@@ -18949,14 +19058,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=42",
     "fingerprint": "d0c86c0651ddcb1f4c850769c7de873f05bcc3a9010db52f1516626b692e0ca9",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-42.png"
   },
   {
     "question": "The biomass is likely to increase in the sequence",
@@ -18976,14 +19086,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=42",
     "fingerprint": "9b6a676b50436a2454d360dc8fd4ef503ff3827a53c11a52f19d7f2bed579537",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-42.png"
   },
   {
     "question": "Which of the following characterized the white mangrove?",
@@ -19030,14 +19141,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=42",
     "fingerprint": "ce898268d8974121d4757576ddcb4937fb3e53fdbc4b26383a7839cd6138486b",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-42.png"
   },
   {
     "question": "From an evolutionary standpoint, the older a fossilbearing rock is the more likely it is to contain",
@@ -19165,14 +19277,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=43",
     "fingerprint": "85463ade70c0fc2a0a61bb6557e8bd87a0c89045569949bb26724498fa0107ec",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-43.png"
   },
   {
     "question": "The part labelled II is the",
@@ -19192,14 +19305,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=43",
     "fingerprint": "4b170e400a239d9e7d9bcfbc38939c3c985a6aafbf72ae703b25ef0c3dab7b85",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-43.png"
   },
   {
     "question": "Which of the following features are all associated with monocots?",
@@ -19381,14 +19495,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=43",
     "fingerprint": "f02149a6312f874abf880427eea30eab96e007193cb5ac0039ef5794d12ccef5",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-43.png"
   },
   {
     "question": "In mammals, re-absorption of salt takes place in",
@@ -19408,14 +19523,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=43",
     "fingerprint": "6a6747354b3adba7fd150fb1dc01475c984fe73a1540a4902d7a95a0c07cdd99",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-43.png"
   },
   {
     "question": "Peripheral arrangement of vascular tissues in dicots is a characteristic of the internal structure of the",
@@ -19462,14 +19578,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=44",
     "fingerprint": "e293b0f681b4e1001bbc0491c1139981692da8c4d935a9fe58ca8563a389c9db",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-44.png"
   },
   {
     "question": "The gas occupying the space labelled I is",
@@ -19489,14 +19606,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=44",
     "fingerprint": "7ada6e36bd253119de3aa22ff2e5e926d9f943f764ea058411cc27eeb23603e4",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-44.png"
   },
   {
     "question": "The scapula and the ischium are part of the",
@@ -19624,14 +19742,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=44",
     "fingerprint": "39e7c1e64abf5f6657d4297b42ce1314cf1d5034182c22efd6ccaeef9bbf14ce",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-44.png"
   },
   {
     "question": "The greatest amount of energy will be obtained by the oxidation of 100kg of",
@@ -19732,14 +19851,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=44",
     "fingerprint": "a3915592f89d96c2f850f0e0b5cb0c45f94036898ebbdf37e0e4d9a9f8228614",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-44.png"
   },
   {
     "question": "The fruit represented is mainly dispersed by",
@@ -19759,14 +19879,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=44",
     "fingerprint": "feb432d00123b785d159e88432972939eb77fa19402359cb521486a82c098a14",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-44.png"
   },
   {
     "question": "In an experiment to estimate the volume of air in a soil sample using a measuring cylinder, it was found that: Initial volume of water = p cm3 Volume of soil before mixing with water = q cm 3 Final volume of water after adding soil=r cm3. From the data above, which of the following deductions is correct?",
@@ -19786,14 +19907,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=44",
     "fingerprint": "8f4b141f36096d5ed6ae5dbbd63a8a6645550b452bd10e8ead86624ccda04226",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-44.png"
   },
   {
     "question": "An ecological succession often leads to",
@@ -19867,14 +19989,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=44",
     "fingerprint": "e3912650c29e3e349e77bbaade1689ab415715c0125826fcf33a8bb99f295c09",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-44.png"
   },
   {
     "question": "The soil becomes toxic to plants when the concentration of its essential elements is in the range labelled",
@@ -19894,14 +20017,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=44",
     "fingerprint": "5c7652f7c106f7c4daec5a67060779ae62bb76427b61203234db269d30eea735",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-45.png"
   },
   {
     "question": "The range at which soil essential element concentration is recorded for optimal plant growth is marked",
@@ -19921,14 +20045,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=45",
     "fingerprint": "6bc5029a95bb4e617441956241af3b964a5d31073fb9bce0b5f88fd7358a5d73",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-45.png"
   },
   {
     "question": "Which of the following growth activities in plants is brought about by gibberellins?",
@@ -20029,14 +20154,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=45",
     "fingerprint": "3e60ba3017ab25283f6c9a10803bff39de23897b4fd62e429b92bb92b2914d92",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-45.png"
   },
   {
     "question": "The disaster that would have the least destructive impact on animal life and balance in nature is",
@@ -20110,14 +20236,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=45",
     "fingerprint": "a84552447a8159565fb2deaf24ebd397ec7a2de83e913ddb42cad0fc80a62fed",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-45.png"
   },
   {
     "question": "A cross between an albino female and a genetically normal male will result in offspring that are",
@@ -20677,14 +20804,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=46",
     "fingerprint": "076c5d4771ed535bc976e0bc530c16dc1749be410059de00cd71facabb15afdb",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-46.png"
   },
   {
     "question": "In ferns, the structure above is equivalent to the",
@@ -20704,14 +20832,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=46",
     "fingerprint": "15806a98ff14e82acafd9cb24db34775bc18f16814f512825078cfec4e77b262",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-46.png"
   },
   {
     "question": "The centre for learning and memory in the human brain is the",
@@ -20785,14 +20914,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=46",
     "fingerprint": "6e498f9cf152a2f72f01aa7bfdd87233fd1d05197d2efc5bc8218a0f865f5359",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-46.png"
   },
   {
     "question": "The part labelled IV is the",
@@ -20812,14 +20942,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=46",
     "fingerprint": "b95a42ccbc01690841a16760fa815ad5df3f4496847189f00768f76d65843486",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-46.png"
   },
   {
     "question": "The gas produced during tissue respiration can be identified by using",
@@ -21001,14 +21132,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=46",
     "fingerprint": "efcadc4734d728f27b445f2d16807cc89d12cd08bfec584649fa1d1276d1c341",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-47.png"
   },
   {
     "question": "The part labelled II is the",
@@ -21028,14 +21160,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=47",
     "fingerprint": "25242629ae071f05638a8f6a79e2f837b49b205107213dfb65399288606722af",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-47.png"
   },
   {
     "question": "When specimen X is mixed with few drops of iodine solution, the appearance of a blue-black colour confirms that X is",
@@ -21082,14 +21215,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=47",
     "fingerprint": "bc7f3d87bea946c68969df50d89da62afc62895fbacdd66d645f6b517c3fc253",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-47.png"
   },
   {
     "question": "Blood vessels usually pass through the structure labelled",
@@ -21109,14 +21243,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=47",
     "fingerprint": "8cf7f7b480a6bad286dedfae8360748a2c5d4d772bf27a7cdc9e56015c90e9e0",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-47.png"
   },
   {
     "question": "Salts and water are absorbed in the roots and transported to the leaves by",
@@ -21811,14 +21946,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=48",
     "fingerprint": "08dfa07d70e7a0b4ddbe6a6a6040323ceefab7bb994e240c191eef8b0da3c8d1",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-48.png"
   },
   {
     "question": "Ovoviparity is the type of fertilization exhibited by the organism labelled",
@@ -21838,14 +21974,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=48",
     "fingerprint": "01581417f8b6583f808f8b010996fdbda14f5b8f7e264bd781515c67a1af5738",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-48.png"
   },
   {
     "question": "In the diagram, the hawk is",
@@ -21865,14 +22002,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=48",
     "fingerprint": "893a6a2a7b67ab371eb5df800f4ae5c27da5704f848cd51ce040fc128714b8e8",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-48.png"
   },
   {
     "question": "Example of competitors are",
@@ -22459,14 +22597,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=49",
     "fingerprint": "1fb5a28b035c4e17e962a97d6b8469cd755b50c484f65135da4c3d953395d6be",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-49.png"
   },
   {
     "question": "The experimental set-up can be used to demonstrate that",
@@ -22486,14 +22625,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=50",
     "fingerprint": "eb0da7673dcdc46e49f038dca31bf48bef5b76d350d0330f87f186ad1b1a0412",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-50.png"
   },
   {
     "question": "When a marine fish was taken from the ocean and put in a tank of fresh water, it died after a short period because",
@@ -22705,7 +22845,7 @@
     "review_status": "requires_missing_diagram",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=50",
     "fingerprint": "cf4924d87a3668e191d6606a388de53bd9722b8a00c2063a2ec2779c897053fa",
-    "image_url": null,
+    "image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/jamb-bio-draft-0836.png",
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
@@ -22729,14 +22869,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=50",
     "fingerprint": "59e3176bbb1f69d0cb979651e9ec84b2b132aef32a7c434669b222b9cc70f443",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-50.png"
   },
   {
     "question": "The gland usually found in the position labelled is the",
@@ -22756,14 +22897,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=50",
     "fingerprint": "473771f1136a6f55bdd185613cd01562bc5cfa0999db1d4b51210d1b859e5d11",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-50.png"
   },
   {
     "question": "A hormone secreted at IV serves to",
@@ -22783,14 +22925,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=50",
     "fingerprint": "b2da33025d6699a271c5de1dff9e61072136df41e692c78eaf28a35109242ded",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-50.png"
   },
   {
     "question": "To select and retain the desirable trait of large body size with farmer has observed in his herd, the farmer needs to",
@@ -22918,14 +23061,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=51",
     "fingerprint": "0511df84e3e5a17f1f08224ad51d505bb03b0c1969580c6021cd577eaf4eac11",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-51.png"
   },
   {
     "question": "The first four children of a couple were all girls. The probability that the fifth will also be a girl is",
@@ -23107,14 +23251,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=51",
     "fingerprint": "9e090cc1cefca9ac91046c7e3a3f55adbc246c821498a7dff4ab066ff36fb78d",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-51.png"
   },
   {
     "question": "In the experiment, the layer of oil serves to prevent water loss by",
@@ -23242,14 +23387,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=52",
     "fingerprint": "cf0eed87b629ff5514254b72f763dda802b616af1a0705660e89a2f73b9551df",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-52.png"
   },
   {
     "question": "The aim of the experiment is to demonstrate",
@@ -23269,14 +23415,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=52",
     "fingerprint": "883a698f52313952d4b05d6c7b00fc7ccfd6d9c8af7c3c769a8fa500314c6b2a",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-52.png"
   },
   {
     "question": "In the experimental set-up, the rubber sheet represents th organ called",
@@ -23296,14 +23443,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=52",
     "fingerprint": "d3f8fa32b4cd4cc1dc78e48d0b9fc28d88d89be41b85fde817033ce971889b03",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-52.png"
   },
   {
     "question": "The most important hormone that induces the ripening of fruit is",
@@ -23431,14 +23579,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=52",
     "fingerprint": "d1c62adb9a4f0273c3c0540ba146e852cbb891aa5f10df8060bf043c688280e1",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-52.png"
   },
   {
     "question": "The point marked I is referred to as",
@@ -23458,14 +23607,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=52",
     "fingerprint": "6458fbd072d454a0184e97639fb42f6bef3f34847159745c75ea6351beb8d1d7",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-52.png"
   },
   {
     "question": "Homologous pairs of chromosomes separate during",
@@ -24025,14 +24175,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=53",
     "fingerprint": "c23e926bc841b9c430328ebe9d2c5cb6d130fd9f920df1be72fa5f539608e38d",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-53.png"
   },
   {
     "question": "Which of the following results is to be expected If the set-up is left for several hours?",
@@ -24052,14 +24203,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=53",
     "fingerprint": "00933c0ad79b3be8501de3d8eddc43f33031e0f65d6ee115811cb9b762a6a491",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-53.png"
   },
   {
     "question": "An insect with a mandibulate mouth part will rn obtain its food by",
@@ -24163,7 +24315,7 @@
     "review_status": "requires_missing_diagram",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=54",
     "fingerprint": "07ac759d4af21c08ea6ff9a76c11825df1b7679005da396cd0bf841180e8033a",
-    "image_url": null,
+    "image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/jamb-bio-draft-0890.png",
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
@@ -24187,14 +24339,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=54",
     "fingerprint": "8e10e6f32c945d99e2ec61d1660ec7d4f4576352a9454270d5c39339bed54be1",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-54.png"
   },
   {
     "question": "The two key cations involved in the action potential of nerv transmissions are",
@@ -24241,14 +24394,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=54",
     "fingerprint": "7e73680cd371e1c0bf1295d931c82b0926b4d74974905683ad88511c5388d76b",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-54.png"
   },
   {
     "question": "The process of pollination involves the transfer of pollens from",
@@ -24268,14 +24422,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=54",
     "fingerprint": "3c30087a79b087bca926c7c646cd8dc9c1e8638c4891774885a059ccf614d8a9",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-54.png"
   },
   {
     "question": "The anaerobic fermentation of a glucose molecule yields",
@@ -24322,14 +24477,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=54",
     "fingerprint": "e2c873e8f93957cdfe627a712c66298675a31da41d502f380f7626ad0e7fcb28",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-54.png"
   },
   {
     "question": "The sweat gland is the structure labelled",
@@ -24349,14 +24505,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=54",
     "fingerprint": "4c1cdbc853110662fdae7f8c675b126087df15b3e6a38d9483a2c00c53126cd7",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-54.png"
   },
   {
     "question": "The type of reproduction that is common to both Hydra and yeast is",
@@ -24619,14 +24776,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=55",
     "fingerprint": "fdd633cb841d5798676403c15b540eca1c2a383fd0e69c032e121562dd4453ec",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-55.png"
   },
   {
     "question": "The most common characteristic of the fungal hyphae is possession of",
@@ -24673,14 +24831,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=55",
     "fingerprint": "7041055083b1a6c415e41e4a71f672d1e823787e64fe9fef4785f8d6292d4010",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-55.png"
   },
   {
     "question": "The endoplasmic reticulum is represented by the part labelledh the",
@@ -24700,14 +24859,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=55",
     "fingerprint": "eab69eb28c0affab030c72a340c47e01de74920e0e7ed25ec6e1f0861e3a9e34",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-55.png"
   },
   {
     "question": "The function of the long-winged reproductives in a termite colony is to",
@@ -24943,14 +25103,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=56",
     "fingerprint": "77eeb2f8b926dd8131379ab6a18182941519142eb7f7d997d0c85d4e51dcf630",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-56.png"
   },
   {
     "question": "High relative humidity will be expected in zones",
@@ -24970,14 +25131,15 @@
     "year": null,
     "correct_answer": null,
     "explanation": null,
-    "review_status": "requires_missing_diagram",
+    "review_status": "requires_diagram_review",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=56",
     "fingerprint": "791ab3e247d71fb7693ac95fe47a29453bf87c07485412c74898ceb6ab414531",
     "image_url": null,
     "approved_for_bot": false,
     "answer_status": "not_available_not_verified",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/biology-56.png"
   },
   {
     "question": "The scarcity of food causes a sudden decrease in popula size by",

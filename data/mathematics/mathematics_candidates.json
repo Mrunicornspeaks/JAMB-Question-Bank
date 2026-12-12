@@ -305,7 +305,8 @@
     "status": "answer_verified_from_diagram",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=3",
-    "fingerprint": "922d778a7f22188ac4b6b6a0ace86ed1e26cdef9c5581e4add4b60461eb0cf81"
+    "fingerprint": "922d778a7f22188ac4b6b6a0ace86ed1e26cdef9c5581e4add4b60461eb0cf81",
+    "image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/mathematics-0014.jpg"
   },
   {
     "id": "JAMB-MATH-DRAFT-0015",
@@ -437,7 +438,8 @@
     "status": "answer_verified_from_diagram",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=3",
-    "fingerprint": "ecb383b11813eee8784014634306436e9709010411e92053c53e8f4a4e724d0d"
+    "fingerprint": "ecb383b11813eee8784014634306436e9709010411e92053c53e8f4a4e724d0d",
+    "image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/mathematics-0020.jpg"
   },
   {
     "id": "JAMB-MATH-DRAFT-0021",
@@ -766,7 +768,8 @@
     "status": "answer_verified_from_diagram",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=4",
-    "fingerprint": "15c41b6623ef9a7dc8890fbe250da02d7b56da3bfe006870c5df2d5ad8f6b64e"
+    "fingerprint": "15c41b6623ef9a7dc8890fbe250da02d7b56da3bfe006870c5df2d5ad8f6b64e",
+    "image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/mathematics-0035.jpg"
   },
   {
     "id": "JAMB-MATH-DRAFT-0036",
@@ -788,7 +791,8 @@
     "status": "requires_missing_diagram",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=5",
-    "fingerprint": "ce850168de2a58d60eb5f0048dd40c1c6524bc18e81e90f04eb173ebff409ff8"
+    "fingerprint": "ce850168de2a58d60eb5f0048dd40c1c6524bc18e81e90f04eb173ebff409ff8",
+    "image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/mathematics-0036.jpg"
   },
   {
     "id": "JAMB-MATH-DRAFT-0037",
@@ -1250,7 +1254,8 @@
     "status": "answer_verified_from_diagram",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=7",
-    "fingerprint": "0e29d8bb69d500a8cec32f5aa076188b3249bd280bf6e1f5dbb6fe9de37ddfa1"
+    "fingerprint": "0e29d8bb69d500a8cec32f5aa076188b3249bd280bf6e1f5dbb6fe9de37ddfa1",
+    "image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/jamb-math-draft-0057.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0058",
@@ -1291,10 +1296,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=8",
-    "fingerprint": "45fefa07a1dfb44dab547af710f885bacbc4adfc1f9324d468a4fa6d0c9029c7"
+    "fingerprint": "45fefa07a1dfb44dab547af710f885bacbc4adfc1f9324d468a4fa6d0c9029c7",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-08.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0060",
@@ -1357,10 +1363,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=8",
-    "fingerprint": "ce3f17bc5d4e68cd9cdd309d89ba66bb594830ca81687fc98749e89721e36591"
+    "fingerprint": "ce3f17bc5d4e68cd9cdd309d89ba66bb594830ca81687fc98749e89721e36591",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-08.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0063",
@@ -1423,10 +1430,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=9",
-    "fingerprint": "d9a6dc473dfb8d7accc5ed4166ff401adae9daa189bd525f1499e089d074bfa4"
+    "fingerprint": "d9a6dc473dfb8d7accc5ed4166ff401adae9daa189bd525f1499e089d074bfa4",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-09.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0066",
@@ -1445,10 +1453,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=9",
-    "fingerprint": "47a51200eac47ca717d8e20c55a96af40fb0eb4e0262d01895c03d6bb944b4c1"
+    "fingerprint": "47a51200eac47ca717d8e20c55a96af40fb0eb4e0262d01895c03d6bb944b4c1",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-09.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0067",
@@ -1467,10 +1476,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=10",
-    "fingerprint": "4d7dd875b86e0134a23f101c3e43b433efaa3c1795f64322b1f64ac38b463319"
+    "fingerprint": "4d7dd875b86e0134a23f101c3e43b433efaa3c1795f64322b1f64ac38b463319",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-10.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0068",
@@ -1907,10 +1917,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=13",
-    "fingerprint": "ce4bca532b4934326f705595e7cc4f333a2027de1ecab4e83d2fd1563465f21f"
+    "fingerprint": "ce4bca532b4934326f705595e7cc4f333a2027de1ecab4e83d2fd1563465f21f",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-13.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0088",
@@ -2016,10 +2027,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=14",
-    "fingerprint": "44d7f30c39c1b1e45c78723344b34e31252f20a638d6f0ef377902f362509299"
+    "fingerprint": "44d7f30c39c1b1e45c78723344b34e31252f20a638d6f0ef377902f362509299",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-14.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0093",
@@ -2646,10 +2658,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=16",
-    "fingerprint": "0d0f7946d05afd89ee1463c25c77bf36fd6e3644eca0a0e07cf1433ff4ca51e2"
+    "fingerprint": "0d0f7946d05afd89ee1463c25c77bf36fd6e3644eca0a0e07cf1433ff4ca51e2",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-16.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0123",
@@ -2688,10 +2701,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=16",
-    "fingerprint": "0c0e86b2eaf53a00b7aa2bf31ff089924ed6e54fd49a95ab8c390054bf73c99a"
+    "fingerprint": "0c0e86b2eaf53a00b7aa2bf31ff089924ed6e54fd49a95ab8c390054bf73c99a",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-16.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0125",
@@ -2709,10 +2723,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=16",
-    "fingerprint": "07432728dae69e4c5e2540cc75daa94acca56cf26b64d1e1bc367d9fcc199c2f"
+    "fingerprint": "07432728dae69e4c5e2540cc75daa94acca56cf26b64d1e1bc367d9fcc199c2f",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-16.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0126",
@@ -2751,10 +2766,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=17",
-    "fingerprint": "af2e5eb66701b8918d20d2ed9f1edf91affbcd3e70c5b09d67361cd1d522f4e5"
+    "fingerprint": "af2e5eb66701b8918d20d2ed9f1edf91affbcd3e70c5b09d67361cd1d522f4e5",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-17.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0128",
@@ -2877,10 +2893,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=17",
-    "fingerprint": "47cd2d4789946813517fe2726770e5b5cecfa3c63c42737cbc4fa91358b9fad8"
+    "fingerprint": "47cd2d4789946813517fe2726770e5b5cecfa3c63c42737cbc4fa91358b9fad8",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-17.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0134",
@@ -3108,10 +3125,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=19",
-    "fingerprint": "d544901bc92d5884c5b60b75e0ab1795e0922a1815d0b90609fb4de587ffc594"
+    "fingerprint": "d544901bc92d5884c5b60b75e0ab1795e0922a1815d0b90609fb4de587ffc594",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-19.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0145",
@@ -3423,10 +3441,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=20",
-    "fingerprint": "ae42050e5ab3a9a8705eb2c5ab73169196f92c014f995ba9cdfe7a3bae087146"
+    "fingerprint": "ae42050e5ab3a9a8705eb2c5ab73169196f92c014f995ba9cdfe7a3bae087146",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-20.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0160",
@@ -3886,10 +3905,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=23",
-    "fingerprint": "9bb98d5964dc455994bf27ea6a23acee6a7a02518335e6d37df04e6affb4793e"
+    "fingerprint": "9bb98d5964dc455994bf27ea6a23acee6a7a02518335e6d37df04e6affb4793e",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-23.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0182",
@@ -3907,10 +3927,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=23",
-    "fingerprint": "8b7c37e19f2f7713fd3cac9c5033e6f16cf7192c3783925166a9def0ee45f6cf"
+    "fingerprint": "8b7c37e19f2f7713fd3cac9c5033e6f16cf7192c3783925166a9def0ee45f6cf",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-23.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0183",
@@ -3949,10 +3970,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=23",
-    "fingerprint": "c1d499ec47c60f2ce3bb48bedc8ae4b9b025b8b3cd95597d0c9e158fd8edf294"
+    "fingerprint": "c1d499ec47c60f2ce3bb48bedc8ae4b9b025b8b3cd95597d0c9e158fd8edf294",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-23.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0185",
@@ -3991,10 +4013,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=23",
-    "fingerprint": "2174e5b0af0b5dfce36161899122e6bf46d4fae03ae0449d558d0989490da9b3"
+    "fingerprint": "2174e5b0af0b5dfce36161899122e6bf46d4fae03ae0449d558d0989490da9b3",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-23.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0187",
@@ -4054,10 +4077,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=24",
-    "fingerprint": "db25ee787b07aa3e307a5f642a087b5cf86a54aeb08ec572b3fd5792b4ad28e0"
+    "fingerprint": "db25ee787b07aa3e307a5f642a087b5cf86a54aeb08ec572b3fd5792b4ad28e0",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-24.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0190",
@@ -4726,10 +4750,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=26",
-    "fingerprint": "f05369b0e32c97f303e676f64f343d01116a1b97ad59a17f43f97e3911fca184"
+    "fingerprint": "f05369b0e32c97f303e676f64f343d01116a1b97ad59a17f43f97e3911fca184",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-26.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0222",
@@ -4792,7 +4817,8 @@
     "status": "requires_missing_diagram",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=27",
-    "fingerprint": "24c132ad9c6a63cde739090c8d956a6d77355146f1d0aa3c5b2a4e8fbaa20495"
+    "fingerprint": "24c132ad9c6a63cde739090c8d956a6d77355146f1d0aa3c5b2a4e8fbaa20495",
+    "image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/jamb-math-draft-0224.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0225",
@@ -4936,10 +4962,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=28",
-    "fingerprint": "b0dd91375b15c3cdf3629fa774d168f1e858a2b90e8934a037c5e744ff834483"
+    "fingerprint": "b0dd91375b15c3cdf3629fa774d168f1e858a2b90e8934a037c5e744ff834483",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-28.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0232",
@@ -5525,10 +5552,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=30",
-    "fingerprint": "403967f002c2dbb94655dfc5d5cec9c2ab8990c8966839dd3a4ca5bda9b6587f"
+    "fingerprint": "403967f002c2dbb94655dfc5d5cec9c2ab8990c8966839dd3a4ca5bda9b6587f",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-30.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0260",
@@ -5609,10 +5637,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=30",
-    "fingerprint": "635f17a42ed765eb35f63a4ef381c6526ad8f14a49913610c079f996a852a3b1"
+    "fingerprint": "635f17a42ed765eb35f63a4ef381c6526ad8f14a49913610c079f996a852a3b1",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-30.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0264",
@@ -5630,10 +5659,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=30",
-    "fingerprint": "91fac8662e5ecd9c1752830f7fe7135503d12c3cf58e8fcbca364b38afb60913"
+    "fingerprint": "91fac8662e5ecd9c1752830f7fe7135503d12c3cf58e8fcbca364b38afb60913",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-30.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0265",
@@ -5714,10 +5744,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=31",
-    "fingerprint": "048dfebee49e2c2dfca34fb1fa9f84617e82061efdfe5e1878aef3859265cedd"
+    "fingerprint": "048dfebee49e2c2dfca34fb1fa9f84617e82061efdfe5e1878aef3859265cedd",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-31.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0269",
@@ -6386,10 +6417,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=33",
-    "fingerprint": "c2b3d42b2adcc00af80a4fb00a02a561cbe5d941c3a3077e56c25a68e858e8e9"
+    "fingerprint": "c2b3d42b2adcc00af80a4fb00a02a561cbe5d941c3a3077e56c25a68e858e8e9",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-33.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0301",
@@ -6491,10 +6523,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=34",
-    "fingerprint": "a472aef0fa5e578875fcffea47fa77cad4b4fbe5451df42714714cf14f5dfac2"
+    "fingerprint": "a472aef0fa5e578875fcffea47fa77cad4b4fbe5451df42714714cf14f5dfac2",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-34.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0306",
@@ -6512,10 +6545,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=34",
-    "fingerprint": "750a14e3cefe8bb94e3557c2032b74eb52cbbfc8f27ffb622b5d7b5d18a327f3"
+    "fingerprint": "750a14e3cefe8bb94e3557c2032b74eb52cbbfc8f27ffb622b5d7b5d18a327f3",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-34.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0307",
@@ -6617,10 +6651,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=34",
-    "fingerprint": "ad230dc6e42af77cb1631d9a7e0e6e8a96db8b06f3ffbcc2e1afc189a6de3b04"
+    "fingerprint": "ad230dc6e42af77cb1631d9a7e0e6e8a96db8b06f3ffbcc2e1afc189a6de3b04",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-34.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0312",
@@ -6659,10 +6694,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=34",
-    "fingerprint": "07a19ce5dd32f9afb660d8060df55f286584a370913f302f6fd3423baa0ec678"
+    "fingerprint": "07a19ce5dd32f9afb660d8060df55f286584a370913f302f6fd3423baa0ec678",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-34.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0314",
@@ -7016,10 +7052,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=36",
-    "fingerprint": "7efe1b34e7591a996c002078b560572abae867468964c1fa444df5adb0604c18"
+    "fingerprint": "7efe1b34e7591a996c002078b560572abae867468964c1fa444df5adb0604c18",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-36.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0331",
@@ -7163,10 +7200,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=36",
-    "fingerprint": "8e816f6dfc55923015f061be63ff14f9785fb83b1af489924a671d496c6e64e2"
+    "fingerprint": "8e816f6dfc55923015f061be63ff14f9785fb83b1af489924a671d496c6e64e2",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-36.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0338",
@@ -7268,10 +7306,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=37",
-    "fingerprint": "50f5f269a6d51910c080065908ee1bb595e45f393c6db00905fd143fdd345561"
+    "fingerprint": "50f5f269a6d51910c080065908ee1bb595e45f393c6db00905fd143fdd345561",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-37.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0343",
@@ -7352,10 +7391,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=37",
-    "fingerprint": "c99e4e6552cb0013477496746fd46f9bd4daa361335a5c6531a97b9fd023d32b"
+    "fingerprint": "c99e4e6552cb0013477496746fd46f9bd4daa361335a5c6531a97b9fd023d32b",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-37.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0347",
@@ -7940,10 +7980,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=39",
-    "fingerprint": "425ac7cc6c31fd1929a5486aa268ee52d64de8d11cb15b28eb311a8ba6547166"
+    "fingerprint": "425ac7cc6c31fd1929a5486aa268ee52d64de8d11cb15b28eb311a8ba6547166",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-39.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0375",
@@ -8066,10 +8107,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=40",
-    "fingerprint": "8a8b21fc02b1676d248c0afc5498da7a346f1cbd106080c050016fca11873cdf"
+    "fingerprint": "8a8b21fc02b1676d248c0afc5498da7a346f1cbd106080c050016fca11873cdf",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-40.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0381",
@@ -8108,10 +8150,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=40",
-    "fingerprint": "ce55340ef026e66462968a9370bdc6c06706d8b26a0fd9140d4111e633ac786b"
+    "fingerprint": "ce55340ef026e66462968a9370bdc6c06706d8b26a0fd9140d4111e633ac786b",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-40.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0383",
@@ -8129,10 +8172,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=40",
-    "fingerprint": "c1e84a17f1384455c9d38aaabbc5775db022c6d8e844ee461f6c49c9b8f2f6dc"
+    "fingerprint": "c1e84a17f1384455c9d38aaabbc5775db022c6d8e844ee461f6c49c9b8f2f6dc",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-40.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0384",
@@ -8276,10 +8320,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=41",
-    "fingerprint": "88b0385dda6792911bb452cf9b5c591b65463f33f422b44b3b1eadbe53e8e392"
+    "fingerprint": "88b0385dda6792911bb452cf9b5c591b65463f33f422b44b3b1eadbe53e8e392",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-41.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0391",
@@ -8297,10 +8342,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=41",
-    "fingerprint": "ec4d5c173cf5777d732be1868b6816bf6c08cbcf8babb06a1e651dbe54abffdc"
+    "fingerprint": "ec4d5c173cf5777d732be1868b6816bf6c08cbcf8babb06a1e651dbe54abffdc",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-41.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0392",
@@ -8465,10 +8511,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=43",
-    "fingerprint": "0f5a33e0769572c9a319df15d6ee64eef7ba220eaf6eaf908ec667318a6d046d"
+    "fingerprint": "0f5a33e0769572c9a319df15d6ee64eef7ba220eaf6eaf908ec667318a6d046d",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-43.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0400",
@@ -8696,10 +8743,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=44",
-    "fingerprint": "b0e8ae5a6c3310dc8d0a27300347363c97e01d269bb0db1da277b2d9285beaeb"
+    "fingerprint": "b0e8ae5a6c3310dc8d0a27300347363c97e01d269bb0db1da277b2d9285beaeb",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-44.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0411",
@@ -8717,10 +8765,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=44",
-    "fingerprint": "d153e2538bd660c44fb49c18aa58feb566371d55d439b971a6cea33ecc92b559"
+    "fingerprint": "d153e2538bd660c44fb49c18aa58feb566371d55d439b971a6cea33ecc92b559",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-44.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0412",
@@ -8906,10 +8955,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=45",
-    "fingerprint": "636588d21b50993f34290ae9372e37bd787b4430f4c783b565b9ac65d272314a"
+    "fingerprint": "636588d21b50993f34290ae9372e37bd787b4430f4c783b565b9ac65d272314a",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-45.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0421",
@@ -9347,10 +9397,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=46",
-    "fingerprint": "595981ad5b6128e537c8d8d33938c766f648243da621c4936c2366ceb9a01ad1"
+    "fingerprint": "595981ad5b6128e537c8d8d33938c766f648243da621c4936c2366ceb9a01ad1",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-46.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0442",
@@ -9473,10 +9524,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=46",
-    "fingerprint": "307a7a6c830407f81e0bc28e8199732c55ddbb7df57410d037b11c90de1038c2"
+    "fingerprint": "307a7a6c830407f81e0bc28e8199732c55ddbb7df57410d037b11c90de1038c2",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-46.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0448",
@@ -9494,10 +9546,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=47",
-    "fingerprint": "7c273caa6a4300682c01e8129aa83cd39139d7de5d5becb7371c4ec05afc2e8f"
+    "fingerprint": "7c273caa6a4300682c01e8129aa83cd39139d7de5d5becb7371c4ec05afc2e8f",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-47.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0449",
@@ -9578,10 +9631,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=47",
-    "fingerprint": "94110c4334bc4cff3bb4ce0477d87be9d8f05502bb47546665878c8fad739e4d"
+    "fingerprint": "94110c4334bc4cff3bb4ce0477d87be9d8f05502bb47546665878c8fad739e4d",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-47.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0453",
@@ -10103,10 +10157,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=49",
-    "fingerprint": "c7c1c69e7fd5aa830d4c354f48259fbec7f229b730b985d9282f858fb92e61f9"
+    "fingerprint": "c7c1c69e7fd5aa830d4c354f48259fbec7f229b730b985d9282f858fb92e61f9",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-49.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0478",
@@ -10187,10 +10242,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=50",
-    "fingerprint": "de781da8f975e83e8015fcfdb9556dc92ba3e57bbb1cdad92c547672716b3def"
+    "fingerprint": "de781da8f975e83e8015fcfdb9556dc92ba3e57bbb1cdad92c547672716b3def",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-50.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0482",
@@ -10334,10 +10390,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=51",
-    "fingerprint": "ff1c2c8dbedeaa7afe362bdcd139c692e8357f67ba9f86c99658d3f119263392"
+    "fingerprint": "ff1c2c8dbedeaa7afe362bdcd139c692e8357f67ba9f86c99658d3f119263392",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-51.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0489",
@@ -10691,10 +10748,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=52",
-    "fingerprint": "3d333c2bc7c1f258698e5c9ab87b6c19d622d3c50675fa95b774b6767456ec53"
+    "fingerprint": "3d333c2bc7c1f258698e5c9ab87b6c19d622d3c50675fa95b774b6767456ec53",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-52.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0506",
@@ -10838,10 +10896,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=53",
-    "fingerprint": "d94b324b5e53b420f7d72120262d3bcb7b73fc3db9b896f71e59922d34ec666d"
+    "fingerprint": "d94b324b5e53b420f7d72120262d3bcb7b73fc3db9b896f71e59922d34ec666d",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-53.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0513",
@@ -10859,10 +10918,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=53",
-    "fingerprint": "e341eaf03f89849273216b22957ea84de00cb5f40f581275482f99e1100b19dc"
+    "fingerprint": "e341eaf03f89849273216b22957ea84de00cb5f40f581275482f99e1100b19dc",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-53.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0514",
@@ -10880,10 +10940,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=53",
-    "fingerprint": "26a7abe78c48763330f5270cbc87662d4693546d1f8809e20e9636ddfa66491f"
+    "fingerprint": "26a7abe78c48763330f5270cbc87662d4693546d1f8809e20e9636ddfa66491f",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-53.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0515",
@@ -10901,10 +10962,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=53",
-    "fingerprint": "2e32e6d0384c9436fb83e848406b05af0e0aa98478132167c2a866eaf89f8e2a"
+    "fingerprint": "2e32e6d0384c9436fb83e848406b05af0e0aa98478132167c2a866eaf89f8e2a",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-53.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0516",
@@ -11006,10 +11068,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=53",
-    "fingerprint": "0f429d32a6b4cfbac765ff42f063ab6e73f9fcb362aed0ef4ac2ec0e73c8eff4"
+    "fingerprint": "0f429d32a6b4cfbac765ff42f063ab6e73f9fcb362aed0ef4ac2ec0e73c8eff4",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-53.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0521",
@@ -11531,10 +11594,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=55",
-    "fingerprint": "3129b4a140947ee856eb415c22905801f2c4a81c3e745e40169443feab28ba7e"
+    "fingerprint": "3129b4a140947ee856eb415c22905801f2c4a81c3e745e40169443feab28ba7e",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-55.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0546",
@@ -11657,10 +11721,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=56",
-    "fingerprint": "cc240c23a71563a9452a9d3b7594e2f71dd6a9f8c27d91e443e4851626523875"
+    "fingerprint": "cc240c23a71563a9452a9d3b7594e2f71dd6a9f8c27d91e443e4851626523875",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-56.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0552",
@@ -11720,10 +11785,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=56",
-    "fingerprint": "a1b126d566f86a31f42644cdf2aa2a92f2810f31cbba85d45b03a85d4d17de03"
+    "fingerprint": "a1b126d566f86a31f42644cdf2aa2a92f2810f31cbba85d45b03a85d4d17de03",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-56.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0555",
@@ -11741,10 +11807,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=56",
-    "fingerprint": "cf4f2e70f3808cb128e51fd67a14d08c2afdc0ee5f83fb06a729dd5d9c30f705"
+    "fingerprint": "cf4f2e70f3808cb128e51fd67a14d08c2afdc0ee5f83fb06a729dd5d9c30f705",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-56.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0556",
@@ -12329,10 +12396,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=58",
-    "fingerprint": "21e4cbde71296a3769008c6328514dd869478fffc131dbcd6b00a364f71d7a04"
+    "fingerprint": "21e4cbde71296a3769008c6328514dd869478fffc131dbcd6b00a364f71d7a04",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-58.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0584",
@@ -12581,10 +12649,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=60",
-    "fingerprint": "d6a503157791992f27d3cd2e7b5dbb200bbc33fabfe856157005b4f0b4e365c0"
+    "fingerprint": "d6a503157791992f27d3cd2e7b5dbb200bbc33fabfe856157005b4f0b4e365c0",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-60.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0596",
@@ -13211,10 +13280,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=63",
-    "fingerprint": "2cb93835b4ba941bbdc20d911a43516c2abbfb4888331a2e3682f1b9a8c4513b"
+    "fingerprint": "2cb93835b4ba941bbdc20d911a43516c2abbfb4888331a2e3682f1b9a8c4513b",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-63.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0626",
@@ -13589,10 +13659,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=65",
-    "fingerprint": "f7805c28950fb09e2472f19be6c02523b8c533080ce310caee99d4b0412b8c6b"
+    "fingerprint": "f7805c28950fb09e2472f19be6c02523b8c533080ce310caee99d4b0412b8c6b",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-65.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0644",
@@ -13673,10 +13744,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=65",
-    "fingerprint": "74587735a236b03bdb62bbf294b511bf1e1b32d5050bbe37d9f92377afc93b3f"
+    "fingerprint": "74587735a236b03bdb62bbf294b511bf1e1b32d5050bbe37d9f92377afc93b3f",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-65.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0648",
@@ -13778,10 +13850,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=66",
-    "fingerprint": "d5be35a3a198dde509b0d3ffaae6dd3eb89acccc09cde8ee99b24828e2e33ed1"
+    "fingerprint": "d5be35a3a198dde509b0d3ffaae6dd3eb89acccc09cde8ee99b24828e2e33ed1",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-66.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0653",
@@ -14492,10 +14565,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=68",
-    "fingerprint": "e76a026cca767f597a1a196358d1c0f9659fcbd122356465df3a850273183824"
+    "fingerprint": "e76a026cca767f597a1a196358d1c0f9659fcbd122356465df3a850273183824",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-68.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0687",
@@ -14555,10 +14629,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=69",
-    "fingerprint": "1eb3a69dd9437774ec62dc2e7a30607583d0b0b4be80d9f39f15907618bc185a"
+    "fingerprint": "1eb3a69dd9437774ec62dc2e7a30607583d0b0b4be80d9f39f15907618bc185a",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-69.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0690",
@@ -14765,10 +14840,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=70",
-    "fingerprint": "bd854260f4c09c4fe8d71fde72ecece6d6d07a540886f33b4f105ad33db57461"
+    "fingerprint": "bd854260f4c09c4fe8d71fde72ecece6d6d07a540886f33b4f105ad33db57461",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-70.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0700",
@@ -14975,10 +15051,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=71",
-    "fingerprint": "ba307d8bcc368d8cb6188b88aeee444342b876158ccb207546915f70b12690fb"
+    "fingerprint": "ba307d8bcc368d8cb6188b88aeee444342b876158ccb207546915f70b12690fb",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-71.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0710",
@@ -15164,10 +15241,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=72",
-    "fingerprint": "2fa17f0bdb2f380ddabf1ec5c616e1596f4b233ae65ed6565dc0674f0da65151"
+    "fingerprint": "2fa17f0bdb2f380ddabf1ec5c616e1596f4b233ae65ed6565dc0674f0da65151",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-72.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0719",
@@ -15395,10 +15473,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=73",
-    "fingerprint": "514cb0e500d052cf0c407477ac2a4225bb7a1a52b8f36379b0a380a6326bfd4d"
+    "fingerprint": "514cb0e500d052cf0c407477ac2a4225bb7a1a52b8f36379b0a380a6326bfd4d",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-73.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0730",
@@ -15416,10 +15495,11 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "requires_diagram_review",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=73",
-    "fingerprint": "70b4bbe7e3d1e5cf1b51f21cd2f2e718dd3a98825ee7df70c52cb26235caa60f"
+    "fingerprint": "70b4bbe7e3d1e5cf1b51f21cd2f2e718dd3a98825ee7df70c52cb26235caa60f",
+    "diagram_source_page_image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/main/data/diagrams/source-pages/mathematics-73.png"
   },
   {
     "id": "JAMB-MATH-DRAFT-0731",
