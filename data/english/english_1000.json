@@ -11253,15 +11253,16 @@
       "C": "No,I won’t",
       "D": "No,I will not visit"
     },
-    "correct_answer": null,
+    "correct_answer": "C",
     "explanation": null,
-    "answer_status": "not verified; no answer key imported",
-    "review_status": "automatically extracted draft; manual review required",
+    "answer_status": "cross_checked_with_published_key",
+    "review_status": "answer_cross_checked_with_published_key",
     "source_name": "LarnEDU",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Use-Of-English-Past-Questions-1983-2004-By-LarnEdu.pdf",
     "terms_url": "https://www.larnedu.com/jamb-past-practice-questions/",
     "reuse_note": "Publisher permits credited sharing and prohibits direct or indirect monetisation; exam-body rights not independently verified.",
-    "fingerprint": "1dc78af46edc8a43d70e8ed580a04d5686c0be5266119f3d94aaad5bfc20705d"
+    "fingerprint": "1dc78af46edc8a43d70e8ed580a04d5686c0be5266119f3d94aaad5bfc20705d",
+    "answer_source_url": "https://myschool.ng/classroom/english-language/10511"
   },
   {
     "id": "JAMB-ENG-1994-059",
@@ -13683,15 +13684,16 @@
       "C": "Bassey is determined",
       "D": "Bassey is unsympathetic"
     },
-    "correct_answer": null,
+    "correct_answer": "D",
     "explanation": null,
-    "answer_status": "not verified; no answer key imported",
-    "review_status": "automatically extracted draft; manual review required",
+    "answer_status": "cross_checked_with_published_key",
+    "review_status": "answer_cross_checked_with_published_key",
     "source_name": "LarnEDU",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Use-Of-English-Past-Questions-1983-2004-By-LarnEdu.pdf",
     "terms_url": "https://www.larnedu.com/jamb-past-practice-questions/",
     "reuse_note": "Publisher permits credited sharing and prohibits direct or indirect monetisation; exam-body rights not independently verified.",
-    "fingerprint": "47486009e30dfe5bf4ea7ddc0b8c2fbfe1087bce4b7bc338af56a6daa079d22e"
+    "fingerprint": "47486009e30dfe5bf4ea7ddc0b8c2fbfe1087bce4b7bc338af56a6daa079d22e",
+    "answer_source_url": "https://myschool.ng/classroom/english-language/10765"
   },
   {
     "id": "JAMB-ENG-1997-071",
@@ -15333,15 +15335,16 @@
       "C": "on the alert",
       "D": "for alert"
     },
-    "correct_answer": null,
+    "correct_answer": "C",
     "explanation": null,
-    "answer_status": "not verified; no answer key imported",
-    "review_status": "automatically extracted draft; manual review required",
+    "answer_status": "cross_checked_with_published_key",
+    "review_status": "answer_cross_checked_with_published_key",
     "source_name": "LarnEDU",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Use-Of-English-Past-Questions-1983-2004-By-LarnEdu.pdf",
     "terms_url": "https://www.larnedu.com/jamb-past-practice-questions/",
     "reuse_note": "Publisher permits credited sharing and prohibits direct or indirect monetisation; exam-body rights not independently verified.",
-    "fingerprint": "3d83ac3914d084c19fce068bb40d063b6d60d7953bad9d9bac287634758f6e50"
+    "fingerprint": "3d83ac3914d084c19fce068bb40d063b6d60d7953bad9d9bac287634758f6e50",
+    "answer_source_url": "https://myschool.ng/classroom/english-language/11219"
   },
   {
     "id": "JAMB-ENG-1999-077",

@@ -15679,16 +15679,17 @@
     "subject": "Biology",
     "exam": "JAMB/UTME",
     "year": null,
-    "correct_answer": null,
+    "correct_answer": "B",
     "explanation": null,
-    "review_status": "requires_transcription_review",
+    "review_status": "answer_cross_checked_with_published_key",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Biology-Past-Questions_1983-2004.pdf#page=35",
     "fingerprint": "dee840d82bd48fa601c8007c47ccc9f1c95bbc864e254c984c2b8023967cf1f4",
     "image_url": null,
     "approved_for_bot": false,
-    "answer_status": "not_available_not_verified",
+    "answer_status": "cross_checked_with_published_key",
     "source_name": "LarnEDU",
-    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/"
+    "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
+    "answer_source_url": "https://myschool.ng/classroom/biology/5693"
   },
   {
     "question": "Annelids differ from nematodes in that they",

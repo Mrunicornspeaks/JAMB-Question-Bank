@@ -118,10 +118,10 @@
     "subject": "Economics",
     "exam": "JAMB/UTME",
     "year": null,
-    "correct_answer": null,
+    "correct_answer": "D",
     "explanation": null,
     "approved_for_bot": false,
-    "review_status": "Visually transcribed from source PDF; subject accuracy and source errors require review",
+    "review_status": "answer_cross_checked_with_published_key",
     "source_name": "LarnEDU",
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Economics-Past-Questions-1983-2004.pdf#page=59",
     "source_terms": "https://www.larnedu.com/jamb-past-practice-questions/",
@@ -130,11 +130,12 @@
       "Recovered complete options and removed stray punctuation/merged labels. Source stem grammar retained."
     ],
     "source_visual_review": true,
-    "answer_status": "No source answer key imported; correct answer and explanation are null.",
+    "answer_status": "cross_checked_with_published_key",
     "requires_subject_review": true,
     "image_url": null,
     "reuse_note": "Credit LarnEDU. Publisher permits credited sharing and prohibits direct or indirect monetisation. Exam-body rights not independently verified.",
-    "fingerprint_method": "NFKC casefold alphanumeric stem plus sorted options"
+    "fingerprint_method": "NFKC casefold alphanumeric stem plus sorted options",
+    "answer_source_url": "https://myschool.ng/classroom/economics/4974"
   },
   {
     "question": "An advantage of the soleproprietorship over the partnership form of business organization is that",
