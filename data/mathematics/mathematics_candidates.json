@@ -788,7 +788,7 @@
     },
     "correct_answer": null,
     "explanation": null,
-    "status": "requires_missing_diagram",
+    "status": "correct_answer_not_in_options",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=5",
     "fingerprint": "ce850168de2a58d60eb5f0048dd40c1c6524bc18e81e90f04eb173ebff409ff8",
