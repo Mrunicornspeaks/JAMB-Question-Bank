@@ -1,14 +1,14 @@
 {
-  "updated": "2026-11-24",
-  "total_draft_records": 8339,
+  "updated": "2026-12-13",
+  "total_draft_records": 8383,
   "requested_final_total": 18138,
-  "remaining_additions": 9799,
+  "remaining_additions": 9755,
   "instructions": "Paths are relative to data/. Choose JSON or CSV, load every part for each subject and deduplicate by id. Records require review before use in a bot. Dataset reuse restrictions apply.",
   "subjects": [
     {
       "subject": "Mathematics",
       "slug": "mathematics",
-      "total_draft_records": 761,
+      "total_draft_records": 805,
       "json_parts": [
         {
           "path": "mathematics/mathematics_candidates.json",
@@ -21,6 +21,10 @@
         {
           "path": "mathematics/mathematics_manual_2026_11_24.json",
           "records": 9
+        },
+        {
+          "path": "mathematics/mathematics_github_2026_12_13.json",
+          "records": 44
         }
       ],
       "csv_parts": [
@@ -35,6 +39,10 @@
         {
           "path": "mathematics/mathematics_manual_2026_11_24.csv",
           "records": 9
+        },
+        {
+          "path": "mathematics/mathematics_github_2026_12_13.csv",
+          "records": 44
         }
       ]
     },
