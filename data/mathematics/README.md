@@ -1,4 +1,10 @@
-# Mathematics — 761 draft records
+# Mathematics — 805 records
+
+The 44 new practice adaptations include answer letters and worked solutions. Load all four Mathematics parts in the [manifest](../manifest.json) in one format only. There are 68 additions to the original 737, leaving 932 toward the expansion target.
+
+[December CSV](mathematics_github_2026_12_13.csv) · [December JSON](mathematics_github_2026_12_13.json) · [Sources and licence](github_sources_2026_12_13.md)
+
+## November 2026 snapshot
 
 Updated 24 November 2026: **24 additional draft records** across two supplemental batches. The latest batch adds **9 questions**, manually checked against source PDF page images. 976 additions remain toward the requested 1,000 additional questions for this subject.
 
