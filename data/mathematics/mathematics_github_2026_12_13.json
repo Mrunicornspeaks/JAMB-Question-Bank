@@ -1,0 +1,1278 @@
+[
+  {
+    "id": "JAMB-MATH-GH-LAHAN-2023-1",
+    "subject": "Mathematics",
+    "exam": "JAMB/UTME",
+    "year": null,
+    "question": "How many distinct arrangements use all eight letters of SYLLABUS once each?",
+    "options": {
+      "A": "20160",
+      "B": "10080",
+      "C": "40320",
+      "D": "5040"
+    },
+    "correct_answer": "B",
+    "explanation": "The two S letters and two L letters are indistinguishable. Divide 8! by 2! × 2! to get 10080.",
+    "approved_for_bot": false,
+    "review_status": "Independently solved practice adaptation",
+    "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+    "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+    "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+    "source_locator": "year_2023 item 1",
+    "fingerprint": "1d5a930efb4251b4251709b0e33fc969802904fa2d6e40f169664c114b77b4c7",
+    "editorial_changes": [
+      "Reworded exercise with independently prepared solution and reordered or revised choices."
+    ],
+    "answer_status": "Independently solved",
+    "requires_subject_review": true,
+    "image_url": null,
+    "reuse_note": "Repository MIT notice in github_sources_2026_12_13.md. Third-party exam rights and year unconfirmed."
+  },
+  {
+    "id": "JAMB-MATH-GH-LAHAN-2023-2",
+    "subject": "Mathematics",
+    "exam": "JAMB/UTME",
+    "year": null,
+    "question": "Evaluate 16^0.16 × 16^0.04 × 2^0.2.",
+    "options": {
+      "A": "2",
+      "B": "8",
+      "C": "1",
+      "D": "4"
+    },
+    "correct_answer": "A",
+    "explanation": "The first two factors combine to 16^0.2. The product is 32^0.2, the fifth root of 32.",
+    "approved_for_bot": false,
+    "review_status": "Independently solved practice adaptation",
+    "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+    "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+    "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+    "source_locator": "year_2023 item 2",
+    "fingerprint": "89d7ec7489a5e597193f07bc9173afd7bab39eb65413e3d913564f8673bd587b",
+    "editorial_changes": [
+      "Reworded exercise with independently prepared solution and reordered or revised choices."
+    ],
+    "answer_status": "Independently solved",
+    "requires_subject_review": true,
+    "image_url": null,
+    "reuse_note": "Repository MIT notice in github_sources_2026_12_13.md. Third-party exam rights and year unconfirmed."
+  },
+  {
+    "id": "JAMB-MATH-GH-LAHAN-2023-9",
+    "subject": "Mathematics",
+    "exam": "JAMB/UTME",
+    "year": null,
+    "question": "Which interval solves 3(x − 1) ≤ 2(x − 3)?",
+    "options": {
+      "A": "x ≥ 3",
+      "B": "x ≤ 3",
+      "C": "x ≥ −3",
+      "D": "x ≤ −3"
+    },
+    "correct_answer": "D",
+    "explanation": "Expanding gives 3x − 3 ≤ 2x − 6. Subtract 2x and add 3 to obtain x ≤ −3.",
+    "approved_for_bot": false,
+    "review_status": "Independently solved practice adaptation",
+    "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+    "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+    "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+    "source_locator": "year_2023 item 9",
+    "fingerprint": "ad72cb633192ddb6e2024da86f6508f97095d89984499f41abc016187876f501",
+    "editorial_changes": [
+      "Reworded exercise with independently prepared solution and reordered or revised choices."
+    ],
+    "answer_status": "Independently solved",
+    "requires_subject_review": true,
+    "image_url": null,
+    "reuse_note": "Repository MIT notice in github_sources_2026_12_13.md. Third-party exam rights and year unconfirmed."
+  },
+  {
+    "id": "JAMB-MATH-GH-LAHAN-2023-12",
+    "subject": "Mathematics",
+    "exam": "JAMB/UTME",
+    "year": null,
+    "question": "Give the quotient 1101001₂ ÷ 101₂ in binary.",
+    "options": {
+      "A": "11101₂",
+      "B": "11001₂",
+      "C": "10111₂",
+      "D": "10101₂"
+    },
+    "correct_answer": "D",
+    "explanation": "The decimal division is 105 ÷ 5 = 21. Since 21 = 16 + 4 + 1, the quotient is 10101₂.",
+    "approved_for_bot": false,
+    "review_status": "Independently solved practice adaptation",
+    "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+    "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+    "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+    "source_locator": "year_2023 item 12",
+    "fingerprint": "5129fb2fdfe0e84a8db4044bc216265a0d317e38386567bf40f179a0106aae6e",
+    "editorial_changes": [
+      "Reworded exercise with independently prepared solution and reordered or revised choices."
+    ],
+    "answer_status": "Independently solved",
+    "requires_subject_review": true,
+    "image_url": null,
+    "reuse_note": "Repository MIT notice in github_sources_2026_12_13.md. Third-party exam rights and year unconfirmed."
+  },
+  {
+    "id": "JAMB-MATH-GH-LAHAN-2023-13",
+    "subject": "Mathematics",
+    "exam": "JAMB/UTME",
+    "year": null,
+    "question": "Express (3 − √3)/(2 + √3) in the form a + b√3 for integers a and b. Find (a, b).",
+    "options": {
+      "A": "(9, −5)",
+      "B": "(9, 5)",
+      "C": "(3, −1)",
+      "D": "(−5, 9)"
+    },
+    "correct_answer": "A",
+    "explanation": "Multiplying by (2 − √3)/(2 − √3) makes the denominator 1 and the numerator 6 − 5√3 + 3.",
+    "approved_for_bot": false,
+    "review_status": "Independently solved practice adaptation",
+    "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+    "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+    "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+    "source_locator": "year_2023 item 13",
+    "fingerprint": "a0185805c1188f4a4c3b3b9aa6894195133321706196c05fe1e4ec99967bee22",
+    "editorial_changes": [
+      "Reworded exercise with independently prepared solution and reordered or revised choices."
+    ],
+    "answer_status": "Independently solved",
+    "requires_subject_review": true,
+    "image_url": null,
+    "reuse_note": "Repository MIT notice in github_sources_2026_12_13.md. Third-party exam rights and year unconfirmed."
+  },
+  {
+    "id": "JAMB-MATH-GH-LAHAN-2023-14",
+    "subject": "Mathematics",
+    "exam": "JAMB/UTME",
+    "year": null,
+    "question": "Points (−3, −14) and (t, −5) are 9 units apart. Determine t.",
+    "options": {
+      "A": "−3",
+      "B": "0",
+      "C": "−9",
+      "D": "3"
+    },
+    "correct_answer": "A",
+    "explanation": "The vertical separation is already 9, so the horizontal separation must be zero. Thus t = −3.",
+    "approved_for_bot": false,
+    "review_status": "Independently solved practice adaptation",
+    "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+    "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+    "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+    "source_locator": "year_2023 item 14",
+    "fingerprint": "30d3d2636f7ef841d7470bf7d05ed1b44117e3be4a91398dc6f7c44d2b98c79f",
+    "editorial_changes": [
+      "Reworded exercise with independently prepared solution and reordered or revised choices."
+    ],
+    "answer_status": "Independently solved",
+    "requires_subject_review": true,
+    "image_url": null,
+    "reuse_note": "Repository MIT notice in github_sources_2026_12_13.md. Third-party exam rights and year unconfirmed."
+  },
+  {
+    "id": "JAMB-MATH-GH-LAHAN-2023-16",
+    "subject": "Mathematics",
+    "exam": "JAMB/UTME",
+    "year": null,
+    "question": "Find the limit of (x² + 4x − 12)/(x² − 2x) as x approaches 2.",
+    "options": {
+      "A": "2",
+      "B": "8",
+      "C": "0",
+      "D": "4"
+    },
+    "correct_answer": "D",
+    "explanation": "For x near but unequal to 2, cancel x − 2 to obtain (x + 6)/x. Its limit is 8/2 = 4.",
+    "approved_for_bot": false,
+    "review_status": "Independently solved practice adaptation",
+    "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+    "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+    "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+    "source_locator": "year_2023 item 16",
+    "fingerprint": "b15c4cc300d2fb68604e22d9885b0949c1a023597e95355e40aaf332196d2c5d",
+    "editorial_changes": [
+      "Reworded exercise with independently prepared solution and reordered or revised choices."
+    ],
+    "answer_status": "Independently solved",
+    "requires_subject_review": true,
+    "image_url": null,
+    "reuse_note": "Repository MIT notice in github_sources_2026_12_13.md. Third-party exam rights and year unconfirmed."
+  },
+  {
+    "id": "JAMB-MATH-GH-LAHAN-2023-24",
+    "subject": "Mathematics",
+    "exam": "JAMB/UTME",
+    "year": null,
+    "question": "For the first five prime numbers, find the mean absolute deviation about their arithmetic mean.",
+    "options": {
+      "A": "5.6",
+      "B": "2.8",
+      "C": "2.72",
+      "D": "13.6"
+    },
+    "correct_answer": "C",
+    "explanation": "The values 2, 3, 5, 7 and 11 average 5.6. Their absolute deviations sum to 3.6 + 2.6 + 0.6 + 1.4 + 5.4 = 13.6. Divide by 5.",
+    "approved_for_bot": false,
+    "review_status": "Independently solved practice adaptation",
+    "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+    "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+    "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+    "source_locator": "year_2023 item 24",
+    "fingerprint": "2b920173c2a96fa6a15bb52f3525799f39a8be181b6e5fc8bb12755570bdf8f2",
+    "editorial_changes": [
+      "Reworded exercise with independently prepared solution and reordered or revised choices."
+    ],
+    "answer_status": "Independently solved",
+    "requires_subject_review": true,
+    "image_url": null,
+    "reuse_note": "Repository MIT notice in github_sources_2026_12_13.md. Third-party exam rights and year unconfirmed."
+  },
+  {
+    "id": "JAMB-MATH-GH-LAHAN-2023-25",
+    "subject": "Mathematics",
+    "exam": "JAMB/UTME",
+    "year": null,
+    "question": "What area in square units lies between y = 2x² + 10 and y = 4x + 16 over the interval bounded by their intersections?",
+    "options": {
+      "A": "64/3",
+      "B": "32/3",
+      "C": "18",
+      "D": "44/3"
+    },
+    "correct_answer": "A",
+    "explanation": "Equating the functions gives x = −1 and 3. Integrate the upper line minus the parabola. Evaluating 2x² + 6x − 2x³/3 from −1 to 3 gives 18 + 10/3 = 64/3.",
+    "approved_for_bot": false,
+    "review_status": "Independently solved practice adaptation",
+    "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+    "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+    "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+    "source_locator": "year_2023 item 25",
+    "fingerprint": "2e04f2db671276d18fe654ea60cecdb106111cc63025453753c5dfc3a86b6096",
+    "editorial_changes": [
+      "Reworded exercise with independently prepared solution and reordered or revised choices."
+    ],
+    "answer_status": "Independently solved",
+    "requires_subject_review": true,
+    "image_url": null,
+    "reuse_note": "Repository MIT notice in github_sources_2026_12_13.md. Third-party exam rights and year unconfirmed."
+  },
+  {
+    "id": "JAMB-MATH-GH-LAHAN-2023-26",
+    "subject": "Mathematics",
+    "exam": "JAMB/UTME",
+    "year": null,
+    "question": "The numeral 402 in base b represents 102 in decimal. Find b.",
+    "options": {
+      "A": "8",
+      "B": "7",
+      "C": "6",
+      "D": "5"
+    },
+    "correct_answer": "D",
+    "explanation": "Positional notation gives 4b² + 2 = 102, so b² = 25. The positive base is 5.",
+    "approved_for_bot": false,
+    "review_status": "Independently solved practice adaptation",
+    "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+    "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+    "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+    "source_locator": "year_2023 item 26",
+    "fingerprint": "5a572c7c7c3c72baa259876b0c4eddcb584cdebe7bcee9172ba3a0a97545ab98",
+    "editorial_changes": [
+      "Reworded exercise with independently prepared solution and reordered or revised choices."
+    ],
+    "answer_status": "Independently solved",
+    "requires_subject_review": true,
+    "image_url": null,
+    "reuse_note": "Repository MIT notice in github_sources_2026_12_13.md. Third-party exam rights and year unconfirmed."
+  },
+  {
+    "id": "JAMB-MATH-GH-LAHAN-2023-30",
+    "subject": "Mathematics",
+    "exam": "JAMB/UTME",
+    "year": null,
+    "question": "Let A = {1, 2, 3, 4, 5, 6} and B = {2, 4, 6, 8}. Which set consists of the elements in exactly one of A and B?",
+    "options": {
+      "A": "{8}",
+      "B": "{1, 3, 5}",
+      "C": "{2, 4, 6}",
+      "D": "{1, 3, 5, 8}"
+    },
+    "correct_answer": "D",
+    "explanation": "Only A contains 1, 3 and 5. Only B contains 8. Combine these and exclude the shared even numbers.",
+    "approved_for_bot": false,
+    "review_status": "Independently solved practice adaptation",
+    "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+    "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+    "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+    "source_locator": "year_2023 item 30",
+    "fingerprint": "bbb223f4f05cd3b60123c2bd0db7addc3a0320c7575c710161820cd900fc3051",
+    "editorial_changes": [
+      "Reworded exercise with independently prepared solution and reordered or revised choices."
+    ],
+    "answer_status": "Independently solved",
+    "requires_subject_review": true,
+    "image_url": null,
+    "reuse_note": "Repository MIT notice in github_sources_2026_12_13.md. Third-party exam rights and year unconfirmed."
+  },
+  {
+    "id": "JAMB-MATH-GH-LAHAN-2023-35",
+    "subject": "Mathematics",
+    "exam": "JAMB/UTME",
+    "year": null,
+    "question": "What remainder results when −2x³ + 6x² + 17x − 21 is divided by x + 1?",
+    "options": {
+      "A": "−30",
+      "B": "32",
+      "C": "−32",
+      "D": "30"
+    },
+    "correct_answer": "A",
+    "explanation": "By the remainder theorem, substitute −1. This gives 2 + 6 − 17 − 21 = −30.",
+    "approved_for_bot": false,
+    "review_status": "Independently solved practice adaptation",
+    "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+    "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+    "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+    "source_locator": "year_2023 item 35",
+    "fingerprint": "9a46cbce9c52571987405a66277ca9da756022c50ed2b73e09a6ccc44e146c88",
+    "editorial_changes": [
+      "Reworded exercise with independently prepared solution and reordered or revised choices."
+    ],
+    "answer_status": "Independently solved",
+    "requires_subject_review": true,
+    "image_url": null,
+    "reuse_note": "Repository MIT notice in github_sources_2026_12_13.md. Third-party exam rights and year unconfirmed."
+  },
+  {
+    "id": "JAMB-MATH-GH-LAHAN-2023-37",
+    "subject": "Mathematics",
+    "exam": "JAMB/UTME",
+    "year": null,
+    "question": "Solve x² − x − 4 ≤ 2 over the real numbers.",
+    "options": {
+      "A": "x ≤ −2 or x ≥ 3",
+      "B": "−3 ≤ x ≤ 2",
+      "C": "−2 ≤ x ≤ 3",
+      "D": "−2 < x < 3"
+    },
+    "correct_answer": "C",
+    "explanation": "Factor as (x − 3)(x + 2) ≤ 0. The product is nonpositive between the roots, including both endpoints.",
+    "approved_for_bot": false,
+    "review_status": "Independently solved practice adaptation",
+    "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+    "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+    "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+    "source_locator": "year_2023 item 37",
+    "fingerprint": "e2115f265c90701d4f6940faeff3845a7002e10077816db94b9e2b1683332e68",
+    "editorial_changes": [
+      "Reworded exercise with independently prepared solution and reordered or revised choices."
+    ],
+    "answer_status": "Independently solved",
+    "requires_subject_review": true,
+    "image_url": null,
+    "reuse_note": "Repository MIT notice in github_sources_2026_12_13.md. Third-party exam rights and year unconfirmed."
+  },
+  {
+    "id": "JAMB-MATH-GH-LAHAN-2023-38",
+    "subject": "Mathematics",
+    "exam": "JAMB/UTME",
+    "year": null,
+    "question": "An arithmetic sequence starts 3, 8, 13, 18. Which formula gives term n, starting at n = 1?",
+    "options": {
+      "A": "5n − 2",
+      "B": "5n + 2",
+      "C": "5n − 3",
+      "D": "3n + 5"
+    },
+    "correct_answer": "A",
+    "explanation": "The common difference is 5. Term n is 3 + 5(n − 1) = 5n − 2.",
+    "approved_for_bot": false,
+    "review_status": "Independently solved practice adaptation",
+    "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+    "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+    "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+    "source_locator": "year_2023 item 38",
+    "fingerprint": "7b8c3514bb58b13c2b633efac38ea63e95bbe0d673d6148f4a84f0b450472935",
+    "editorial_changes": [
+      "Reworded exercise with independently prepared solution and reordered or revised choices."
+    ],
+    "answer_status": "Independently solved",
+    "requires_subject_review": true,
+    "image_url": null,
+    "reuse_note": "Repository MIT notice in github_sources_2026_12_13.md. Third-party exam rights and year unconfirmed."
+  },
+  {
+    "id": "JAMB-MATH-GH-LAHAN-2023-40",
+    "subject": "Mathematics",
+    "exam": "JAMB/UTME",
+    "year": null,
+    "question": "A positive quantity is increased separately by 35% and by 80%. What is the ratio of the first result to the second?",
+    "options": {
+      "A": "16:7",
+      "B": "4:3",
+      "C": "7:16",
+      "D": "3:4"
+    },
+    "correct_answer": "D",
+    "explanation": "For an initial value of 100 the two results are 135 and 180. Dividing both by 45 gives 3:4.",
+    "approved_for_bot": false,
+    "review_status": "Independently solved practice adaptation",
+    "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+    "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+    "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+    "source_locator": "year_2023 item 40",
+    "fingerprint": "5dfdc453883b6842a6738ecbe2021a6359b0d6a930f7c6e55aa40ae06b3c4c34",
+    "editorial_changes": [
+      "Reworded exercise with independently prepared solution and reordered or revised choices."
+    ],
+    "answer_status": "Independently solved",
+    "requires_subject_review": true,
+    "image_url": null,
+    "reuse_note": "Repository MIT notice in github_sources_2026_12_13.md. Third-party exam rights and year unconfirmed."
+  },
+  {
+    "id": "JAMB-MATH-GH-LAHAN-2023-36",
+    "subject": "Mathematics",
+    "exam": "JAMB/UTME",
+    "year": null,
+    "question": "Which identity defines commutativity of a binary operation ★ for all elements a, b and c?",
+    "options": {
+      "A": "a ★ a = a",
+      "B": "a ★ b = b ★ a",
+      "C": "a ★ b = a",
+      "D": "(a ★ b) ★ c = a ★ (b ★ c)"
+    },
+    "correct_answer": "B",
+    "explanation": "Commutativity means interchanging the two inputs leaves the result unchanged. Regrouping three inputs instead describes associativity.",
+    "approved_for_bot": false,
+    "review_status": "Independently solved practice adaptation",
+    "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+    "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+    "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+    "source_locator": "year_2023 item 36",
+    "fingerprint": "92da7fdf0b33d78a454be0371785a6ab8f2a2ecb7b41af5d92435e6bd8b177ae",
+    "editorial_changes": [
+      "Reworded exercise with independently prepared solution and reordered or revised choices."
+    ],
+    "answer_status": "Independently solved",
+    "requires_subject_review": true,
+    "image_url": null,
+    "reuse_note": "Repository MIT notice in github_sources_2026_12_13.md. Third-party exam rights and year unconfirmed."
+  },
+  {
+    "id": "JAMB-MATH-GH-LAHAN-2024-4",
+    "subject": "Mathematics",
+    "exam": "JAMB/UTME",
+    "year": null,
+    "question": "A 33 cm arc lies on a circle of diameter 28 cm. Find the central angle using π = 22/7.",
+    "options": {
+      "A": "150°",
+      "B": "120°",
+      "C": "105°",
+      "D": "135°"
+    },
+    "correct_answer": "D",
+    "explanation": "The circumference is 88 cm. The arc covers 33/88 = 3/8 of the circle, giving 360° × 3/8 = 135°.",
+    "approved_for_bot": false,
+    "review_status": "Independently solved practice adaptation",
+    "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+    "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+    "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+    "source_locator": "year_2024 item 4",
+    "fingerprint": "ecf426ad836d826a83ee137418216450037ded7a708d4b3322e7cc9380c2a628",
+    "editorial_changes": [
+      "Reworded exercise with independently prepared solution and reordered or revised choices."
+    ],
+    "answer_status": "Independently solved",
+    "requires_subject_review": true,
+    "image_url": null,
+    "reuse_note": "Repository MIT notice in github_sources_2026_12_13.md. Third-party exam rights and year unconfirmed."
+  },
+  {
+    "id": "JAMB-MATH-GH-LAHAN-2024-7",
+    "subject": "Mathematics",
+    "exam": "JAMB/UTME",
+    "year": null,
+    "question": "Define p ★ q = 2p + pq + q. Solve (p ★ 2) − (p ★ 1) = 40.",
+    "options": {
+      "A": "38",
+      "B": "41",
+      "C": "40",
+      "D": "39"
+    },
+    "correct_answer": "D",
+    "explanation": "Subtracting 3p + 1 from 4p + 2 gives p + 1. Hence p + 1 = 40.",
+    "approved_for_bot": false,
+    "review_status": "Independently solved practice adaptation",
+    "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+    "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+    "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+    "source_locator": "year_2024 item 7",
+    "fingerprint": "2613a6eef08b50809e328ba05e0fc3edf56bf2c99242672553d8659cd341ed69",
+    "editorial_changes": [
+      "Reworded exercise with independently prepared solution and reordered or revised choices."
+    ],
+    "answer_status": "Independently solved",
+    "requires_subject_review": true,
+    "image_url": null,
+    "reuse_note": "Repository MIT notice in github_sources_2026_12_13.md. Third-party exam rights and year unconfirmed."
+  },
+  {
+    "id": "JAMB-MATH-GH-LAHAN-2024-8",
+    "subject": "Mathematics",
+    "exam": "JAMB/UTME",
+    "year": null,
+    "question": "Which statistic describes the centre of a data set?",
+    "options": {
+      "A": "Standard deviation",
+      "B": "Arithmetic mean",
+      "C": "Range",
+      "D": "Variance"
+    },
+    "correct_answer": "B",
+    "explanation": "The arithmetic mean gives a central value by dividing the total by the count. Each other option measures spread.",
+    "approved_for_bot": false,
+    "review_status": "Independently solved practice adaptation",
+    "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+    "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+    "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+    "source_locator": "year_2024 item 8",
+    "fingerprint": "8ebcc5cb1e39fd636c02fcea0244bd4bf4736229e02c48339810e6f704a0ec36",
+    "editorial_changes": [
+      "Reworded exercise with independently prepared solution and reordered or revised choices."
+    ],
+    "answer_status": "Independently solved",
+    "requires_subject_review": true,
+    "image_url": null,
+    "reuse_note": "Repository MIT notice in github_sources_2026_12_13.md. Third-party exam rights and year unconfirmed."
+  },
+  {
+    "id": "JAMB-MATH-GH-LAHAN-2024-11",
+    "subject": "Mathematics",
+    "exam": "JAMB/UTME",
+    "year": null,
+    "question": "Six friends sit around a circular table. Rotating the whole arrangement leaves it unchanged, while reflection counts as different. How many arrangements are possible?",
+    "options": {
+      "A": "240",
+      "B": "120",
+      "C": "60",
+      "D": "720"
+    },
+    "correct_answer": "B",
+    "explanation": "Fix one friend as a reference and permute the other five around the table. This gives 5! = 120.",
+    "approved_for_bot": false,
+    "review_status": "Independently solved practice adaptation",
+    "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+    "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+    "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+    "source_locator": "year_2024 item 11",
+    "fingerprint": "b38ac7b676feedba8e1968ab84961f6bb3b12d5ebc5f780a408489c6165413aa",
+    "editorial_changes": [
+      "Reworded exercise with independently prepared solution and reordered or revised choices."
+    ],
+    "answer_status": "Independently solved",
+    "requires_subject_review": true,
+    "image_url": null,
+    "reuse_note": "Repository MIT notice in github_sources_2026_12_13.md. Third-party exam rights and year unconfirmed."
+  },
+  {
+    "id": "JAMB-MATH-GH-LAHAN-2024-14",
+    "subject": "Mathematics",
+    "exam": "JAMB/UTME",
+    "year": null,
+    "question": "An infinite geometric series has ratio −1/2 and sum 100. Determine the first term.",
+    "options": {
+      "A": "100",
+      "B": "50",
+      "C": "150",
+      "D": "200"
+    },
+    "correct_answer": "C",
+    "explanation": "Since S = a/(1 − r), the first term is 100 × (1 + 1/2) = 150.",
+    "approved_for_bot": false,
+    "review_status": "Independently solved practice adaptation",
+    "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+    "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+    "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+    "source_locator": "year_2024 item 14",
+    "fingerprint": "ad73f15006fc11a5305cee01a84a9fa49b6c848ece969bf56b71a3592b67006e",
+    "editorial_changes": [
+      "Reworded exercise with independently prepared solution and reordered or revised choices."
+    ],
+    "answer_status": "Independently solved",
+    "requires_subject_review": true,
+    "image_url": null,
+    "reuse_note": "Repository MIT notice in github_sources_2026_12_13.md. Third-party exam rights and year unconfirmed."
+  },
+  {
+    "id": "JAMB-MATH-GH-LAHAN-2024-19",
+    "subject": "Mathematics",
+    "exam": "JAMB/UTME",
+    "year": null,
+    "question": "Find dy/dx for y = (5x + 1)⁴.",
+    "options": {
+      "A": "20(5x + 1)⁴",
+      "B": "4(5x + 1)³",
+      "C": "5(5x + 1)³",
+      "D": "20(5x + 1)³"
+    },
+    "correct_answer": "D",
+    "explanation": "Apply the chain rule. Multiply 4(5x + 1)³ by the inner derivative 5.",
+    "approved_for_bot": false,
+    "review_status": "Independently solved practice adaptation",
+    "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+    "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+    "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+    "source_locator": "year_2024 item 19",
+    "fingerprint": "4e8b1e409fbcc5a67270e4b25d8020b62704f52147c3a60fde9efb3079c21bd3",
+    "editorial_changes": [
+      "Reworded exercise with independently prepared solution and reordered or revised choices."
+    ],
+    "answer_status": "Independently solved",
+    "requires_subject_review": true,
+    "image_url": null,
+    "reuse_note": "Repository MIT notice in github_sources_2026_12_13.md. Third-party exam rights and year unconfirmed."
+  },
+  {
+    "id": "JAMB-MATH-GH-LAHAN-2024-22",
+    "subject": "Mathematics",
+    "exam": "JAMB/UTME",
+    "year": null,
+    "question": "A geometric sequence begins −10, 50, −250. What is its seventh term?",
+    "options": {
+      "A": "−31250",
+      "B": "−156250",
+      "C": "156250",
+      "D": "31250"
+    },
+    "correct_answer": "B",
+    "explanation": "The common ratio is −5. The seventh term is −10 × (−5)⁶ = −156250.",
+    "approved_for_bot": false,
+    "review_status": "Independently solved practice adaptation",
+    "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+    "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+    "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+    "source_locator": "year_2024 item 22",
+    "fingerprint": "5038cb888f49c14d7f43f6f0a3b1f4eb55d6dff7defbbbb6944e2056ce6f2a05",
+    "editorial_changes": [
+      "Reworded exercise with independently prepared solution and reordered or revised choices."
+    ],
+    "answer_status": "Independently solved",
+    "requires_subject_review": true,
+    "image_url": null,
+    "reuse_note": "Repository MIT notice in github_sources_2026_12_13.md. Third-party exam rights and year unconfirmed."
+  },
+  {
+    "id": "JAMB-MATH-GH-LAHAN-2024-25",
+    "subject": "Mathematics",
+    "exam": "JAMB/UTME",
+    "year": null,
+    "question": "Solve 16^(2 + x)/4 = 64^x.",
+    "options": {
+      "A": "−5",
+      "B": "−3",
+      "C": "5",
+      "D": "3"
+    },
+    "correct_answer": "D",
+    "explanation": "Writing both sides as powers of 2 gives 8 + 4x − 2 = 6x. Hence 2x = 6.",
+    "approved_for_bot": false,
+    "review_status": "Independently solved practice adaptation",
+    "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+    "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+    "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+    "source_locator": "year_2024 item 25",
+    "fingerprint": "4b742a55517de53afdf805e46020ca8f4fa5621a2246be1a46f80ba6c217ff32",
+    "editorial_changes": [
+      "Reworded exercise with independently prepared solution and reordered or revised choices."
+    ],
+    "answer_status": "Independently solved",
+    "requires_subject_review": true,
+    "image_url": null,
+    "reuse_note": "Repository MIT notice in github_sources_2026_12_13.md. Third-party exam rights and year unconfirmed."
+  },
+  {
+    "id": "JAMB-MATH-GH-LAHAN-2024-31",
+    "subject": "Mathematics",
+    "exam": "JAMB/UTME",
+    "year": null,
+    "question": "How many subsets does a five-element set have, counting both the empty set and the set itself?",
+    "options": {
+      "A": "31",
+      "B": "32",
+      "C": "30",
+      "D": "25"
+    },
+    "correct_answer": "B",
+    "explanation": "Each element is either included or excluded independently, giving 2⁵ = 32 possibilities.",
+    "approved_for_bot": false,
+    "review_status": "Independently solved practice adaptation",
+    "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+    "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+    "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+    "source_locator": "year_2024 item 31",
+    "fingerprint": "613b6c47c6e048f7c9503be427b0d0caaa39b63023c92a57717d5da6e01c769c",
+    "editorial_changes": [
+      "Reworded exercise with independently prepared solution and reordered or revised choices."
+    ],
+    "answer_status": "Independently solved",
+    "requires_subject_review": true,
+    "image_url": null,
+    "reuse_note": "Repository MIT notice in github_sources_2026_12_13.md. Third-party exam rights and year unconfirmed."
+  },
+  {
+    "id": "JAMB-MATH-GH-LAHAN-2024-33",
+    "subject": "Mathematics",
+    "exam": "JAMB/UTME",
+    "year": null,
+    "question": "The seven values 13, 16, x, 18, 21, 2x and 35 average 22. Determine x.",
+    "options": {
+      "A": "23",
+      "B": "16",
+      "C": "25",
+      "D": "17"
+    },
+    "correct_answer": "D",
+    "explanation": "The required total is 154. The known terms sum to 103, leaving 3x = 51.",
+    "approved_for_bot": false,
+    "review_status": "Independently solved practice adaptation",
+    "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+    "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+    "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+    "source_locator": "year_2024 item 33",
+    "fingerprint": "f87d9b2cd18b3ff74a35ecdb4d8847066b430dc6f73c048bb3aefa388371f41f",
+    "editorial_changes": [
+      "Reworded exercise with independently prepared solution and reordered or revised choices."
+    ],
+    "answer_status": "Independently solved",
+    "requires_subject_review": true,
+    "image_url": null,
+    "reuse_note": "Repository MIT notice in github_sources_2026_12_13.md. Third-party exam rights and year unconfirmed."
+  },
+  {
+    "id": "JAMB-MATH-GH-LAHAN-2024-34",
+    "subject": "Mathematics",
+    "exam": "JAMB/UTME",
+    "year": null,
+    "question": "A population has standard deviation 12.34. Round its variance to the nearest integer.",
+    "options": {
+      "A": "152",
+      "B": "150",
+      "C": "151",
+      "D": "153"
+    },
+    "correct_answer": "A",
+    "explanation": "The variance is the square of the standard deviation. Rounding 12.34² = 152.2756 gives 152.",
+    "approved_for_bot": false,
+    "review_status": "Independently solved practice adaptation",
+    "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+    "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+    "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+    "source_locator": "year_2024 item 34",
+    "fingerprint": "7a9942dea5d6af9deb4a0f0069c89a641487bc1f6f7dcd585ca2be5142901c0a",
+    "editorial_changes": [
+      "Reworded exercise with independently prepared solution and reordered or revised choices."
+    ],
+    "answer_status": "Independently solved",
+    "requires_subject_review": true,
+    "image_url": null,
+    "reuse_note": "Repository MIT notice in github_sources_2026_12_13.md. Third-party exam rights and year unconfirmed."
+  },
+  {
+    "id": "JAMB-MATH-GH-LAHAN-2024-35",
+    "subject": "Mathematics",
+    "exam": "JAMB/UTME",
+    "year": null,
+    "question": "Find the population standard deviation of 5, 4, 6, 7 and 8.",
+    "options": {
+      "A": "√5",
+      "B": "√3",
+      "C": "√2",
+      "D": "2"
+    },
+    "correct_answer": "C",
+    "explanation": "The mean is 6. The squared deviations total 10, so the population variance is 10/5 = 2. Take its square root.",
+    "approved_for_bot": false,
+    "review_status": "Independently solved practice adaptation",
+    "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+    "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+    "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+    "source_locator": "year_2024 item 35",
+    "fingerprint": "951e348d8702873bdd2293bd3ea1518bc4a3185a9f2f6cbe0e7a5da3438fbffd",
+    "editorial_changes": [
+      "Reworded exercise with independently prepared solution and reordered or revised choices."
+    ],
+    "answer_status": "Independently solved",
+    "requires_subject_review": true,
+    "image_url": null,
+    "reuse_note": "Repository MIT notice in github_sources_2026_12_13.md. Third-party exam rights and year unconfirmed."
+  },
+  {
+    "id": "JAMB-MATH-GH-LAHAN-2024-39",
+    "subject": "Mathematics",
+    "exam": "JAMB/UTME",
+    "year": null,
+    "question": "If U is proportional to √V and U = 24 at V = 9, what is V at U = 16?",
+    "options": {
+      "A": "2",
+      "B": "8",
+      "C": "6",
+      "D": "4"
+    },
+    "correct_answer": "D",
+    "explanation": "The proportionality constant is 24/3 = 8. From 16 = 8√V we obtain √V = 2.",
+    "approved_for_bot": false,
+    "review_status": "Independently solved practice adaptation",
+    "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+    "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+    "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+    "source_locator": "year_2024 item 39",
+    "fingerprint": "37ce8bdb51769e7e7aef37f7126829507e70086b92b407f832d74745128b5965",
+    "editorial_changes": [
+      "Reworded exercise with independently prepared solution and reordered or revised choices."
+    ],
+    "answer_status": "Independently solved",
+    "requires_subject_review": true,
+    "image_url": null,
+    "reuse_note": "Repository MIT notice in github_sources_2026_12_13.md. Third-party exam rights and year unconfirmed."
+  },
+  {
+    "id": "JAMB-MATH-GH-LAHAN-2025-5",
+    "subject": "Mathematics",
+    "exam": "JAMB/UTME",
+    "year": null,
+    "question": "For nonzero a and b define a ★ b = (a + b)/(ab) + a − b. Evaluate 3 ★ 2.",
+    "options": {
+      "A": "1/6",
+      "B": "5/6",
+      "C": "6/11",
+      "D": "11/6"
+    },
+    "correct_answer": "D",
+    "explanation": "Substitution gives 5/6 + 3 − 2 = 5/6 + 1 = 11/6.",
+    "approved_for_bot": false,
+    "review_status": "Independently solved practice adaptation",
+    "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+    "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+    "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+    "source_locator": "year_2025 item 5",
+    "fingerprint": "238b21f0281b499850e04e01d181a0c9ba915815a2ec1bfd60ca6a87d553cede",
+    "editorial_changes": [
+      "Reworded exercise with independently prepared solution and reordered or revised choices."
+    ],
+    "answer_status": "Independently solved",
+    "requires_subject_review": true,
+    "image_url": null,
+    "reuse_note": "Repository MIT notice in github_sources_2026_12_13.md. Third-party exam rights and year unconfirmed."
+  },
+  {
+    "id": "JAMB-MATH-GH-LAHAN-2025-6",
+    "subject": "Mathematics",
+    "exam": "JAMB/UTME",
+    "year": null,
+    "question": "Evaluate 125^(−1/3) × 49^(−1/2) × 10⁰.",
+    "options": {
+      "A": "350",
+      "B": "1/35",
+      "C": "35",
+      "D": "1/350"
+    },
+    "correct_answer": "B",
+    "explanation": "The three factors are 1/5, 1/7 and 1 respectively. Their product is 1/35.",
+    "approved_for_bot": false,
+    "review_status": "Independently solved practice adaptation",
+    "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+    "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+    "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+    "source_locator": "year_2025 item 6",
+    "fingerprint": "bee8f1b962c224b9883afec1773816f9c9ffe7c29fd179f2481984ae7d788107",
+    "editorial_changes": [
+      "Reworded exercise with independently prepared solution and reordered or revised choices."
+    ],
+    "answer_status": "Independently solved",
+    "requires_subject_review": true,
+    "image_url": null,
+    "reuse_note": "Repository MIT notice in github_sources_2026_12_13.md. Third-party exam rights and year unconfirmed."
+  },
+  {
+    "id": "JAMB-MATH-GH-LAHAN-2025-7",
+    "subject": "Mathematics",
+    "exam": "JAMB/UTME",
+    "year": null,
+    "question": "Which point bisects the segment from (−3, 4) to (5, 6)?",
+    "options": {
+      "A": "(1, 5)",
+      "B": "(5, 1)",
+      "C": "(1, 4)",
+      "D": "(4, 1)"
+    },
+    "correct_answer": "A",
+    "explanation": "Average the coordinates separately. The midpoint is ((−3 + 5)/2, (4 + 6)/2) = (1, 5).",
+    "approved_for_bot": false,
+    "review_status": "Independently solved practice adaptation",
+    "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+    "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+    "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+    "source_locator": "year_2025 item 7",
+    "fingerprint": "216f53b93f6e6268d644300df2ca135060889ac90b46ecc8509f42dba9590473",
+    "editorial_changes": [
+      "Reworded exercise with independently prepared solution and reordered or revised choices."
+    ],
+    "answer_status": "Independently solved",
+    "requires_subject_review": true,
+    "image_url": null,
+    "reuse_note": "Repository MIT notice in github_sources_2026_12_13.md. Third-party exam rights and year unconfirmed."
+  },
+  {
+    "id": "JAMB-MATH-GH-LAHAN-2025-10",
+    "subject": "Mathematics",
+    "exam": "JAMB/UTME",
+    "year": null,
+    "question": "How many distinct strings can be formed by rearranging all the letters of SCHOOL?",
+    "options": {
+      "A": "720",
+      "B": "360",
+      "C": "180",
+      "D": "120"
+    },
+    "correct_answer": "B",
+    "explanation": "There are six letters with two identical O letters. Dividing 6! by 2! gives 360.",
+    "approved_for_bot": false,
+    "review_status": "Independently solved practice adaptation",
+    "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+    "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+    "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+    "source_locator": "year_2025 item 10",
+    "fingerprint": "b91adcc84ccc2711b4a52ae879251c1fc8438bb8312dd200d725ebc4b744a00a",
+    "editorial_changes": [
+      "Reworded exercise with independently prepared solution and reordered or revised choices."
+    ],
+    "answer_status": "Independently solved",
+    "requires_subject_review": true,
+    "image_url": null,
+    "reuse_note": "Repository MIT notice in github_sources_2026_12_13.md. Third-party exam rights and year unconfirmed."
+  },
+  {
+    "id": "JAMB-MATH-GH-LAHAN-2025-13",
+    "subject": "Mathematics",
+    "exam": "JAMB/UTME",
+    "year": null,
+    "question": "For M = [[1, 2], [3, 5]], find the sum of all four entries of M⁻¹.",
+    "options": {
+      "A": "−1",
+      "B": "1",
+      "C": "2",
+      "D": "−2"
+    },
+    "correct_answer": "A",
+    "explanation": "The determinant is 5 − 6 = −1, so the inverse is [[−5, 2], [3, −1]]. Its entries sum to −1.",
+    "approved_for_bot": false,
+    "review_status": "Independently solved practice adaptation",
+    "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+    "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+    "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+    "source_locator": "year_2025 item 13",
+    "fingerprint": "045036f5cb64320a38c3315677f10cedb1ca11694fdcf93642a20bac76768df6",
+    "editorial_changes": [
+      "Reworded exercise with independently prepared solution and reordered or revised choices."
+    ],
+    "answer_status": "Independently solved",
+    "requires_subject_review": true,
+    "image_url": null,
+    "reuse_note": "Repository MIT notice in github_sources_2026_12_13.md. Third-party exam rights and year unconfirmed."
+  },
+  {
+    "id": "JAMB-MATH-GH-LAHAN-2025-14",
+    "subject": "Mathematics",
+    "exam": "JAMB/UTME",
+    "year": null,
+    "question": "A is directly proportional to b². Given A = 4 when b = 1, calculate A when b = 2.",
+    "options": {
+      "A": "12",
+      "B": "4",
+      "C": "16",
+      "D": "8"
+    },
+    "correct_answer": "C",
+    "explanation": "The relation is A = 4b². Substituting 2 gives 4 × 4 = 16.",
+    "approved_for_bot": false,
+    "review_status": "Independently solved practice adaptation",
+    "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+    "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+    "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+    "source_locator": "year_2025 item 14",
+    "fingerprint": "1c86c700dd0f071cae67eda23dfc3c369e44b141c0916aa863c2e79cd1831030",
+    "editorial_changes": [
+      "Reworded exercise with independently prepared solution and reordered or revised choices."
+    ],
+    "answer_status": "Independently solved",
+    "requires_subject_review": true,
+    "image_url": null,
+    "reuse_note": "Repository MIT notice in github_sources_2026_12_13.md. Third-party exam rights and year unconfirmed."
+  },
+  {
+    "id": "JAMB-MATH-GH-LAHAN-2025-15",
+    "subject": "Mathematics",
+    "exam": "JAMB/UTME",
+    "year": null,
+    "question": "What is the determinant of the identity matrix of order two?",
+    "options": {
+      "A": "0",
+      "B": "2",
+      "C": "−1",
+      "D": "1"
+    },
+    "correct_answer": "D",
+    "explanation": "The determinant is the product of the diagonal entries minus the product of the other entries, giving 1 × 1 − 0 × 0 = 1.",
+    "approved_for_bot": false,
+    "review_status": "Independently solved practice adaptation",
+    "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+    "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+    "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+    "source_locator": "year_2025 item 15",
+    "fingerprint": "c2464b57e6fcd56f4d116f032f715e46fc9fd13aba964bf086ad973f731b7b34",
+    "editorial_changes": [
+      "Reworded exercise with independently prepared solution and reordered or revised choices."
+    ],
+    "answer_status": "Independently solved",
+    "requires_subject_review": true,
+    "image_url": null,
+    "reuse_note": "Repository MIT notice in github_sources_2026_12_13.md. Third-party exam rights and year unconfirmed."
+  },
+  {
+    "id": "JAMB-MATH-GH-LAHAN-2025-17",
+    "subject": "Mathematics",
+    "exam": "JAMB/UTME",
+    "year": null,
+    "question": "The arithmetic mean of 0, x + 2, 3x + 6 and 4x + 8 is 4. Solve for x.",
+    "options": {
+      "A": "1",
+      "B": "−2",
+      "C": "2",
+      "D": "0"
+    },
+    "correct_answer": "D",
+    "explanation": "The sum is 8x + 16. Setting this equal to 4 × 4 gives 8x = 0.",
+    "approved_for_bot": false,
+    "review_status": "Independently solved practice adaptation",
+    "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+    "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+    "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+    "source_locator": "year_2025 item 17",
+    "fingerprint": "d6902ab4db7ed2f7c152b53231bdf66a1b86dfdb9d81fdf14abee4dcc13e7619",
+    "editorial_changes": [
+      "Reworded exercise with independently prepared solution and reordered or revised choices."
+    ],
+    "answer_status": "Independently solved",
+    "requires_subject_review": true,
+    "image_url": null,
+    "reuse_note": "Repository MIT notice in github_sources_2026_12_13.md. Third-party exam rights and year unconfirmed."
+  },
+  {
+    "id": "JAMB-MATH-GH-LAHAN-2025-18",
+    "subject": "Mathematics",
+    "exam": "JAMB/UTME",
+    "year": null,
+    "question": "Which line passes through (3, 15) with gradient 16/5?",
+    "options": {
+      "A": "5y + 16x − 27 = 0",
+      "B": "5y − 16x + 27 = 0",
+      "C": "5y + 16x + 27 = 0",
+      "D": "5y − 16x − 27 = 0"
+    },
+    "correct_answer": "D",
+    "explanation": "From 5(y − 15) = 16(x − 3), expand and collect terms to get 5y − 16x − 27 = 0.",
+    "approved_for_bot": false,
+    "review_status": "Independently solved practice adaptation",
+    "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+    "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+    "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+    "source_locator": "year_2025 item 18",
+    "fingerprint": "b51fb46ecc3d16c5f8bdf1df4aa90a200fd1ee89e0397cec1d983bf3c0ee0841",
+    "editorial_changes": [
+      "Reworded exercise with independently prepared solution and reordered or revised choices."
+    ],
+    "answer_status": "Independently solved",
+    "requires_subject_review": true,
+    "image_url": null,
+    "reuse_note": "Repository MIT notice in github_sources_2026_12_13.md. Third-party exam rights and year unconfirmed."
+  },
+  {
+    "id": "JAMB-MATH-GH-LAHAN-2025-22",
+    "subject": "Mathematics",
+    "exam": "JAMB/UTME",
+    "year": null,
+    "question": "How large is each interior angle in a regular pentagon?",
+    "options": {
+      "A": "72°",
+      "B": "108°",
+      "C": "90°",
+      "D": "120°"
+    },
+    "correct_answer": "B",
+    "explanation": "The five angles total (5 − 2) × 180° = 540°. Divide by 5 to obtain 108°.",
+    "approved_for_bot": false,
+    "review_status": "Independently solved practice adaptation",
+    "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+    "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+    "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+    "source_locator": "year_2025 item 22",
+    "fingerprint": "2c8257bf8bf21638ef4bb65ddb5f7df940df6b58216299c202445f108300fdb8",
+    "editorial_changes": [
+      "Reworded exercise with independently prepared solution and reordered or revised choices."
+    ],
+    "answer_status": "Independently solved",
+    "requires_subject_review": true,
+    "image_url": null,
+    "reuse_note": "Repository MIT notice in github_sources_2026_12_13.md. Third-party exam rights and year unconfirmed."
+  },
+  {
+    "id": "JAMB-MATH-GH-LAHAN-2025-26",
+    "subject": "Mathematics",
+    "exam": "JAMB/UTME",
+    "year": null,
+    "question": "Evaluate −log₁₀(0.00001).",
+    "options": {
+      "A": "−5",
+      "B": "−4",
+      "C": "5",
+      "D": "4"
+    },
+    "correct_answer": "C",
+    "explanation": "The argument is 10⁻⁵. Its logarithm is −5, and the leading minus sign gives 5.",
+    "approved_for_bot": false,
+    "review_status": "Independently solved practice adaptation",
+    "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+    "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+    "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+    "source_locator": "year_2025 item 26",
+    "fingerprint": "4cd535888627d86788406fd36920db8f73c15ff95615f4860640aa9cc07e9e52",
+    "editorial_changes": [
+      "Reworded exercise with independently prepared solution and reordered or revised choices."
+    ],
+    "answer_status": "Independently solved",
+    "requires_subject_review": true,
+    "image_url": null,
+    "reuse_note": "Repository MIT notice in github_sources_2026_12_13.md. Third-party exam rights and year unconfirmed."
+  },
+  {
+    "id": "JAMB-MATH-GH-LAHAN-2025-28",
+    "subject": "Mathematics",
+    "exam": "JAMB/UTME",
+    "year": null,
+    "question": "Evaluate the limit of (x³ − 2x² + 6x − 12)/(x − 2) as x approaches 2.",
+    "options": {
+      "A": "0",
+      "B": "6",
+      "C": "12",
+      "D": "10"
+    },
+    "correct_answer": "D",
+    "explanation": "The numerator factors as (x − 2)(x² + 6). Cancel the common factor before taking the limit to obtain 2² + 6 = 10.",
+    "approved_for_bot": false,
+    "review_status": "Independently solved practice adaptation",
+    "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+    "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+    "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+    "source_locator": "year_2025 item 28",
+    "fingerprint": "89591347ec60b435ae874d9b1825ca420732e411d423aa5a567bcc53ba290028",
+    "editorial_changes": [
+      "Reworded exercise with independently prepared solution and reordered or revised choices."
+    ],
+    "answer_status": "Independently solved",
+    "requires_subject_review": true,
+    "image_url": null,
+    "reuse_note": "Repository MIT notice in github_sources_2026_12_13.md. Third-party exam rights and year unconfirmed."
+  },
+  {
+    "id": "JAMB-MATH-GH-LAHAN-2025-32",
+    "subject": "Mathematics",
+    "exam": "JAMB/UTME",
+    "year": null,
+    "question": "Differentiate sin(4x) with respect to x, with angles in radians.",
+    "options": {
+      "A": "cos(4x)",
+      "B": "4 sin(4x)",
+      "C": "−4 cos(4x)",
+      "D": "4 cos(4x)"
+    },
+    "correct_answer": "D",
+    "explanation": "The derivative of sine is cosine. The chain rule supplies a factor of 4 from the inner function.",
+    "approved_for_bot": false,
+    "review_status": "Independently solved practice adaptation",
+    "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+    "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+    "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+    "source_locator": "year_2025 item 32",
+    "fingerprint": "f2fb8c0c8ef277a69fd65c91a7edabd50e184edc31dea8a2e53a2549feddf428",
+    "editorial_changes": [
+      "Reworded exercise with independently prepared solution and reordered or revised choices."
+    ],
+    "answer_status": "Independently solved",
+    "requires_subject_review": true,
+    "image_url": null,
+    "reuse_note": "Repository MIT notice in github_sources_2026_12_13.md. Third-party exam rights and year unconfirmed."
+  },
+  {
+    "id": "JAMB-MATH-GH-LAHAN-2025-37",
+    "subject": "Mathematics",
+    "exam": "JAMB/UTME",
+    "year": null,
+    "question": "Write decimal 137 in base five.",
+    "options": {
+      "A": "1022₅",
+      "B": "1220₅",
+      "C": "1012₅",
+      "D": "1102₅"
+    },
+    "correct_answer": "A",
+    "explanation": "Since 137 = 1 × 125 + 0 × 25 + 2 × 5 + 2, its base-five digits are 1022.",
+    "approved_for_bot": false,
+    "review_status": "Independently solved practice adaptation",
+    "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+    "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+    "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+    "source_locator": "year_2025 item 37",
+    "fingerprint": "35b5cbbe2706bc099277b30fed680ff68088259390772cc57fcb4d49e53d0ecd",
+    "editorial_changes": [
+      "Reworded exercise with independently prepared solution and reordered or revised choices."
+    ],
+    "answer_status": "Independently solved",
+    "requires_subject_review": true,
+    "image_url": null,
+    "reuse_note": "Repository MIT notice in github_sources_2026_12_13.md. Third-party exam rights and year unconfirmed."
+  },
+  {
+    "id": "JAMB-MATH-GH-LAHAN-2025-39",
+    "subject": "Mathematics",
+    "exam": "JAMB/UTME",
+    "year": null,
+    "question": "How many different arrangements use every letter of HANDIER exactly once?",
+    "options": {
+      "A": "40320",
+      "B": "720",
+      "C": "2520",
+      "D": "5040"
+    },
+    "correct_answer": "D",
+    "explanation": "All seven letters are distinct. Their permutations number 7! = 5040.",
+    "approved_for_bot": false,
+    "review_status": "Independently solved practice adaptation",
+    "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+    "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+    "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+    "source_locator": "year_2025 item 39",
+    "fingerprint": "eb6baf2d66cc9f64f373317f73234bb0fca6ee3ab721f70e22fc64a90b8e31e1",
+    "editorial_changes": [
+      "Reworded exercise with independently prepared solution and reordered or revised choices."
+    ],
+    "answer_status": "Independently solved",
+    "requires_subject_review": true,
+    "image_url": null,
+    "reuse_note": "Repository MIT notice in github_sources_2026_12_13.md. Third-party exam rights and year unconfirmed."
+  }
+]
