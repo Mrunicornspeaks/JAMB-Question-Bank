@@ -182,20 +182,32 @@
     "year": null,
     "source_question_number_as_extracted": 10,
     "source_pdf_page": 2,
-    "question": "If x + 2 and x – 1 are factors of the expressions lx + 2kx2 + 24, find the values of l and k",
+    "question": "Given that x + 2 and x − 1 are factors of Lx + 2kx² + 24, find (L, k).",
     "options": {
-      "A": "l = -6, k = -9",
-      "B": "l = -2, k = 1",
-      "C": "l = -2, k = -1",
-      "D": "l = 0, k = 1",
-      "E": "l = 6, k = 0"
+      "A": "(−12, −6)",
+      "B": "(−2, 1)",
+      "C": "(−2, −1)",
+      "D": "(0, 1)",
+      "E": "(6, 0)"
     },
-    "correct_answer": null,
-    "explanation": null,
-    "status": "correct_answer_not_in_options",
+    "correct_answer": "A",
+    "explanation": "Write the quadratic as 2k(x + 2)(x − 1) = 2kx² + 2kx − 4k. Comparing coefficients gives −4k = 24 and L = 2k, so k = −6 and L = −12.",
+    "status": "answer_verified_from_text",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=2",
-    "fingerprint": "e0459dd93935c204455dfd02195718c89c4aef7c94faee4b73024dabc9d6f95c"
+    "fingerprint": "cd89984bd72ff6b62de54edc90d3d87e14f1fc03a0b71230d80a05e553b97b8e",
+    "review_status": "Solved practice reconstruction",
+    "secondary_source": {
+      "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+      "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+      "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+      "source_locator": "year_2021 item 40"
+    },
+    "approved_for_bot": false,
+    "image_url": null,
+    "editorial_changes": [
+      "Restored missing or inconsistent wording, symbols or options using the linked secondary version. See reviewed/mathematics-repairs-16.csv for the comparison."
+    ]
   },
   {
     "id": "JAMB-MATH-DRAFT-0010",
@@ -602,20 +614,32 @@
     "year": null,
     "source_question_number_as_extracted": 34,
     "source_pdf_page": 4,
-    "question": "Factorize completely 81a4 – 16b4",
+    "question": "Factor 81a⁴ − 16b⁴ completely over the integers.",
     "options": {
-      "A": "(3a + 2b) (2a – 3b) (9a2 + 4b2)",
-      "B": "(3a - 2b) (2a – 3b) (4a2 - 9b2)",
-      "C": "(3a - 2b) (3a – 2b) (9a2 + 4b2)",
-      "D": "(3a - 2b) (2a – 3b) (9a2 + 4b2)",
-      "E": "(3a - 2b) (2a – 3b) (9a2 - 4b2)"
+      "A": "(3a + 2b)(2a − 3b)(9a² + 4b²)",
+      "B": "(3a − 2b)(2a − 3b)(4a² − 9b²)",
+      "C": "(3a − 2b)(3a + 2b)(9a² + 4b²)",
+      "D": "(3a − 2b)(2a − 3b)(9a² + 4b²)",
+      "E": "(3a − 2b)(2a − 3b)(9a² − 4b²)"
     },
-    "correct_answer": null,
-    "explanation": null,
-    "status": "correct_answer_not_in_options",
+    "correct_answer": "C",
+    "explanation": "The difference of squares gives (9a² − 4b²)(9a² + 4b²). The first factor is itself a difference of squares and equals (3a − 2b)(3a + 2b).",
+    "status": "answer_verified_from_text",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=4",
-    "fingerprint": "9e7d842b77caa0df6ef943c71b5baac8a1f7156d90a7a421a5c13b8783891fe3"
+    "fingerprint": "c90ffbec0ab257981c68af895d5d27f568058abeac71f207cf696e62c271456b",
+    "review_status": "Solved practice reconstruction",
+    "secondary_source": {
+      "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+      "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+      "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+      "source_locator": "year_1983 item 28"
+    },
+    "approved_for_bot": false,
+    "image_url": null,
+    "editorial_changes": [
+      "Restored missing or inconsistent wording, symbols or options using the linked secondary version. See reviewed/mathematics-repairs-16.csv for the comparison."
+    ]
   },
   {
     "id": "JAMB-MATH-DRAFT-0029",
@@ -845,7 +869,7 @@
     "year": null,
     "source_question_number_as_extracted": 1,
     "source_pdf_page": 5,
-    "question": "Simplify (2/3 – 1/5) – 1/3 of 2/5 6. 3 – 1/1/2",
+    "question": "Simplify [(2/3 − 1/5) − (1/3 × 2/5)] ÷ [3 − 1/(1½)].",
     "options": {
       "A": "1/7",
       "B": "7",
@@ -853,12 +877,24 @@
       "D": "3",
       "E": "1/5"
     },
-    "correct_answer": "C",
-    "explanation": null,
-    "status": "extraction_candidate_not_ready_for_bot",
+    "correct_answer": "A",
+    "explanation": "The numerator is 7/15 − 2/15 = 1/3. The denominator is 3 − 2/3 = 7/3. Their quotient is 1/7.",
+    "status": "answer_verified_from_text",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=5",
-    "fingerprint": "24988daf2eb0ce356a55357bd3197aae0b647edb1ff13b605ddc1dbb11ce4113"
+    "fingerprint": "81a1209304e299526628fd46003e171b7683cbc7098d78368cde8b75c6cf956f",
+    "review_status": "Solved practice reconstruction",
+    "secondary_source": {
+      "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+      "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+      "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+      "source_locator": "year_1984 item 1"
+    },
+    "approved_for_bot": false,
+    "image_url": null,
+    "editorial_changes": [
+      "Restored missing or inconsistent wording, symbols or options using the linked secondary version. See reviewed/mathematics-repairs-16.csv for the comparison."
+    ]
   },
   {
     "id": "JAMB-MATH-DRAFT-0040",
@@ -977,7 +1013,7 @@
     "year": null,
     "source_question_number_as_extracted": 15,
     "source_pdf_page": 6,
-    "question": "p varies directly as the square of q an inversely as r. ifp = 36, when q = 3 and r = p, find p when q = 5 and r = 2",
+    "question": "The quantity p varies directly as q² and inversely as r. If p = 36 at q = 3 and r = 4, find p at q = 5 and r = 2.",
     "options": {
       "A": "72",
       "B": "100",
@@ -985,12 +1021,24 @@
       "D": "200",
       "E": "125"
     },
-    "correct_answer": null,
-    "explanation": null,
-    "status": "correct_answer_not_in_options",
+    "correct_answer": "D",
+    "explanation": "Write p = kq²/r. Then k = 36 × 4/9 = 16, so the new value of p is 16 × 25/2 = 200.",
+    "status": "answer_verified_from_text",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=6",
-    "fingerprint": "c23db5eca939328da7d1a156164160a2b0a63483afd9cbed3d9700c833434727"
+    "fingerprint": "8a69c5564a77ef5edad41130b93083a1c468058b5c303711d5d7e924571d2aea",
+    "review_status": "Solved practice reconstruction",
+    "secondary_source": {
+      "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+      "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+      "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+      "source_locator": "year_1984 item 14"
+    },
+    "approved_for_bot": false,
+    "image_url": null,
+    "editorial_changes": [
+      "Restored missing or inconsistent wording, symbols or options using the linked secondary version. See reviewed/mathematics-repairs-16.csv for the comparison."
+    ]
   },
   {
     "id": "JAMB-MATH-DRAFT-0046",
@@ -1533,20 +1581,31 @@
     "year": null,
     "source_question_number_as_extracted": 4,
     "source_pdf_page": 10,
-    "question": "List all integers satisfying the inequality -2 < 2x – 6 < 4",
+    "question": "List all integers x such that −2 < 2x − 6 < 4.",
     "options": {
-      "A": "2,3,4,5",
-      "B": "2,3,4",
-      "C": "2,5 in",
-      "D": "3,4,5",
-      "E": "4,5 are"
+      "A": "2, 3, 4, 5",
+      "B": "2, 3",
+      "C": "2, 5",
+      "D": "3, 4"
     },
     "correct_answer": "D",
-    "explanation": null,
-    "status": "extraction_candidate_not_ready_for_bot",
+    "explanation": "Add 6 and divide by 2 throughout to get 2 < x < 5. Only 3 and 4 are strictly between these bounds.",
+    "status": "answer_verified_from_text",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=10",
-    "fingerprint": "079bf37bfbf02af0a811094f57772ccbb546b4e7c10a678e5ce8225b8f1bb8e8"
+    "fingerprint": "7267107e2557db8b507949c4dd4c7e2534c262198349b9f123b423758ef2f235",
+    "review_status": "Solved practice reconstruction",
+    "secondary_source": {
+      "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+      "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+      "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+      "source_locator": "year_2021 item 37"
+    },
+    "approved_for_bot": false,
+    "image_url": null,
+    "editorial_changes": [
+      "Restored missing or inconsistent wording, symbols or options using the linked secondary version. See reviewed/mathematics-repairs-16.csv for the comparison."
+    ]
   },
   {
     "id": "JAMB-MATH-DRAFT-0071",
@@ -1841,20 +1900,31 @@
     "year": null,
     "source_question_number_as_extracted": 22,
     "source_pdf_page": 11,
-    "question": "Solve the following equation 2/(2r – 1) – 5/3 = 1/ (r + 2) 32.",
+    "question": "Find both solutions of 2/(2r − 1) − 5/3 = 1/(r + 2).",
     "options": {
-      "A": "(-1, 5/2)",
-      "B": "(-1, -5/2)",
-      "C": "(5/2, 1)",
-      "D": "(2, 1)",
-      "E": "(1, 2)"
+      "A": "−1 and 5/2",
+      "B": "1 and −5/2",
+      "C": "5/2 and 1",
+      "D": "2 and 1"
     },
-    "correct_answer": null,
-    "explanation": null,
-    "status": "correct_answer_not_in_options",
+    "correct_answer": "B",
+    "explanation": "Clearing denominators gives 2r² + 3r − 5 = 0 after simplification. Factor as (2r + 5)(r − 1) = 0. Both −5/2 and 1 are allowed.",
+    "status": "answer_verified_from_text",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=11",
-    "fingerprint": "2d076757f275ffe43155d83adf9be0aeb99d0484f9e33eed6d412fb16ef012ba"
+    "fingerprint": "9004e68ced72637ab540a9c1709e8e7aa14a9ca115403a09ddfd2b439f4c3367",
+    "review_status": "Solved practice reconstruction",
+    "secondary_source": {
+      "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+      "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+      "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+      "source_locator": "year_2021 item 1"
+    },
+    "approved_for_bot": false,
+    "image_url": null,
+    "editorial_changes": [
+      "Restored missing or inconsistent wording, symbols or options using the linked secondary version. See reviewed/mathematics-repairs-16.csv for the comparison."
+    ]
   },
   {
     "id": "JAMB-MATH-DRAFT-0085",
@@ -1885,20 +1955,32 @@
     "year": null,
     "source_question_number_as_extracted": 34,
     "source_pdf_page": 12,
-    "question": "Without using tables. Calculate the value of + 3 1 + sec230?",
+    "question": "Evaluate 1 + sec² 30° without using tables.",
     "options": {
-      "A": "21/3",
+      "A": "2⅓",
       "B": "2",
-      "C": "11/3",
-      "D": "¾",
+      "C": "1⅓",
+      "D": "3/4",
       "E": "3/7"
     },
-    "correct_answer": null,
-    "explanation": null,
-    "status": "requires_transcription_review",
+    "correct_answer": "A",
+    "explanation": "Since cos 30° = √3/2, its squared reciprocal is 4/3. Adding 1 gives 7/3 = 2⅓.",
+    "status": "answer_verified_from_text",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=12",
-    "fingerprint": "6d67ce78cde34562a66ff5f6022399e4aaf3b7bedbb5d0f86468ea4b6b81a043"
+    "fingerprint": "9bd8676cf89faa6acf31615df2641b29d7c8b9119da4a87cb42a87f1134e479f",
+    "review_status": "Solved practice reconstruction",
+    "secondary_source": {
+      "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+      "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+      "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+      "source_locator": "year_1985 item 31"
+    },
+    "approved_for_bot": false,
+    "image_url": null,
+    "editorial_changes": [
+      "Restored missing or inconsistent wording, symbols or options using the linked secondary version. See reviewed/mathematics-repairs-16.csv for the comparison."
+    ]
   },
   {
     "id": "JAMB-MATH-DRAFT-0087",
@@ -2061,19 +2143,31 @@
     "year": null,
     "source_question_number_as_extracted": 7,
     "source_pdf_page": 14,
-    "question": "If P = 18, Q = 21, R = -6 and S = -4 calculate (P - Q) + S2",
+    "question": "Let P = 18, Q = 21, R = −6 and S = −4. Evaluate [(P − Q)³ + S²]/R³.",
     "options": {
-      "A": "-11/216",
+      "A": "−11/216",
       "B": "11/216",
-      "C": "–43/115",
-      "D": "41/116"
+      "C": "−43/116",
+      "D": "43/116"
     },
-    "correct_answer": null,
-    "explanation": null,
-    "status": "requires_transcription_review",
+    "correct_answer": "B",
+    "explanation": "The numerator is (−3)³ + (−4)² = −11. Dividing by (−6)³ = −216 gives 11/216.",
+    "status": "answer_verified_from_text",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=14",
-    "fingerprint": "73c5d95e725a195ede1819c9a0b0295b5d066b203c40c268488f03d2b56dc95b"
+    "fingerprint": "89c2f9c174aae3adb3f18dac9e71b0199175e2f6088ca5ecd735cdd094645ab1",
+    "review_status": "Solved practice reconstruction",
+    "secondary_source": {
+      "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+      "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+      "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+      "source_locator": "year_1986 item 7"
+    },
+    "approved_for_bot": false,
+    "image_url": null,
+    "editorial_changes": [
+      "Restored missing or inconsistent wording, symbols or options using the linked secondary version. See reviewed/mathematics-repairs-16.csv for the comparison."
+    ]
   },
   {
     "id": "JAMB-MATH-DRAFT-0095",
@@ -2271,19 +2365,31 @@
     "year": null,
     "source_question_number_as_extracted": 17,
     "source_pdf_page": 15,
-    "question": "Factorize completely. 3a + 125ax3",
+    "question": "Factor 8a + 125ax³ completely over the integers.",
     "options": {
-      "A": "(2a + 5x2)(4 + 25ax)",
-      "B": "a(2 + 5x)(4 – 10x + 25ax2)",
-      "C": "(2a + 5x)(4 - 10ax + 25ax2)",
-      "D": "a(2 + 5x)(4 + 10ax + 25ax2) STIONS (1983-2004) BY LARNEDU.COM"
+      "A": "(2a + 5x²)(4 + 25ax)",
+      "B": "a(2 + 5x)(4 − 10x + 25x²)",
+      "C": "(2a + 5x)(4 − 10ax + 25ax²)",
+      "D": "a(2 + 5x)(4 + 10ax + 25ax²)"
     },
-    "correct_answer": null,
-    "explanation": null,
-    "status": "requires_transcription_review",
+    "correct_answer": "B",
+    "explanation": "Take out a and write the remaining sum as 2³ + (5x)³. The sum of cubes identity gives a(2 + 5x)(4 − 10x + 25x²).",
+    "status": "answer_verified_from_text",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=15",
-    "fingerprint": "f153a2d5812ece8f02fee84ac4f1ee1ac290967e1d6e10616c8aca55110054c8"
+    "fingerprint": "aa03691e1a6a545755fd9d157c26c7189d34027e08e07996d7c144c0d973c2f8",
+    "review_status": "Solved practice reconstruction",
+    "secondary_source": {
+      "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+      "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+      "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+      "source_locator": "year_1986 item 17"
+    },
+    "approved_for_bot": false,
+    "image_url": null,
+    "editorial_changes": [
+      "Restored missing or inconsistent wording, symbols or options using the linked secondary version. See reviewed/mathematics-repairs-16.csv for the comparison."
+    ]
   },
   {
     "id": "JAMB-MATH-DRAFT-0105",
@@ -2355,19 +2461,31 @@
     "year": null,
     "source_question_number_as_extracted": 21,
     "source_pdf_page": 15,
-    "question": "Solve the equation 3x2 + 6x – 2 = 0",
+    "question": "Solve 3x² + 6x − 2 = 0.",
     "options": {
-      "A": "x = -1,±√3/3",
-      "B": "x = -1,±√15/√3",
-      "C": "x = -2, ±2√3/3",
-      "D": "x = -2, ±2√15/3"
+      "A": "x = −1 ± √3/3",
+      "B": "x = −1 ± √15/3",
+      "C": "x = −2 ± 2√3/3",
+      "D": "x = −2 ± 2√15/3"
     },
-    "correct_answer": null,
-    "explanation": null,
-    "status": "correct_answer_not_in_options",
+    "correct_answer": "B",
+    "explanation": "Completing the square gives 3(x + 1)² = 5. Taking square roots gives x = −1 ± √(5/3) = −1 ± √15/3.",
+    "status": "answer_verified_from_text",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=15",
-    "fingerprint": "d86c9c1771eb47c27a44324cf65ce76d0341114abcc112d0b40a076eab9b6894"
+    "fingerprint": "c7120a6e8001f1467ea0b747ecac0841eb5dca4e2c6a1bef9699642a139a3972",
+    "review_status": "Solved practice reconstruction",
+    "secondary_source": {
+      "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+      "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+      "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+      "source_locator": "year_1986 item 21"
+    },
+    "approved_for_bot": false,
+    "image_url": null,
+    "editorial_changes": [
+      "Restored missing or inconsistent wording, symbols or options using the linked secondary version. See reviewed/mathematics-repairs-16.csv for the comparison."
+    ]
   },
   {
     "id": "JAMB-MATH-DRAFT-0109",
@@ -2523,19 +2641,31 @@
     "year": null,
     "source_question_number_as_extracted": 29,
     "source_pdf_page": 15,
-    "question": "a/b –c/d = k, find the value of (3a2 – ac + c2)/(3b2 – bd + d2) in term of k",
+    "question": "If a/b = c/d = k for nonzero b and d, express (3a² − ac + c²)/(3b² − bd + d²) in terms of k.",
     "options": {
-      "A": "3k2",
-      "B": "3k – k2",
-      "C": "17k2/4",
-      "D": "k2"
+      "A": "3k²",
+      "B": "3k − k²",
+      "C": "17k²/4",
+      "D": "k²"
     },
-    "correct_answer": null,
-    "explanation": null,
-    "status": "inconsistent_question",
+    "correct_answer": "D",
+    "explanation": "Replace a by kb and c by kd. The numerator becomes k²(3b² − bd + d²), so cancelling gives k².",
+    "status": "answer_verified_from_text",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=15",
-    "fingerprint": "3b43bd258478dc8112c064d991c407e96518fc594a7adcce5b893168855a641b"
+    "fingerprint": "d22f4d0554f819c1135c03c908cf64431a761238d445b97ac60124349eb07883",
+    "review_status": "Solved practice reconstruction",
+    "secondary_source": {
+      "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+      "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+      "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+      "source_locator": "year_1986 item 28"
+    },
+    "approved_for_bot": false,
+    "image_url": null,
+    "editorial_changes": [
+      "Restored missing or inconsistent wording, symbols or options using the linked secondary version. See reviewed/mathematics-repairs-16.csv for the comparison."
+    ]
   },
   {
     "id": "JAMB-MATH-DRAFT-0117",
@@ -3011,19 +3141,31 @@
     "year": null,
     "source_question_number_as_extracted": 11,
     "source_pdf_page": 18,
-    "question": "Four boys and ten girls can cut a field in 5 hours. If boys work at 1/4 the rate of which the girls work, h many boys will be needed to cut the field in 3 hours?",
+    "question": "Four boys and ten girls cut a field in 5 hours. Each boy works at 5/4 of one girl’s rate. How many boys working alone could cut the field in 3 hours?",
     "options": {
       "A": "180",
       "B": "60",
       "C": "25",
       "D": "20"
     },
-    "correct_answer": null,
-    "explanation": null,
-    "status": "correct_answer_not_in_options",
+    "correct_answer": "D",
+    "explanation": "Ten girls work at the combined rate of 8 boys. The field requires (4 + 8) × 5 = 60 boy-hours, so 60/3 = 20 boys are needed.",
+    "status": "answer_verified_from_text",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=18",
-    "fingerprint": "d6835dd8f007d1f21930c2077cafcf70f9fac1664a45b6bdd342dcffd754c4ed"
+    "fingerprint": "814779b95e738c50080f3c869afa8384a0a48b1f0cf36f3bd93928770d9bbead",
+    "review_status": "Solved practice reconstruction",
+    "secondary_source": {
+      "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+      "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+      "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+      "source_locator": "year_2020 item 6"
+    },
+    "approved_for_bot": false,
+    "image_url": null,
+    "editorial_changes": [
+      "Restored missing or inconsistent wording, symbols or options using the linked secondary version. See reviewed/mathematics-repairs-16.csv for the comparison."
+    ]
   },
   {
     "id": "JAMB-MATH-DRAFT-0140",
@@ -3159,19 +3301,31 @@
     "year": null,
     "source_question_number_as_extracted": 27,
     "source_pdf_page": 19,
-    "question": "Simplify (x2 - y2) / (2x2 + xy-y2)",
+    "question": "Simplify (x² − y²)/(2x² + xy − y²) wherever the original expression is defined.",
     "options": {
-      "A": "x + - y",
-      "B": "x + y 2x + y 2x - y",
-      "C": "x - y",
-      "D": "x - y 2x - y 2x + y"
+      "A": "(x + y)/(2x + y)",
+      "B": "(x + y)/(2x − y)",
+      "C": "(x − y)/(2x − y)",
+      "D": "(x − y)/(2x + y)"
     },
-    "correct_answer": null,
-    "explanation": null,
-    "status": "ambiguous_question_or_options",
+    "correct_answer": "C",
+    "explanation": "The numerator factors as (x − y)(x + y) and the denominator as (2x − y)(x + y). Cancel x + y to get (x − y)/(2x − y).",
+    "status": "answer_verified_from_text",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=19",
-    "fingerprint": "3a6069beeb4e13f2595abc3e020857198b58d3f093dab325d838495d1a693517"
+    "fingerprint": "7c55bddf3643d5c79fa355a596499e5425f509ee3d1034c605723b52afdfa15e",
+    "review_status": "Solved practice reconstruction",
+    "secondary_source": {
+      "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+      "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+      "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+      "source_locator": "year_1987 item 24"
+    },
+    "approved_for_bot": false,
+    "image_url": null,
+    "editorial_changes": [
+      "Restored missing or inconsistent wording, symbols or options using the linked secondary version. See reviewed/mathematics-repairs-16.csv for the comparison."
+    ]
   },
   {
     "id": "JAMB-MATH-DRAFT-0147",
@@ -3411,19 +3565,31 @@
     "year": null,
     "source_question_number_as_extracted": 43,
     "source_pdf_page": 20,
-    "question": "The base of a pyramid is a square of side 8cm. If its vertex is directly above the centre, find the height, given that the edge is 4.3cm",
+    "question": "A pyramid has a square base of side 8 cm. Its apex lies vertically above the centre of the base, and each edge from the apex to a base vertex measures 4√3 cm. What is its height?",
     "options": {
-      "A": "6cm",
-      "B": "5cm",
-      "C": "4cm",
-      "D": "3cm P"
+      "A": "6 cm",
+      "B": "5 cm",
+      "C": "4 cm",
+      "D": "3 cm"
     },
-    "correct_answer": null,
-    "explanation": null,
-    "status": "inconsistent_question",
+    "correct_answer": "C",
+    "explanation": "The centre is half a diagonal, or 4√2 cm, from a base vertex. By Pythagoras the squared height is (4√3)² − (4√2)² = 16. The height is 4 cm.",
+    "status": "answer_verified_from_text",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=20",
-    "fingerprint": "313ba4cf907fbe4dae5ea1340c87dc75fbbb242dc26a6e511e33ea3b039f96fa"
+    "fingerprint": "c020172e665f752340bcda24da40ec16ae353145c0032bad68b0daf169566bfc",
+    "review_status": "Solved practice reconstruction",
+    "secondary_source": {
+      "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+      "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+      "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+      "source_locator": "year_1987 item 34"
+    },
+    "approved_for_bot": false,
+    "image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/review/jamb-solved-2026-12-12/data/diagrams/JAMB-MATH-DRAFT-0158.png",
+    "editorial_changes": [
+      "Restored missing or inconsistent wording, symbols or options using the linked secondary version. See reviewed/mathematics-repairs-16.csv for the comparison."
+    ]
   },
   {
     "id": "JAMB-MATH-DRAFT-0159",
@@ -3580,19 +3746,31 @@
     "year": null,
     "source_question_number_as_extracted": 13,
     "source_pdf_page": 22,
-    "question": "If 1/p = (a2 + 2ab + b2) (a - b) and 1/q = (a + b) (a2 - 2ab + b2) find p/q",
+    "question": "Given 1/p = (a² + 2ab + b²)/(a − b) and 1/q = (a + b)/(a² − 2ab + b²), simplify p/q where defined.",
     "options": {
-      "A": "a + b",
-      "B": "1 a - b a2 - b2",
-      "C": "a - b",
-      "D": "a2 - b2 a + b"
+      "A": "(a + b)/(a − b)",
+      "B": "1/(a² − b²)",
+      "C": "(a − b)/(a + b)",
+      "D": "a² − b²"
     },
-    "correct_answer": null,
-    "explanation": null,
-    "status": "requires_transcription_review",
+    "correct_answer": "B",
+    "explanation": "Use p/q = (1/q)/(1/p). Factoring the perfect squares gives [(a + b)/(a − b)²] × [(a − b)/(a + b)²] = 1/(a² − b²).",
+    "status": "answer_verified_from_text",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=22",
-    "fingerprint": "0639133724516c850ee0e1cbee5b0ca6c6b0115193570a7bd02903620c608608"
+    "fingerprint": "02faf3b4f48224f7edae99389359871258633b91d72ff0022cb7a4639787655f",
+    "review_status": "Solved practice reconstruction",
+    "secondary_source": {
+      "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+      "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+      "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+      "source_locator": "year_1988 item 3"
+    },
+    "approved_for_bot": false,
+    "image_url": null,
+    "editorial_changes": [
+      "Restored missing or inconsistent wording, symbols or options using the linked secondary version. See reviewed/mathematics-repairs-16.csv for the comparison."
+    ]
   },
   {
     "id": "JAMB-MATH-DRAFT-0167",
@@ -3622,19 +3800,31 @@
     "year": null,
     "source_question_number_as_extracted": 15,
     "source_pdf_page": 22,
-    "question": "If a = -3, b = 2, c = 4, calculate (a3-b3-c1/2) (b-1-c)",
+    "question": "If a = −3, b = 2 and c = 4, evaluate (a³ − b³ − √c)/(b − a − c).",
     "options": {
       "A": "37",
-      "B": "–37/5",
+      "B": "−37/5",
       "C": "37/5",
-      "D": "–37"
+      "D": "−37"
     },
-    "correct_answer": "C",
-    "explanation": null,
-    "status": "extraction_candidate_not_ready_for_bot",
+    "correct_answer": "D",
+    "explanation": "The numerator is −27 − 8 − 2 = −37 and the denominator is 2 − (−3) − 4 = 1. The quotient is −37.",
+    "status": "answer_verified_from_text",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=22",
-    "fingerprint": "a66085c014ef57b19e12773d75305dccaca516c2794018eb55975704f3913bcb"
+    "fingerprint": "0196887d2fe91b078093acc3b07402d473efe24c2e55c8ad87a2ac39656cf37d",
+    "review_status": "Solved practice reconstruction",
+    "secondary_source": {
+      "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+      "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+      "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+      "source_locator": "year_1988 item 5"
+    },
+    "approved_for_bot": false,
+    "image_url": null,
+    "editorial_changes": [
+      "Restored missing or inconsistent wording, symbols or options using the linked secondary version. See reviewed/mathematics-repairs-16.csv for the comparison."
+    ]
   },
   {
     "id": "JAMB-MATH-DRAFT-0169",
@@ -4258,19 +4448,31 @@
     "year": null,
     "source_question_number_as_extracted": 49,
     "source_pdf_page": 24,
-    "question": "In the distribution above, the mode and the median respectively are",
+    "question": "Scores 0, 1, 2, 3, 4, 5 and 6 occur with frequencies 7, 11, 6, 7, 7, 5 and 3 respectively. What are the mode and median, in that order?",
     "options": {
-      "A": "1.3",
-      "B": "1.2",
-      "C": "3.3",
-      "D": "0.2"
+      "A": "(1, 3)",
+      "B": "(1, 2)",
+      "C": "(3, 3)",
+      "D": "(0, 2)"
     },
-    "correct_answer": null,
-    "explanation": null,
-    "status": "missing_question_data",
+    "correct_answer": "B",
+    "explanation": "The highest frequency is 11 for score 1. Among the 46 scores, positions 23 and 24 both contain 2 because the cumulative count rises from 18 to 24 there.",
+    "status": "answer_verified_from_text",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=24",
-    "fingerprint": "079b8eca7c6159022087bcc86bda6fb61732392f9e63469feb4d5c4bd684080d"
+    "fingerprint": "ce3b50f4bb9644206f1cbd46d89fc770133a5ac6a776eddb68c325d0df2d0125",
+    "review_status": "Solved practice reconstruction",
+    "secondary_source": {
+      "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+      "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+      "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+      "source_locator": "year_1988 item 16"
+    },
+    "approved_for_bot": false,
+    "image_url": null,
+    "editorial_changes": [
+      "Restored missing or inconsistent wording, symbols or options using the linked secondary version. See reviewed/mathematics-repairs-16.csv for the comparison."
+    ]
   },
   {
     "id": "JAMB-MATH-DRAFT-0199",
@@ -4279,19 +4481,31 @@
     "year": null,
     "source_question_number_as_extracted": 1,
     "source_pdf_page": 25,
-    "question": "Which of the following is in descending order?",
+    "question": "Which list of fractions is in strictly descending order?",
     "options": {
-      "A": "9/10,4/5,3/4,17/10",
-      "B": "4/5,9/10,3/4,17/20",
-      "C": "6/10,17/20,4/5,3/4",
-      "D": "4/5,9/10,17/10,3/4"
+      "A": "9/10, 4/5, 3/4, 17/20",
+      "B": "4/5, 9/10, 3/4, 17/20",
+      "C": "9/10, 17/20, 4/5, 3/4",
+      "D": "4/5, 9/10, 17/20, 3/4"
     },
-    "correct_answer": null,
-    "explanation": null,
-    "status": "correct_answer_not_in_options",
+    "correct_answer": "C",
+    "explanation": "Using denominator 20 gives 18/20, 17/20, 16/20 and 15/20 in decreasing order. These correspond to 9/10, 17/20, 4/5 and 3/4.",
+    "status": "answer_verified_from_text",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=25",
-    "fingerprint": "e0917070c53edd656fd5ac4c86fc6256a6870e92f0d29fdd1e4d8ff0ff87703c"
+    "fingerprint": "05ba72a87db22f77a794cf3b962401c2bf5c3d01143da5a821aa12f231f54798",
+    "review_status": "Solved practice reconstruction",
+    "secondary_source": {
+      "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+      "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+      "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+      "source_locator": "year_1989 item 1"
+    },
+    "approved_for_bot": false,
+    "image_url": null,
+    "editorial_changes": [
+      "Restored missing or inconsistent wording, symbols or options using the linked secondary version. See reviewed/mathematics-repairs-16.csv for the comparison."
+    ]
   },
   {
     "id": "JAMB-MATH-DRAFT-0200",
@@ -4468,19 +4682,31 @@
     "year": null,
     "source_question_number_as_extracted": 10,
     "source_pdf_page": 25,
-    "question": "Simplify 4 - 1 (2-√3)",
+    "question": "Simplify 4 − 1/(2 − √3).",
     "options": {
       "A": "2√3",
-      "B": "–2., √3 STIONS (1983-2004) BY LARNEDU.COM",
-      "C": "–2 + √3",
-      "D": "2, -√3"
+      "B": "−2 − √3",
+      "C": "−2 + √3",
+      "D": "2 − √3"
     },
-    "correct_answer": null,
-    "explanation": null,
-    "status": "requires_transcription_review",
+    "correct_answer": "D",
+    "explanation": "Multiplying the reciprocal by (2 + √3)/(2 + √3) gives 2 + √3 because 4 − 3 = 1. Subtracting from 4 gives 2 − √3.",
+    "status": "answer_verified_from_text",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=25",
-    "fingerprint": "d05ae90956bf77a256f46148a6f41b84c29d4df191c6c54e8e1e85a1b6d7f56f"
+    "fingerprint": "9ec4b4e11d1395ab0e1b06dac8c99cb2716a1a7ab2b14abc1160550cf196b5ea",
+    "review_status": "Solved practice reconstruction",
+    "secondary_source": {
+      "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+      "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+      "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+      "source_locator": "year_1989 item 10"
+    },
+    "approved_for_bot": false,
+    "image_url": null,
+    "editorial_changes": [
+      "Restored missing or inconsistent wording, symbols or options using the linked secondary version. See reviewed/mathematics-repairs-16.csv for the comparison."
+    ]
   },
   {
     "id": "JAMB-MATH-DRAFT-0209",
@@ -4573,19 +4799,31 @@
     "year": null,
     "source_question_number_as_extracted": 16,
     "source_pdf_page": 25,
-    "question": "If f(x) = 2x2 + 5x + 3, find f(x + 1)",
+    "question": "For f(x) = 2x² − 5x + 3, find f(x + 1).",
     "options": {
-      "A": "2x2 – x",
-      "B": "2x2 – x + 10",
-      "C": "4x2 + 3x + 2",
-      "D": "4x2 + 3x + 12 d the"
+      "A": "2x² − x",
+      "B": "2x² − x + 10",
+      "C": "4x² + 3x + 2",
+      "D": "4x² + 3x + 12"
     },
-    "correct_answer": null,
-    "explanation": null,
-    "status": "correct_answer_not_in_options",
+    "correct_answer": "A",
+    "explanation": "Expanding 2(x + 1)² − 5(x + 1) + 3 gives 2x² + 4x + 2 − 5x − 5 + 3 = 2x² − x.",
+    "status": "answer_verified_from_text",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=25",
-    "fingerprint": "3040d4a722dc7dbb8ce60ce1df8919a6b7b2f621b4939dd26e4ea3d3cdffe87f"
+    "fingerprint": "bf60ee6e7a5a9cc7826137b89f37ac96b33d13d8a5e467e76cc0e35eb8e046de",
+    "review_status": "Solved practice reconstruction",
+    "secondary_source": {
+      "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+      "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+      "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+      "source_locator": "year_1989 item 15"
+    },
+    "approved_for_bot": false,
+    "image_url": null,
+    "editorial_changes": [
+      "Restored missing or inconsistent wording, symbols or options using the linked secondary version. See reviewed/mathematics-repairs-16.csv for the comparison."
+    ]
   },
   {
     "id": "JAMB-MATH-DRAFT-0214",
@@ -4594,19 +4832,31 @@
     "year": null,
     "source_question_number_as_extracted": 17,
     "source_pdf_page": 25,
-    "question": "Solve the positive number x such that 2(x3 – x2 – 2x) = 1",
+    "question": "Find the positive solution of 2^(x³ − x² − 2x) = 1.",
     "options": {
       "A": "4",
       "B": "3",
       "C": "2",
       "D": "1"
     },
-    "correct_answer": null,
-    "explanation": null,
-    "status": "correct_answer_not_in_options",
+    "correct_answer": "C",
+    "explanation": "The exponent must be zero. Factoring gives x(x − 2)(x + 1) = 0, whose only positive solution is 2.",
+    "status": "answer_verified_from_text",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=25",
-    "fingerprint": "facf1bf56147042ea5216b78f83d5b3ed066eef44d0a66dd0e4b6c398556688e"
+    "fingerprint": "e06fa9541ad38209ca348ade57b61ccd76c8bb5f3e117e98a1a8dd84f4852fcd",
+    "review_status": "Solved practice reconstruction",
+    "secondary_source": {
+      "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+      "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+      "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+      "source_locator": "year_1989 item 16"
+    },
+    "approved_for_bot": false,
+    "image_url": null,
+    "editorial_changes": [
+      "Restored missing or inconsistent wording, symbols or options using the linked secondary version. See reviewed/mathematics-repairs-16.csv for the comparison."
+    ]
   },
   {
     "id": "JAMB-MATH-DRAFT-0215",
@@ -4615,19 +4865,31 @@
     "year": null,
     "source_question_number_as_extracted": 18,
     "source_pdf_page": 25,
-    "question": "Simplify (32x - 4x2) (2x + 18)",
+    "question": "Simplify (324 − 4x²)/(2x + 18), given x ≠ −9.",
     "options": {
-      "A": "2(x - 9)",
-      "B": "2(9 + x )",
-      "C": "81 – x2",
-      "D": "–2(x - 9)"
+      "A": "2(x − 9)",
+      "B": "2(9 + x)",
+      "C": "81 − x²",
+      "D": "−2(x − 9)"
     },
-    "correct_answer": null,
-    "explanation": null,
-    "status": "requires_transcription_review",
+    "correct_answer": "D",
+    "explanation": "Factor the numerator as 4(9 − x)(9 + x) and the denominator as 2(x + 9). Cancelling leaves 2(9 − x) = −2(x − 9).",
+    "status": "answer_verified_from_text",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=25",
-    "fingerprint": "e46622a39b30e40017d08d5364980684854c9fdc3ed87f94d49d572f578fd02a"
+    "fingerprint": "43ffa675eea385309989eedfb71466abe056fed02c4de39a0bf606ec5e81a529",
+    "review_status": "Solved practice reconstruction",
+    "secondary_source": {
+      "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+      "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+      "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+      "source_locator": "year_1989 item 17"
+    },
+    "approved_for_bot": false,
+    "image_url": null,
+    "editorial_changes": [
+      "Restored missing or inconsistent wording, symbols or options using the linked secondary version. See reviewed/mathematics-repairs-16.csv for the comparison."
+    ]
   },
   {
     "id": "JAMB-MATH-DRAFT-0216",
@@ -4848,19 +5110,31 @@
     "year": null,
     "source_question_number_as_extracted": 42,
     "source_pdf_page": 27,
-    "question": "A sin2x – 3 = 0, find x if 0 < x < 900",
+    "question": "Find the acute angle x satisfying 4 sin² x − 3 = 0.",
     "options": {
-      "A": "300",
-      "B": "450",
-      "C": "600",
-      "D": "900"
+      "A": "30°",
+      "B": "45°",
+      "C": "60°",
+      "D": "90°"
     },
-    "correct_answer": null,
-    "explanation": null,
-    "status": "requires_transcription_review",
+    "correct_answer": "C",
+    "explanation": "An acute angle has positive sine. Hence sin x = √(3/4) = √3/2, so x = 60°.",
+    "status": "answer_verified_from_text",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=27",
-    "fingerprint": "578c20e4817a3f4e171370fe1fbccefc0266d01aec9c8fe914b23ed5197a956d"
+    "fingerprint": "dfd3e615e8dfc75007e8da38a50bb110353191a05850f1cce45dd73a721681f0",
+    "review_status": "Solved practice reconstruction",
+    "secondary_source": {
+      "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+      "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+      "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+      "source_locator": "year_2019 item 18"
+    },
+    "approved_for_bot": false,
+    "image_url": null,
+    "editorial_changes": [
+      "Restored missing or inconsistent wording, symbols or options using the linked secondary version. See reviewed/mathematics-repairs-16.csv for the comparison."
+    ]
   },
   {
     "id": "JAMB-MATH-DRAFT-0227",
@@ -4869,19 +5143,31 @@
     "year": null,
     "source_question_number_as_extracted": 43,
     "source_pdf_page": 27,
-    "question": "A square tile has side 30cm. How many of these tiles cover a rectangular floor of length 7.2cm and width 4.2m?",
+    "question": "How many 30 cm square tiles cover a rectangular floor measuring 7.2 m by 4.2 m without gaps or overlap?",
     "options": {
       "A": "336",
       "B": "420",
       "C": "576",
       "D": "720"
     },
-    "correct_answer": null,
-    "explanation": null,
-    "status": "correct_answer_not_in_options",
+    "correct_answer": "A",
+    "explanation": "The floor measures 720 cm by 420 cm. Each row has 720/30 = 24 tiles and there are 420/30 = 14 rows. The product is 336.",
+    "status": "answer_verified_from_text",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=27",
-    "fingerprint": "90f2037e5418cfbc65593c6387a1da42f5531389742c159b815583794e3763fa"
+    "fingerprint": "12ffcfb5c20de9aa1d296d0d91f29f7608ee25226ec82ecf32827ea6a5716146",
+    "review_status": "Solved practice reconstruction",
+    "secondary_source": {
+      "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+      "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+      "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+      "source_locator": "year_1989 item 34"
+    },
+    "approved_for_bot": false,
+    "image_url": null,
+    "editorial_changes": [
+      "Restored missing or inconsistent wording, symbols or options using the linked secondary version. See reviewed/mathematics-repairs-16.csv for the comparison."
+    ]
   },
   {
     "id": "JAMB-MATH-DRAFT-0228",
@@ -5778,19 +6064,31 @@
     "year": null,
     "source_question_number_as_extracted": 47,
     "source_pdf_page": 31,
-    "question": "The mean of ten positive numbers is 16. when another number is added, the mean becomes 18. find the er.",
+    "question": "The mean of ten positive numbers is 16. Including an eleventh number gives a mean of 18. Find the eleventh number.",
     "options": {
       "A": "3",
       "B": "16",
-      "C": "18",
+      "C": "38",
       "D": "30"
     },
-    "correct_answer": "D",
-    "explanation": null,
-    "status": "extraction_candidate_not_ready_for_bot",
+    "correct_answer": "C",
+    "explanation": "The initial total is 10 × 16 = 160. The new total is 11 × 18 = 198. Their difference is 38.",
+    "status": "answer_verified_from_text",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=31",
-    "fingerprint": "a2c6579b0b830eae3970b176355c9955ef6c2b86e77884e84c8164df11ea7288"
+    "fingerprint": "6126b6d09a0d09d837bebe38d200534e52eb1056e9e9c9d9d52b4bf0dc3f086e",
+    "review_status": "Solved practice reconstruction",
+    "secondary_source": {
+      "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+      "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+      "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+      "source_locator": "year_2021 item 23"
+    },
+    "approved_for_bot": false,
+    "image_url": null,
+    "editorial_changes": [
+      "Restored missing or inconsistent wording, symbols or options using the linked secondary version. See reviewed/mathematics-repairs-16.csv for the comparison."
+    ]
   },
   {
     "id": "JAMB-MATH-DRAFT-0271",
@@ -5946,19 +6244,31 @@
     "year": null,
     "source_question_number_as_extracted": 8,
     "source_pdf_page": 32,
-    "question": "What is the product of 27/5 – (3)3 and (1/5)?",
+    "question": "Evaluate (27/5) × 3⁻³ × (1/5)⁻¹.",
     "options": {
       "A": "5",
       "B": "3",
       "C": "1",
       "D": "1/25"
     },
-    "correct_answer": null,
-    "explanation": null,
-    "status": "requires_transcription_review",
+    "correct_answer": "C",
+    "explanation": "The negative powers give 1/27 and 5. Multiplying (27/5) × (1/27) × 5 gives 1.",
+    "status": "answer_verified_from_text",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=32",
-    "fingerprint": "700322585828169ff30ad09be95bd67a59f5f0692cf1278cd8627b44874a8905"
+    "fingerprint": "f7ec7335cb14244bd6304595b2ca17789e9a3ae0c6d236dbae2f34a6641997dc",
+    "review_status": "Solved practice reconstruction",
+    "secondary_source": {
+      "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+      "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+      "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+      "source_locator": "year_2020 item 15"
+    },
+    "approved_for_bot": false,
+    "image_url": null,
+    "editorial_changes": [
+      "Restored missing or inconsistent wording, symbols or options using the linked secondary version. See reviewed/mathematics-repairs-16.csv for the comparison."
+    ]
   },
   {
     "id": "JAMB-MATH-DRAFT-0279",
@@ -6093,19 +6403,31 @@
     "year": null,
     "source_question_number_as_extracted": 15,
     "source_pdf_page": 32,
-    "question": "If w varies inversely as uv/u + v and is equal to 8 when u = 2 and v = 6, find a relationship between u, v, w.",
+    "question": "The variable w is inversely proportional to uv/(u + v). When u = 2 and v = 6, w = 8. Which equation relates u, v and w?",
     "options": {
-      "A": "upw = 16(u + t)",
-      "B": "16ur = 3w(u + t)",
-      "C": "upw = 12(u + t)",
-      "D": "12upw = u + r"
+      "A": "uvw = 16(u + v)",
+      "B": "16uv = 3w(u + v)",
+      "C": "uvw = 12(u + v)",
+      "D": "12uvw = u + v"
     },
     "correct_answer": "C",
-    "explanation": null,
-    "status": "extraction_candidate_not_ready_for_bot",
+    "explanation": "The constant of proportionality is wuv/(u + v) = 8 × 2 × 6/8 = 12. Multiplying through by u + v gives uvw = 12(u + v).",
+    "status": "answer_verified_from_text",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=32",
-    "fingerprint": "e096b9701d61317acc0b93f2e261b7966efc6d2088f96bda3a5a4106e2de71bf"
+    "fingerprint": "d67152aeb663c07a2dd0885ab08787e774b6ffa39c930e84931bca38ce5a1172",
+    "review_status": "Solved practice reconstruction",
+    "secondary_source": {
+      "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+      "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+      "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+      "source_locator": "year_2021 item 29"
+    },
+    "approved_for_bot": false,
+    "image_url": null,
+    "editorial_changes": [
+      "Restored missing or inconsistent wording, symbols or options using the linked secondary version. See reviewed/mathematics-repairs-16.csv for the comparison."
+    ]
   },
   {
     "id": "JAMB-MATH-DRAFT-0286",
@@ -6749,19 +7071,31 @@
     "year": null,
     "source_question_number_as_extracted": 50,
     "source_pdf_page": 35,
-    "question": "A crate of soft drinks contains 10bottles of Coca-cola, 8 of Fanta and 6 of Sprite. If one bottle s selected at random, what is the probability that it is NOT a Coca cola bottle?",
+    "question": "A crate has 10 bottles of Coca-Cola, 8 of Fanta and 6 of Sprite. A bottle is drawn at random. What is the probability of getting a drink other than Coca-Cola?",
     "options": {
       "A": "5/12",
       "B": "1/3",
-      "C": "¾",
-      "D": "7/1"
+      "C": "3/4",
+      "D": "7/12"
     },
-    "correct_answer": null,
-    "explanation": null,
-    "status": "correct_answer_not_in_options",
+    "correct_answer": "D",
+    "explanation": "There are 8 + 6 = 14 favourable bottles among 24. The probability is 14/24 = 7/12.",
+    "status": "answer_verified_from_text",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=35",
-    "fingerprint": "47392bfe1dc8c0deb12592e2f40892fed704a6f31447260e6ea2d3a1e976f63b"
+    "fingerprint": "c4bcbb903935bada52a68e07d66e88807c374020e86e4ce93f9308c489d68c50",
+    "review_status": "Solved practice reconstruction",
+    "secondary_source": {
+      "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+      "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+      "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+      "source_locator": "year_2020 item 16"
+    },
+    "approved_for_bot": false,
+    "image_url": null,
+    "editorial_changes": [
+      "Restored missing or inconsistent wording, symbols or options using the linked secondary version. See reviewed/mathematics-repairs-16.csv for the comparison."
+    ]
   },
   {
     "id": "JAMB-MATH-DRAFT-0317",
@@ -9644,19 +9978,31 @@
     "year": null,
     "source_question_number_as_extracted": 35,
     "source_pdf_page": 47,
-    "question": "A schoolboy lying on the ground 30m away from the foot of a water tank lower observes that the angle of elevation of the top of the tank is 600. Calculate the height of the water tank.",
+    "question": "From ground level, an observer 30 m horizontally from the foot of a water tower sees its top at an angle of elevation of 60°. How high is the tower?",
     "options": {
-      "A": "60m",
-      "B": "30.3m",
-      "C": "20.3m",
-      "D": "10.3m"
+      "A": "60 m",
+      "B": "30√3 m",
+      "C": "20√3 m",
+      "D": "10√3 m"
     },
-    "correct_answer": null,
-    "explanation": null,
-    "status": "correct_answer_not_in_options",
+    "correct_answer": "B",
+    "explanation": "In the right triangle, the tangent of 60° is the height divided by the horizontal distance. The height is 30 tan 60° = 30√3 m.",
+    "status": "answer_verified_from_text",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=47",
-    "fingerprint": "3591b6b00c8771efa53c3b43ca47d206cec32163a774a84615949b7b40302bc2"
+    "fingerprint": "99f15d6dbba0e5c7db3147afa8ee5f1c60c75a3d5d0618a71d6161d4df1148a4",
+    "review_status": "Solved practice reconstruction",
+    "secondary_source": {
+      "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+      "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+      "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+      "source_locator": "year_2020 item 25"
+    },
+    "approved_for_bot": false,
+    "image_url": "https://raw.githubusercontent.com/Mrunicornspeaks/JAMB-Question-Bank/review/jamb-solved-2026-12-12/data/diagrams/JAMB-MATH-DRAFT-0453.png",
+    "editorial_changes": [
+      "Restored missing or inconsistent wording, symbols or options using the linked secondary version. See reviewed/mathematics-repairs-16.csv for the comparison."
+    ]
   },
   {
     "id": "JAMB-MATH-DRAFT-0454",
@@ -10360,19 +10706,31 @@
     "year": null,
     "source_question_number_as_extracted": 49,
     "source_pdf_page": 51,
-    "question": "In a basket of fruits, there are 6 grapes, 11 bananas 50. A numb one fruit is chosen at random, both numbers inclusive. Fin either a grape numbers is an even number. or a banana?",
+    "question": "A basket contains 6 grapes, 11 bananas and 13 oranges. If each fruit is equally likely to be chosen, what is the probability of choosing a grape or banana?",
     "options": {
       "A": "17/30",
       "B": "11/30",
       "C": "6/30",
       "D": "5/30"
     },
-    "correct_answer": null,
-    "explanation": null,
-    "status": "missing_question_data",
+    "correct_answer": "A",
+    "explanation": "There are 6 + 11 = 17 favourable choices among 6 + 11 + 13 = 30 fruits. The probability is 17/30.",
+    "status": "answer_verified_from_text",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=51",
-    "fingerprint": "955697fd128d5236402132f2f1df3786c0a12dcefc0c913e56f89eeb77ca138e"
+    "fingerprint": "c4344bb31d57246e0368ee262d6864b6850d30fbc7c6dd85b41f23732bec3c31",
+    "review_status": "Solved practice reconstruction",
+    "secondary_source": {
+      "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+      "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+      "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+      "source_locator": "year_2025 item 21"
+    },
+    "approved_for_bot": false,
+    "image_url": null,
+    "editorial_changes": [
+      "Restored missing or inconsistent wording, symbols or options using the linked secondary version. See reviewed/mathematics-repairs-16.csv for the comparison."
+    ]
   },
   {
     "id": "JAMB-MATH-DRAFT-0488",
@@ -11396,19 +11754,31 @@
     "year": null,
     "source_question_number_as_extracted": 9,
     "source_pdf_page": 55,
-    "question": "A group of market women sell at least one of yam, plan and maize. 12 of them sell maize, 10 sell yam and 14 plantain. 5 sell plantain and maize, 4 sell yam and maiz sell yam and plantain only while 3 sell all the three ite How many women are in the group?",
+    "question": "Every trader in a group sells at least one of maize, yam and plantain. Of the traders, 12 sell maize, 10 sell yam and 14 sell plantain. Five sell both plantain and maize, four sell both yam and maize, two sell yam and plantain only, and three sell all three crops. How many traders are in the group?",
     "options": {
       "A": "25",
       "B": "19",
       "C": "18",
       "D": "17"
     },
-    "correct_answer": null,
-    "explanation": null,
-    "status": "missing_question_data",
+    "correct_answer": "A",
+    "explanation": "Five traders sell both yam and plantain when the three who sell all crops are included. Inclusion–exclusion gives 12 + 10 + 14 − 5 − 4 − 5 + 3 = 25.",
+    "status": "answer_verified_from_text",
     "requires_visual_review": true,
     "source_url": "https://www.larnedu.com/wp-content/uploads/2019/03/JAMB-Mathematics-Past-Questions-1983-2004-By-LarnEdu.pdf#page=55",
-    "fingerprint": "5a88fb7aba51e0b9ed2782d077ee3e02fb3e4cf11261caea32bcf9e67edd45c3"
+    "fingerprint": "e7b4e89432de13d5878f496ec77cf8cc39e65c36fc135355926e0d1c1478f499",
+    "review_status": "Solved practice reconstruction",
+    "secondary_source": {
+      "source_url": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/src/scraper/past-questions/mathematics.min.js",
+      "source_terms": "https://github.com/lahan-xyz/jamb-past-questions/blob/151d190b697c651e2440ff01e4a7978b40325aba/LICENSE",
+      "source_name": "lahan-xyz/jamb-past-questions via MySchool",
+      "source_locator": "year_2021 item 39"
+    },
+    "approved_for_bot": false,
+    "image_url": null,
+    "editorial_changes": [
+      "Restored missing or inconsistent wording, symbols or options using the linked secondary version. See reviewed/mathematics-repairs-16.csv for the comparison."
+    ]
   },
   {
     "id": "JAMB-MATH-DRAFT-0537",

@@ -1,8 +1,13 @@
-# Mathematics — 805 records
+# Mathematics — 980 records
 
-The 44 new practice adaptations include answer letters and worked solutions. Load all four Mathematics parts in the [manifest](../manifest.json) in one format only. There are 68 additions to the original 737, leaving 932 toward the expansion target.
+The [import manifest](../manifest.json) lists five parts in each format. Load either all five CSV files or all five JSON files. There are 243 additions to the original 737, leaving 757 toward the requested expansion. The 31 repairs are part of the original batch and keep their original IDs.
 
-[December CSV](mathematics_github_2026_12_13.csv) · [December JSON](mathematics_github_2026_12_13.json) · [Sources and licence](github_sources_2026_12_13.md)
+| Practice additions | Count | CSV | JSON | Documentation |
+| --- | ---: | --- | --- | --- |
+| 14 December 2026 | 175 | [CSV](mathematics_github_2026_12_14.csv) | [JSON](mathematics_github_2026_12_14.json) | [Sources](github_sources_2026_12_14.md) |
+| 13 December 2026 | 44 | [CSV](mathematics_github_2026_12_13.csv) | [JSON](mathematics_github_2026_12_13.json) | [Sources](github_sources_2026_12_13.md) |
+
+The [worked batch](../../reviewed/questions-16.csv) covers the 175 additions and 31 repairs. Consult the [repair log](../../reviewed/mathematics-repairs-16.csv) for original wording and alternate sources. The [remaining 150 pending records](../../reviewed/mathematics-pending.csv) need further evidence. Review files overlap the import files. Do not add their rows to the import count.
 
 ## November 2026 snapshot
 
